@@ -1,0 +1,8866 @@
+[
+{
+"id": "A-1",
+"lvl": "A",
+"n": "Vanya and Fence",
+"u": "http://codeforces.com/contest/677/problem/A",
+"v": "https://www.youtube.com/watch?v=olcmPKZNqnM",
+"note": ""
+},
+{
+"id": "A-2",
+"lvl": "A",
+"n": "Anton and Danik",
+"u": "http://codeforces.com/contest/734/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-3",
+"lvl": "A",
+"n": "Bear and Big Brother",
+"u": "codeforces.com/contest/791/problem/A",
+"v": "https://www.youtube.com/watch?v=t05qYeiWGGc",
+"note": "In the first 20 problems, don't think more than 20 minutes. After that see the solutions."
+},
+{
+"id": "A-4",
+"lvl": "A",
+"n": "Team",
+"u": "http://codeforces.com/contest/231/problem/A",
+"v": "https://www.youtube.com/watch?v=P73Mv_GG_PY",
+"note": ""
+},
+{
+"id": "A-5",
+"lvl": "A",
+"n": "Beautiful Matrix",
+"u": "http://codeforces.com/contest/263/problem/A",
+"v": "https://www.youtube.com/watch?v=FU4thrvEvKg",
+"note": ""
+},
+{
+"id": "A-6",
+"lvl": "A",
+"n": "Gravity Flip",
+"u": "http://codeforces.com/contest/405/problem/A",
+"v": "https://www.youtube.com/watch?v=HNe9QW-1MJI",
+"note": ""
+},
+{
+"id": "A-7",
+"lvl": "A",
+"n": "Petya and Strings",
+"u": "http://codeforces.com/contest/112/problem/A",
+"v": "https://www.youtube.com/watch?v=Sp4zWrDvGrk",
+"note": ""
+},
+{
+"id": "A-8",
+"lvl": "A",
+"n": "Boy or Girl",
+"u": "http://codeforces.com/contest/236/problem/A",
+"v": "https://www.youtube.com/watch?v=AOOmuJXMyHQ",
+"note": ""
+},
+{
+"id": "A-9",
+"lvl": "A",
+"n": "Word",
+"u": "http://codeforces.com/contest/59/problem/A",
+"v": "https://www.youtube.com/watch?v=gW8YOQbMdDI",
+"note": ""
+},
+{
+"id": "A-10",
+"lvl": "A",
+"n": "Magnets",
+"u": "http://codeforces.com/contest/344/problem/A",
+"v": "https://www.youtube.com/watch?v=7o7lZTKFzp0",
+"note": ""
+},
+{
+"id": "A-11",
+"lvl": "A",
+"n": "Sereja and Dima",
+"u": "http://codeforces.com/contest/381/problem/A",
+"v": "https://www.youtube.com/watch?v=XgJ0DS3r_KE",
+"note": ""
+},
+{
+"id": "A-12",
+"lvl": "A",
+"n": "Stones on the Table",
+"u": "http://codeforces.com/contest/266/problem/A",
+"v": "https://www.youtube.com/watch?v=3akdDnmPwOY&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-13",
+"lvl": "A",
+"n": "Police Recruits",
+"u": "http://codeforces.com/contest/427/problem/A",
+"v": "https://www.youtube.com/watch?v=PECOLs3YWR0&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-14",
+"lvl": "A",
+"n": "Black Square",
+"u": "http://codeforces.com/contest/431/problem/A",
+"v": "https://www.youtube.com/watch?v=mJYiMoX4t0k",
+"note": ""
+},
+{
+"id": "A-15",
+"lvl": "A",
+"n": "Night at the Museum",
+"u": "http://codeforces.com/contest/731/problem/A",
+"v": "https://www.youtube.com/watch?v=pBhXYZKAFTM",
+"note": ""
+},
+{
+"id": "A-16",
+"lvl": "A",
+"n": "Games",
+"u": "http://codeforces.com/contest/268/problem/A",
+"v": "https://www.youtube.com/watch?v=lFt2GuQtmSs",
+"note": ""
+},
+{
+"id": "A-17",
+"lvl": "A",
+"n": "Buy a Shovel",
+"u": "http://codeforces.com/contest/732/problem/A",
+"v": "https://www.youtube.com/watch?v=jKOSPuoplz0",
+"note": ""
+},
+{
+"id": "A-18",
+"lvl": "A",
+"n": "Is your horseshoe on the other hoof?",
+"u": "http://codeforces.com/contest/228/problem/A",
+"v": "https://www.youtube.com/watch?v=O0zvnXeQis4&app=desktop#_=_",
+"note": ""
+},
+{
+"id": "A-19",
+"lvl": "A",
+"n": "Colorful Stones (Simplified Edition)",
+"u": "http://codeforces.com/contest/265/problem/A",
+"v": "https://www.youtube.com/watch?v=ol_mjArjBCk",
+"note": ""
+},
+{
+"id": "A-20",
+"lvl": "A",
+"n": "Die Roll",
+"u": "http://codeforces.com/contest/9/problem/A",
+"v": "https://www.youtube.com/watch?v=5T1yiz9-jZo",
+"note": ""
+},
+{
+"id": "A-21",
+"lvl": "A",
+"n": "Shaass and Oskols",
+"u": "http://codeforces.com/contest/294/problem/A",
+"v": "https://www.youtube.com/watch?v=GOuclkVCvRI",
+"note": ""
+},
+{
+"id": "A-22",
+"lvl": "A",
+"n": "Juicer",
+"u": "http://codeforces.com/contest/709/problem/A",
+"v": "https://www.youtube.com/watch?v=fPcKGZ_e8G0",
+"note": ""
+},
+{
+"id": "A-23",
+"lvl": "A",
+"n": "Carrot Cakes",
+"u": "http://codeforces.com/contest/799/problem/A",
+"v": "https://www.youtube.com/watch?v=uyEL9f8pxlM",
+"note": ""
+},
+{
+"id": "A-24",
+"lvl": "A",
+"n": "Anton and Letters",
+"u": "http://codeforces.com/contest/443/problem/A",
+"v": "https://www.youtube.com/watch?v=YXuljSnZaTY",
+"note": ""
+},
+{
+"id": "A-25",
+"lvl": "A",
+"n": "Way Too Long Words",
+"u": "http://codeforces.com/contest/71/problem/A",
+"v": "https://www.youtube.com/watch?v=yuebR81LyXE",
+"note": ""
+},
+{
+"id": "A-26",
+"lvl": "A",
+"n": "Free Ice Cream",
+"u": "http://codeforces.com/contest/686/problem/A",
+"v": "https://www.youtube.com/watch?v=Alipj6tJKKI",
+"note": ""
+},
+{
+"id": "A-27",
+"lvl": "A",
+"n": "Helpful Maths",
+"u": "http://codeforces.com/contest/339/problem/A",
+"v": "https://www.youtube.com/watch?v=NLsyJpkFMz4",
+"note": ""
+},
+{
+"id": "A-28",
+"lvl": "A",
+"n": "Team Olympiad",
+"u": "http://codeforces.com/contest/490/problem/A",
+"v": "https://www.youtube.com/watch?v=2jJA1PCOrgg",
+"note": ""
+},
+{
+"id": "A-29",
+"lvl": "A",
+"n": "New Password",
+"u": "http://codeforces.com/contest/770/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-30",
+"lvl": "A",
+"n": "Light, more light",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1051",
+"v": "https://www.youtube.com/watch?v=6unjJwXC5gI&feature=youtu.be",
+"note": "For many beginners, the colored problems (such as UVA ones) are hard. \nPlease do the following:\n- Listen to the video 2-"
+},
+{
+"id": "A-31",
+"lvl": "A",
+"n": "Product",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1047",
+"v": "https://www.youtube.com/watch?v=KNd6eqRpWqE",
+"note": ""
+},
+{
+"id": "A-32",
+"lvl": "A",
+"n": "Uniform Generator",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=349",
+"v": "https://www.youtube.com/watch?v=VmL4PQIZ-6c",
+"note": ""
+},
+{
+"id": "A-33",
+"lvl": "A",
+"n": "Black and white painting",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2172",
+"v": "https://www.youtube.com/watch?v=UNUD8qp33ic&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-34",
+"lvl": "A",
+"n": "SPOJ EASYMATH",
+"u": "https://www.spoj.com/problems/EASYMATH/",
+"v": "",
+"note": ""
+},
+{
+"id": "A-35",
+"lvl": "A",
+"n": "Electricity",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=3300",
+"v": "",
+"note": ""
+},
+{
+"id": "A-36",
+"lvl": "A",
+"n": "Presents",
+"u": "http://codeforces.com/contest/136/problem/A",
+"v": "https://www.youtube.com/watch?v=MduaJDmo7RU",
+"note": ""
+},
+{
+"id": "A-37",
+"lvl": "A",
+"n": "Lineland Mail",
+"u": "http://codeforces.com/contest/567/problem/A",
+"v": "https://www.youtube.com/watch?v=gc4BEAw0pbs&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-38",
+"lvl": "A",
+"n": "Mahmoud and Longest Uncommon Subsequence",
+"u": "http://codeforces.com/contest/766/problem/A",
+"v": "https://www.youtube.com/watch?v=nq66DIFAyhs",
+"note": ""
+},
+{
+"id": "A-39",
+"lvl": "A",
+"n": "Snacktower",
+"u": "http://codeforces.com/problemset/problem/767/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-40",
+"lvl": "A",
+"n": "Oath of the Night's Watch",
+"u": "http://codeforces.com/contest/768/problem/A",
+"v": "https://www.youtube.com/watch?v=4vBmYmqOoIk",
+"note": ""
+},
+{
+"id": "A-41",
+"lvl": "A",
+"n": "Pangram",
+"u": "http://codeforces.com/contest/520/problem/A",
+"v": "https://www.youtube.com/watch?v=TrHCzh7bPRo",
+"note": ""
+},
+{
+"id": "A-42",
+"lvl": "A",
+"n": "Twins",
+"u": "http://codeforces.com/contest/160/problem/A",
+"v": "https://www.youtube.com/watch?v=V6fh3b50nX8",
+"note": ""
+},
+{
+"id": "A-43",
+"lvl": "A",
+"n": "Keyboard",
+"u": "http://codeforces.com/contest/474/problem/A",
+"v": "https://www.youtube.com/watch?v=oFIiCpVI3Ck",
+"note": ""
+},
+{
+"id": "A-44",
+"lvl": "A",
+"n": "The Seasonal War",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=288",
+"v": "https://www.youtube.com/watch?v=-nRiMjHEIUg",
+"note": ""
+},
+{
+"id": "A-45",
+"lvl": "A",
+"n": "Marcus",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1393",
+"v": "https://www.youtube.com/watch?v=HtaczlDLylk",
+"note": ""
+},
+{
+"id": "A-46",
+"lvl": "A",
+"n": "Battleships",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3104",
+"v": "https://www.youtube.com/watch?v=nvPucDrmErI",
+"note": ""
+},
+{
+"id": "A-47",
+"lvl": "A",
+"n": "Read definition of: Bipartite graph",
+"u": "https://en.wikipedia.org/wiki/Bipartite_graph",
+"v": "",
+"note": ""
+},
+{
+"id": "A-48",
+"lvl": "A",
+"n": "Forming Teams",
+"u": "http://codeforces.com/contest/216/problem/B",
+"v": "https://www.youtube.com/watch?v=O4rahDYs9-c",
+"note": ""
+},
+{
+"id": "A-49",
+"lvl": "A",
+"n": "Hierarchy",
+"u": "http://www.spoj.com/problems/MAKETREE/",
+"v": "https://www.youtube.com/watch?v=Rmi_2e6gt5M",
+"note": ""
+},
+{
+"id": "A-50",
+"lvl": "A",
+"n": "Ordering Tasks",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1246",
+"v": "https://www.youtube.com/watch?v=4t-4ZC8BRj8",
+"note": ""
+},
+{
+"id": "A-51",
+"lvl": "A",
+"n": "Even Odds",
+"u": "http://codeforces.com/contest/318/problem/A",
+"v": "https://www.youtube.com/watch?v=w7gZx99Efzs&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-52",
+"lvl": "A",
+"n": "I Wanna Be the Guy",
+"u": "http://codeforces.com/contest/469/problem/A",
+"v": "https://www.youtube.com/watch?v=MVHuUdj_CWo",
+"note": ""
+},
+{
+"id": "A-53",
+"lvl": "A",
+"n": "Is it rated?",
+"u": "http://codeforces.com/contest/807/problem/A",
+"v": "https://www.youtube.com/watch?v=PU-Lg0gs6kY",
+"note": ""
+},
+{
+"id": "A-54",
+"lvl": "A",
+"n": "Olesya and Rodion",
+"u": "http://codeforces.com/contest/584/problem/A",
+"v": "https://www.youtube.com/watch?v=U3bX6kIGDG8",
+"note": ""
+},
+{
+"id": "A-55",
+"lvl": "A",
+"n": "Football",
+"u": "http://codeforces.com/contest/43/problem/A",
+"v": "https://www.youtube.com/watch?v=fUOco0Vz584&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-56",
+"lvl": "A",
+"n": "Brain's Photos",
+"u": "http://codeforces.com/contest/707/problem/A",
+"v": "https://www.youtube.com/watch?v=cCraOn4wjAs",
+"note": ""
+},
+{
+"id": "A-57",
+"lvl": "A",
+"n": "Dubstep",
+"u": "http://codeforces.com/contest/208/problem/A",
+"v": "https://www.youtube.com/watch?v=M4umpd8utSA",
+"note": ""
+},
+{
+"id": "A-58",
+"lvl": "A",
+"n": "Valera and X",
+"u": "http://codeforces.com/contest/404/problem/A",
+"v": "https://www.youtube.com/watch?v=vLEXMm860gQ",
+"note": ""
+},
+{
+"id": "A-59",
+"lvl": "A",
+"n": "Arpa’s hard exam and Mehrdad’s naive cheat",
+"u": "http://codeforces.com/contest/742/problem/A",
+"v": "https://www.youtube.com/watch?v=kdJGLjKy54o",
+"note": ""
+},
+{
+"id": "A-60",
+"lvl": "A",
+"n": "Calculating Function",
+"u": "http://codeforces.com/contest/486/problem/A",
+"v": "https://www.youtube.com/watch?v=IByiomshI2o",
+"note": ""
+},
+{
+"id": "A-61",
+"lvl": "A",
+"n": "Theatre Square",
+"u": "http://codeforces.com/contest/1/problem/A",
+"v": "https://www.youtube.com/watch?v=C5qZwZYPMJY",
+"note": ""
+},
+{
+"id": "A-62",
+"lvl": "A",
+"n": "Anton and Polyhedrons",
+"u": "http://codeforces.com/contest/785/problem/A",
+"v": "https://www.youtube.com/watch?v=PgEnG308Hf4",
+"note": ""
+},
+{
+"id": "A-63",
+"lvl": "A",
+"n": "Panoramix's Prediction",
+"u": "http://codeforces.com/contest/80/problem/A",
+"v": "https://www.youtube.com/watch?v=eBT7tgXcd2I",
+"note": ""
+},
+{
+"id": "A-64",
+"lvl": "A",
+"n": "Counterexample",
+"u": "http://codeforces.com/contest/483/problem/A",
+"v": "https://www.youtube.com/watch?v=hWzHWVd9jI8",
+"note": ""
+},
+{
+"id": "A-65",
+"lvl": "A",
+"n": "Wasted Time",
+"u": "http://codeforces.com/contest/127/problem/A",
+"v": "https://www.youtube.com/watch?v=2CUN12WrNr4",
+"note": ""
+},
+{
+"id": "A-66",
+"lvl": "A",
+"n": "Points in Figures: Rectangles",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=417",
+"v": "",
+"note": ""
+},
+{
+"id": "A-67",
+"lvl": "A",
+"n": "Overlapping Rectangles",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=401",
+"v": "https://www.youtube.com/watch?v=NOZxcOu25Iw",
+"note": ""
+},
+{
+"id": "A-68",
+"lvl": "A",
+"n": "Fancy Fence",
+"u": "http://codeforces.com/contest/270/problem/A",
+"v": "https://www.youtube.com/watch?v=ShgpJWttyxw",
+"note": ""
+},
+{
+"id": "A-69",
+"lvl": "A",
+"n": "Pouring Rain",
+"u": "http://codeforces.com/contest/667/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-70",
+"lvl": "A",
+"n": "Fourth Point !!",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1183",
+"v": "https://www.youtube.com/watch?v=QkYkuhUHMQA&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-71",
+"lvl": "A",
+"n": "Good Number",
+"u": "http://codeforces.com/contest/365/problem/A",
+"v": "https://www.youtube.com/watch?v=W5SLLnni1KM&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-72",
+"lvl": "A",
+"n": "Dice Tower",
+"u": "http://codeforces.com/contest/225/problem/A",
+"v": "https://www.youtube.com/watch?v=AU4cdWZrKNA&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-73",
+"lvl": "A",
+"n": "Alyona and Numbers",
+"u": "http://codeforces.com/contest/682/problem/A",
+"v": "https://www.youtube.com/watch?v=05ZIXw2G4Pw&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-74",
+"lvl": "A",
+"n": "Mountain Scenery",
+"u": "http://codeforces.com/contest/218/problem/A",
+"v": "https://www.youtube.com/watch?v=qmGhxFPv5GI&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-75",
+"lvl": "A",
+"n": "Help Vasilisa the Wise 2",
+"u": "http://codeforces.com/contest/143/problem/A",
+"v": "https://www.youtube.com/watch?v=cmMkGSMHTKE",
+"note": ""
+},
+{
+"id": "A-76",
+"lvl": "A",
+"n": "Chewbaсca and Number",
+"u": "http://codeforces.com/contest/514/problem/A",
+"v": "https://www.youtube.com/watch?v=wU51frCexTY&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-77",
+"lvl": "A",
+"n": "Ksenia and Pan Scales",
+"u": "http://codeforces.com/contest/382/problem/A",
+"v": "https://www.youtube.com/watch?v=6xkV-GeRs2o&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-78",
+"lvl": "A",
+"n": "Launch of Collider",
+"u": "http://codeforces.com/contest/699/problem/A",
+"v": "https://www.youtube.com/watch?v=2xSkHmA5z8s",
+"note": ""
+},
+{
+"id": "A-79",
+"lvl": "A",
+"n": "Polo the Penguin and Segments",
+"u": "http://codeforces.com/contest/289/problem/A",
+"v": "https://www.youtube.com/watch?v=EjH3kDiEpS0",
+"note": ""
+},
+{
+"id": "A-80",
+"lvl": "A",
+"n": "IQ Test",
+"u": "http://codeforces.com/contest/287/problem/A",
+"v": "https://www.youtube.com/watch?v=n7uY7HC4XIM",
+"note": ""
+},
+{
+"id": "A-81",
+"lvl": "A",
+"n": "Yaroslav and Permutations",
+"u": "http://codeforces.com/contest/296/problem/A",
+"v": "https://www.youtube.com/watch?v=kdgWBRPqMfo",
+"note": ""
+},
+{
+"id": "A-82",
+"lvl": "A",
+"n": "Snow Footprints",
+"u": "http://codeforces.com/contest/298/problem/A",
+"v": "https://www.youtube.com/watch?v=oX_hPHnYgMA",
+"note": ""
+},
+{
+"id": "A-83",
+"lvl": "A",
+"n": "Raising Bacteria",
+"u": "http://codeforces.com/contest/579/problem/A",
+"v": "https://www.youtube.com/watch?v=UWMDrh1shXg",
+"note": ""
+},
+{
+"id": "A-84",
+"lvl": "A",
+"n": "BowWow and the Timetable",
+"u": "https://codeforces.com/contest/1204/problem/A",
+"v": "https://www.youtube.com/watch?v=4ITr6GaZP",
+"note": ""
+},
+{
+"id": "A-85",
+"lvl": "A",
+"n": "Balanced Rating Changes",
+"u": "https://codeforces.com/contest/1237/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-86",
+"lvl": "A",
+"n": "The Playboy Chimp",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1552",
+"v": "https://www.youtube.com/watch?v=OsfeunBJFzw",
+"note": ""
+},
+{
+"id": "A-87",
+"lvl": "A",
+"n": "Pipeline",
+"u": "http://codeforces.com/contest/287/problem/B",
+"v": "https://www.youtube.com/watch?v=mhrz7F01Vqs",
+"note": ""
+},
+{
+"id": "A-88",
+"lvl": "A",
+"n": "Burning Midnight Oil",
+"u": "https://codeforces.com/contest/165/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "A-89",
+"lvl": "A",
+"n": "Aggressive cows",
+"u": "http://www.spoj.com/problems/AGGRCOW/",
+"v": "https://www.youtube.com/watch?v=2R9L6mVal9U",
+"note": ""
+},
+{
+"id": "A-90",
+"lvl": "A",
+"n": "Word Capitalization",
+"u": "http://codeforces.com/contest/281/problem/A",
+"v": "https://www.youtube.com/watch?v=GctpZIJ8xBA",
+"note": "Optional Problems"
+},
+{
+"id": "A-91",
+"lvl": "A",
+"n": "Next Round",
+"u": "http://codeforces.com/contest/158/problem/A",
+"v": "https://www.youtube.com/watch?v=jwF2F5D8j9o",
+"note": ""
+},
+{
+"id": "A-92",
+"lvl": "A",
+"n": "Young Physicist",
+"u": "http://codeforces.com/contest/69/problem/A",
+"v": "https://www.youtube.com/watch?v=L8pMTIq7DFM",
+"note": ""
+},
+{
+"id": "A-93",
+"lvl": "A",
+"n": "Bit++",
+"u": "http://codeforces.com/contest/282/problem/A",
+"v": "https://www.youtube.com/watch?v=5TyT1RIv3wM",
+"note": ""
+},
+{
+"id": "A-94",
+"lvl": "A",
+"n": "Case of the Zeros and Ones",
+"u": "http://codeforces.com/contest/556/problem/A",
+"v": "https://www.youtube.com/watch?v=rud5ZbfjBxg",
+"note": ""
+},
+{
+"id": "A-95",
+"lvl": "A",
+"n": "Translation",
+"u": "http://codeforces.com/contest/41/problem/A",
+"v": "https://www.youtube.com/watch?v=2rXyyB_2zX8",
+"note": ""
+},
+{
+"id": "A-96",
+"lvl": "A",
+"n": "String Task",
+"u": "http://codeforces.com/contest/118/problem/A",
+"v": "https://www.youtube.com/watch?v=fiYo2lKksN0",
+"note": ""
+},
+{
+"id": "A-97",
+"lvl": "A",
+"n": "Laptops",
+"u": "http://codeforces.com/contest/456/problem/A",
+"v": "https://www.youtube.com/watch?v=_Ab4PUC2vMk",
+"note": ""
+},
+{
+"id": "A-98",
+"lvl": "A",
+"n": "Left-handers, Right-handers and Ambidexters",
+"u": "http://codeforces.com/contest/950/problem/A",
+"v": "https://www.youtube.com/watch?v=YQ48TRf4-T8&feature=youtu.be",
+"note": ""
+},
+{
+"id": "A-99",
+"lvl": "A",
+"n": "George and Accommodation",
+"u": "http://codeforces.com/contest/467/problem/A",
+"v": "https://www.youtube.com/watch?v=ueGooXZFeTE",
+"note": ""
+},
+{
+"id": "A-100",
+"lvl": "A",
+"n": "Vitaliy and Pie",
+"u": "http://codeforces.com/contest/525/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-101",
+"lvl": "A",
+"n": "Vasya the Hipster",
+"u": "http://codeforces.com/contest/581/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-102",
+"lvl": "A",
+"n": "Fox And Snake",
+"u": "http://codeforces.com/contest/510/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-103",
+"lvl": "A",
+"n": "The New Year: Meeting Friends",
+"u": "http://codeforces.com/contest/723/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-104",
+"lvl": "A",
+"n": "Elephant",
+"u": "http://codeforces.com/contest/617/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-105",
+"lvl": "A",
+"n": "Greg's Workout",
+"u": "http://codeforces.com/contest/255/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-106",
+"lvl": "A",
+"n": "Ultra-Fast Mathematician",
+"u": "http://codeforces.com/contest/61/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-107",
+"lvl": "A",
+"n": "Little Pony and Crystal Mine",
+"u": "http://codeforces.com/contest/454/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-108",
+"lvl": "A",
+"n": "One-dimensional Japanese Crossword",
+"u": "http://codeforces.com/contest/721/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-109",
+"lvl": "A",
+"n": "Soldier and Bananas",
+"u": "http://codeforces.com/contest/546/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-110",
+"lvl": "A",
+"n": "Bus to Udayland",
+"u": "http://codeforces.com/contest/711/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-111",
+"lvl": "A",
+"n": "Cookies",
+"u": "http://codeforces.com/contest/129/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-112",
+"lvl": "A",
+"n": "Second Order Statistics",
+"u": "http://codeforces.com/contest/22/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-113",
+"lvl": "A",
+"n": "Nearly Lucky Number",
+"u": "http://codeforces.com/contest/110/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-114",
+"lvl": "A",
+"n": "Playing with Dice",
+"u": "http://codeforces.com/contest/378/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-115",
+"lvl": "A",
+"n": "A Good Contest",
+"u": "http://codeforces.com/contest/681/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-116",
+"lvl": "A",
+"n": "Beautiful Year",
+"u": "http://codeforces.com/contest/271/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-117",
+"lvl": "A",
+"n": "Far Relative’s Birthday Cake",
+"u": "http://codeforces.com/contest/629/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-118",
+"lvl": "A",
+"n": "Mashmokh and Lights",
+"u": "http://codeforces.com/contest/415/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-119",
+"lvl": "A",
+"n": "Triangular numbers",
+"u": "http://codeforces.com/contest/47/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-120",
+"lvl": "A",
+"n": "Roma and Lucky Numbers",
+"u": "http://codeforces.com/contest/262/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-121",
+"lvl": "A",
+"n": "Toy Army",
+"u": "http://codeforces.com/contest/84/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-122",
+"lvl": "A",
+"n": "Levko and Table",
+"u": "http://codeforces.com/contest/361/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-123",
+"lvl": "A",
+"n": "Cards",
+"u": "http://codeforces.com/contest/701/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-124",
+"lvl": "A",
+"n": "Wizards' Duel",
+"u": "http://codeforces.com/contest/591/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-125",
+"lvl": "A",
+"n": "Combination Lock",
+"u": "http://codeforces.com/contest/540/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-126",
+"lvl": "A",
+"n": "Summer Camp",
+"u": "http://codeforces.com/contest/672/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-127",
+"lvl": "A",
+"n": "Soft Drinking",
+"u": "http://codeforces.com/contest/151/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-128",
+"lvl": "A",
+"n": "Coder",
+"u": "http://codeforces.com/contest/384/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-129",
+"lvl": "A",
+"n": "GukiZ and Contest",
+"u": "http://codeforces.com/contest/551/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-130",
+"lvl": "A",
+"n": "Circle Line",
+"u": "http://codeforces.com/contest/278/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-131",
+"lvl": "A",
+"n": "Patrick and Shopping",
+"u": "http://codeforces.com/contest/599/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-132",
+"lvl": "A",
+"n": "Choosing Teams",
+"u": "http://codeforces.com/contest/432/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-133",
+"lvl": "A",
+"n": "Vanya and Cubes",
+"u": "http://codeforces.com/contest/492/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-134",
+"lvl": "A",
+"n": "Insomnia cure",
+"u": "http://codeforces.com/contest/148/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-135",
+"lvl": "A",
+"n": "Cakeminator",
+"u": "http://codeforces.com/contest/330/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-136",
+"lvl": "A",
+"n": "Flag",
+"u": "http://codeforces.com/contest/16/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-137",
+"lvl": "A",
+"n": "Cupboards",
+"u": "http://codeforces.com/contest/248/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-138",
+"lvl": "A",
+"n": "Soroban",
+"u": "http://codeforces.com/contest/363/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-139",
+"lvl": "A",
+"n": "Amusing Joke",
+"u": "http://codeforces.com/contest/141/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-140",
+"lvl": "A",
+"n": "Lights Out",
+"u": "http://codeforces.com/contest/275/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-141",
+"lvl": "A",
+"n": "Lunch Rush",
+"u": "http://codeforces.com/contest/276/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-142",
+"lvl": "A",
+"n": "Duff and Meat",
+"u": "http://codeforces.com/contest/588/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-143",
+"lvl": "A",
+"n": "Vanya and Cards",
+"u": "http://codeforces.com/contest/401/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-144",
+"lvl": "A",
+"n": "Squats",
+"u": "http://codeforces.com/contest/424/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-145",
+"lvl": "A",
+"n": "Arrival of the General",
+"u": "http://codeforces.com/contest/144/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-146",
+"lvl": "A",
+"n": "Sinking Ship",
+"u": "http://codeforces.com/contest/63/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-147",
+"lvl": "A",
+"n": "LLPS",
+"u": "http://codeforces.com/contest/202/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-148",
+"lvl": "A",
+"n": "Candy Bags",
+"u": "http://codeforces.com/contest/334/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-149",
+"lvl": "A",
+"n": "Game With Sticks",
+"u": "http://codeforces.com/contest/451/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-150",
+"lvl": "A",
+"n": "Vasya and Socks",
+"u": "http://codeforces.com/contest/460/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-151",
+"lvl": "A",
+"n": "Dima and Friends",
+"u": "http://codeforces.com/contest/272/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-152",
+"lvl": "A",
+"n": "Nicholas and Permutation",
+"u": "http://codeforces.com/contest/676/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-153",
+"lvl": "A",
+"n": "Toy Cars",
+"u": "http://codeforces.com/contest/545/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-154",
+"lvl": "A",
+"n": "DZY Loves Hash",
+"u": "http://codeforces.com/contest/447/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-155",
+"lvl": "A",
+"n": "HQ9+",
+"u": "http://codeforces.com/contest/133/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-156",
+"lvl": "A",
+"n": "Holidays",
+"u": "http://codeforces.com/contest/670/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-157",
+"lvl": "A",
+"n": "Dividing Orange",
+"u": "http://codeforces.com/contest/244/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-158",
+"lvl": "A",
+"n": "Haiku",
+"u": "http://codeforces.com/contest/78/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-159",
+"lvl": "A",
+"n": "System of Equations",
+"u": "http://codeforces.com/contest/214/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-160",
+"lvl": "A",
+"n": "IQ test",
+"u": "http://codeforces.com/contest/25/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-161",
+"lvl": "A",
+"n": "Contest",
+"u": "http://codeforces.com/contest/501/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-162",
+"lvl": "A",
+"n": "Restoring Password",
+"u": "http://codeforces.com/contest/94/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-163",
+"lvl": "A",
+"n": "Valera and Plates",
+"u": "http://codeforces.com/contest/369/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-164",
+"lvl": "A",
+"n": "Minimum Difficulty",
+"u": "http://codeforces.com/contest/496/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-165",
+"lvl": "A",
+"n": "Little Elephant and Function",
+"u": "http://codeforces.com/contest/221/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-166",
+"lvl": "A",
+"n": "Collecting Beats is Fun",
+"u": "http://codeforces.com/contest/373/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-167",
+"lvl": "A",
+"n": "Letter",
+"u": "http://codeforces.com/contest/14/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-168",
+"lvl": "A",
+"n": "Kefa and First Steps",
+"u": "http://codeforces.com/contest/580/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-169",
+"lvl": "A",
+"n": "Ilya and Bank Account",
+"u": "http://codeforces.com/contest/313/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-170",
+"lvl": "A",
+"n": "Uncowed Forces",
+"u": "http://codeforces.com/contest/604/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-171",
+"lvl": "A",
+"n": "Reconnaissance 2",
+"u": "http://codeforces.com/contest/34/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-172",
+"lvl": "A",
+"n": "Lucky Ticket",
+"u": "http://codeforces.com/contest/146/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-173",
+"lvl": "A",
+"n": "Chat room",
+"u": "http://codeforces.com/contest/58/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-174",
+"lvl": "A",
+"n": "George and Sleep",
+"u": "http://codeforces.com/contest/387/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-175",
+"lvl": "A",
+"n": "Ostap and Grasshopper",
+"u": "http://codeforces.com/contest/735/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-176",
+"lvl": "A",
+"n": "The number of positions",
+"u": "http://codeforces.com/contest/124/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-177",
+"lvl": "A",
+"n": "Table",
+"u": "http://codeforces.com/contest/359/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-178",
+"lvl": "A",
+"n": "Tavas and Nafas",
+"u": "http://codeforces.com/contest/535/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-179",
+"lvl": "A",
+"n": "Watermelon",
+"u": "http://codeforces.com/contest/4/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-180",
+"lvl": "A",
+"n": "Let's Watch Football",
+"u": "http://codeforces.com/contest/195/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-181",
+"lvl": "A",
+"n": "Initial Bet",
+"u": "http://codeforces.com/contest/478/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-182",
+"lvl": "A",
+"n": "Saitama Destroys Hotel",
+"u": "http://codeforces.com/contest/608/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-183",
+"lvl": "A",
+"n": "Queue on Bus Stop",
+"u": "http://codeforces.com/contest/435/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-184",
+"lvl": "A",
+"n": "Bicycle Chain",
+"u": "http://codeforces.com/contest/215/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-185",
+"lvl": "A",
+"n": "Little Elephant and Rozdil",
+"u": "http://codeforces.com/contest/205/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-186",
+"lvl": "A",
+"n": "Amr and Music",
+"u": "http://codeforces.com/contest/507/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-187",
+"lvl": "A",
+"n": "Marks",
+"u": "http://codeforces.com/contest/152/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-188",
+"lvl": "A",
+"n": "Postcards and photos",
+"u": "http://codeforces.com/contest/137/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-189",
+"lvl": "A",
+"n": "Business trip",
+"u": "http://codeforces.com/contest/149/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-190",
+"lvl": "A",
+"n": "Drazil and Date",
+"u": "http://codeforces.com/contest/515/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-191",
+"lvl": "A",
+"n": "Multiplication Table",
+"u": "http://codeforces.com/contest/577/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-192",
+"lvl": "A",
+"n": "Exam",
+"u": "http://codeforces.com/contest/534/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-193",
+"lvl": "A",
+"n": "Alena's Schedule",
+"u": "http://codeforces.com/contest/586/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-194",
+"lvl": "A",
+"n": "Interview",
+"u": "http://codeforces.com/contest/631/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-195",
+"lvl": "A",
+"n": "Lucky Division",
+"u": "http://codeforces.com/contest/122/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-196",
+"lvl": "A",
+"n": "Appleman and Easy Task",
+"u": "http://codeforces.com/contest/462/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-197",
+"lvl": "A",
+"n": "Vasya and Digital Root",
+"u": "http://codeforces.com/contest/355/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-198",
+"lvl": "A",
+"n": "Parallelepiped",
+"u": "http://codeforces.com/contest/224/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-199",
+"lvl": "A",
+"n": "Group of Students",
+"u": "http://codeforces.com/contest/357/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-200",
+"lvl": "A",
+"n": "Joysticks",
+"u": "http://codeforces.com/contest/651/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-201",
+"lvl": "A",
+"n": "Array",
+"u": "http://codeforces.com/contest/300/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-202",
+"lvl": "A",
+"n": "Round House",
+"u": "http://codeforces.com/contest/659/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-203",
+"lvl": "A",
+"n": "Lala Land and Apple Trees",
+"u": "http://codeforces.com/contest/558/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-204",
+"lvl": "A",
+"n": "Autocomplete",
+"u": "http://codeforces.com/contest/53/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-205",
+"lvl": "A",
+"n": "Digital Counter",
+"u": "http://codeforces.com/contest/495/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "A-206",
+"lvl": "A",
+"n": "Life Without Zeros",
+"u": "http://codeforces.com/contest/75/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "B-1",
+"lvl": "B",
+"n": "Petya and Countryside",
+"u": "http://codeforces.com/contest/66/problem/B",
+"v": "https://www.youtube.com/watch?v=XRgCL-gVU7M&feature=youtu.be",
+"note": "Study STL"
+},
+{
+"id": "B-2",
+"lvl": "B",
+"n": "Bear and Finding Criminals",
+"u": "http://codeforces.com/contest/680/problem/B",
+"v": "https://www.youtube.com/watch?v=oKRNtI-ZI5g&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-3",
+"lvl": "B",
+"n": "Burglar and Matches",
+"u": "http://codeforces.com/contest/16/problem/B",
+"v": "https://www.youtube.com/watch?v=eDg_yuWBS8o&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-4",
+"lvl": "B",
+"n": "Caisa and Pylons",
+"u": "http://codeforces.com/contest/463/problem/B",
+"v": "https://www.youtube.com/watch?v=c6X5U5HATAA",
+"note": ""
+},
+{
+"id": "B-5",
+"lvl": "B",
+"n": "Sum of Digits",
+"u": "http://codeforces.com/contest/102/problem/B",
+"v": "https://www.youtube.com/watch?v=_qdIm9Yj9_U",
+"note": ""
+},
+{
+"id": "B-6",
+"lvl": "B",
+"n": "Coins",
+"u": "http://codeforces.com/contest/47/problem/B",
+"v": "https://www.youtube.com/watch?v=lvK0ZlpWeEY&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-7",
+"lvl": "B",
+"n": "Effective Approach",
+"u": "http://codeforces.com/contest/227/problem/B",
+"v": "https://www.youtube.com/watch?v=76gg4S0A2nk",
+"note": ""
+},
+{
+"id": "B-8",
+"lvl": "B",
+"n": "Easter Eggs",
+"u": "http://codeforces.com/contest/78/problem/B",
+"v": "https://www.youtube.com/watch?v=rJN_rI2xiV4",
+"note": ""
+},
+{
+"id": "B-9",
+"lvl": "B",
+"n": "Decoding",
+"u": "http://codeforces.com/contest/746/problem/B",
+"v": "https://www.youtube.com/watch?v=FI5HvI9SQtA",
+"note": ""
+},
+{
+"id": "B-10",
+"lvl": "B",
+"n": "Big Mod",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=310",
+"v": "https://www.youtube.com/watch?v=YklnFXpq0ZE",
+"note": ""
+},
+{
+"id": "B-11",
+"lvl": "B",
+"n": "Combinations",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=305",
+"v": "",
+"note": ""
+},
+{
+"id": "B-12",
+"lvl": "B",
+"n": "Pi",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=353",
+"v": "https://www.youtube.com/watch?v=NmumgTB7B9c&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-13",
+"lvl": "B",
+"n": "Adding Reversed Numbers",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=654",
+"v": "",
+"note": ""
+},
+{
+"id": "B-14",
+"lvl": "B",
+"n": "Taxi",
+"u": "http://acm.timus.ru/problem.aspx?space=1&num=1607",
+"v": "",
+"note": ""
+},
+{
+"id": "B-15",
+"lvl": "B",
+"n": "The Drunk Jailer",
+"u": "https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=558",
+"v": "",
+"note": ""
+},
+{
+"id": "B-16",
+"lvl": "B",
+"n": "Vanya and Lanterns",
+"u": "http://codeforces.com/contest/492/problem/B",
+"v": "https://www.youtube.com/watch?v=i4fMKTt8e84",
+"note": ""
+},
+{
+"id": "B-17",
+"lvl": "B",
+"n": "Kuriyama Mirai's Stones",
+"u": "http://codeforces.com/contest/433/problem/B",
+"v": "https://www.youtube.com/watch?v=hqOqr6vFPp8",
+"note": ""
+},
+{
+"id": "B-18",
+"lvl": "B",
+"n": "Fence",
+"u": "http://codeforces.com/contest/363/problem/B",
+"v": "https://www.youtube.com/watch?v=uwbfFMVMYBg&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-19",
+"lvl": "B",
+"n": "President's Office",
+"u": "http://codeforces.com/contest/6/problem/B",
+"v": "https://www.youtube.com/watch?v=FTM7HQahAc8&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-20",
+"lvl": "B",
+"n": "Lovely Palindromes",
+"u": "http://codeforces.com/contest/688/problem/B",
+"v": "https://www.youtube.com/watch?v=sy_g77hnbaA",
+"note": ""
+},
+{
+"id": "B-21",
+"lvl": "B",
+"n": "Sort the Array",
+"u": "http://codeforces.com/contest/451/problem/B",
+"v": "https://www.youtube.com/watch?v=I_WHkB7Aeeo",
+"note": ""
+},
+{
+"id": "B-22",
+"lvl": "B",
+"n": "Summer sell-off",
+"u": "http://codeforces.com/contest/810/problem/B",
+"v": "https://www.youtube.com/watch?v=cFqla_dXSBs",
+"note": ""
+},
+{
+"id": "B-23",
+"lvl": "B",
+"n": "Colorful Field",
+"u": "http://codeforces.com/contest/79/problem/B",
+"v": "https://www.youtube.com/watch?v=QIANdSy3nQg",
+"note": ""
+},
+{
+"id": "B-24",
+"lvl": "B",
+"n": "Keyboard",
+"u": "http://codeforces.com/contest/88/problem/B",
+"v": "https://www.youtube.com/watch?v=IlM9o1-xgE4&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-25",
+"lvl": "B",
+"n": "Mahmoud and a Triangle",
+"u": "http://codeforces.com/contest/766/problem/B",
+"v": "https://www.youtube.com/watch?v=dCChUGZjaS4",
+"note": ""
+},
+{
+"id": "B-26",
+"lvl": "B",
+"n": "Tic-Tac-Toe ( I )",
+"u": "http://www.spoj.com/problems/TOE1/",
+"v": "https://www.youtube.com/watch?v=VM2c3csK3Ps",
+"note": ""
+},
+{
+"id": "B-27",
+"lvl": "B",
+"n": "Tic-Tac-Toe ( II )",
+"u": "http://www.spoj.com/problems/TOE2/",
+"v": "https://www.youtube.com/watch?v=LleR_xaCfMY&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-28",
+"lvl": "B",
+"n": "Knight Moves",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=380",
+"v": "https://www.youtube.com/watch?v=_S7BCbISrdo&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-29",
+"lvl": "B",
+"n": "King's Path",
+"u": "http://codeforces.com/contest/242/problem/C",
+"v": "https://www.youtube.com/watch?v=KmxeOFQ_4Rw",
+"note": ""
+},
+{
+"id": "B-30",
+"lvl": "B",
+"n": "Bookworm",
+"u": "http://xoptutorials.com/index.php/2017/01/01/timus1638/",
+"v": "",
+"note": ""
+},
+{
+"id": "B-31",
+"lvl": "B",
+"n": "Sol",
+"u": "https://github.com/Ownography/CP/blob/master/SPOJ%20POSTERIN",
+"v": "",
+"note": "UVA 10461"
+},
+{
+"id": "B-32",
+"lvl": "B",
+"n": "Students and Shoelaces",
+"u": "http://codeforces.com/contest/129/problem/B",
+"v": "https://www.youtube.com/watch?v=si51JINxbpk&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-33",
+"lvl": "B",
+"n": "Dreamoon and WiFi",
+"u": "http://codeforces.com/contest/476/problem/B",
+"v": "https://www.youtube.com/watch?v=uzA2fH9Ol7I&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-34",
+"lvl": "B",
+"n": "Chat Online",
+"u": "http://codeforces.com/contest/469/problem/B",
+"v": "https://www.youtube.com/watch?v=7ns-xfWB-8g",
+"note": ""
+},
+{
+"id": "B-35",
+"lvl": "B",
+"n": "Olympic Medal",
+"u": "http://codeforces.com/contest/215/problem/B",
+"v": "https://www.youtube.com/watch?v=9PMRkDH1SAY&t=4s",
+"note": ""
+},
+{
+"id": "B-36",
+"lvl": "B",
+"n": "Filya and Homework",
+"u": "http://codeforces.com/contest/714/problem/B",
+"v": "https://www.youtube.com/watch?v=aDDoryh3x_g",
+"note": ""
+},
+{
+"id": "B-37",
+"lvl": "B",
+"n": "Inna and New Matrix of Candies",
+"u": "http://codeforces.com/contest/400/problem/B",
+"v": "https://www.youtube.com/watch?v=ZWL57YYKwUM&t=1s",
+"note": ""
+},
+{
+"id": "B-38",
+"lvl": "B",
+"n": "Steps",
+"u": "http://codeforces.com/contest/152/problem/B",
+"v": "https://www.youtube.com/watch?v=PNB_OSbdCpQ&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-39",
+"lvl": "B",
+"n": "Growing Mushrooms",
+"u": "http://codeforces.com/contest/186/problem/B",
+"v": "https://www.youtube.com/watch?v=WdzdNdsaku4",
+"note": ""
+},
+{
+"id": "B-40",
+"lvl": "B",
+"n": "Escape",
+"u": "http://codeforces.com/contest/148/problem/B",
+"v": "https://www.youtube.com/watch?v=IVVN9u6PGJM&feature=youtu.be#_=_",
+"note": ""
+},
+{
+"id": "B-41",
+"lvl": "B",
+"n": "Vacations",
+"u": "http://codeforces.com/contest/699/problem/C",
+"v": "https://www.youtube.com/watch?v=1j3srLj-C5Q",
+"note": "Review - Recursion - Don't feel bad for missing half of it"
+},
+{
+"id": "B-42",
+"lvl": "B",
+"n": "Woodcutters",
+"u": "http://codeforces.com/contest/545/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "B-43",
+"lvl": "B",
+"n": "Barcode",
+"u": "http://codeforces.com/contest/225/problem/C",
+"v": "https://www.youtube.com/watch?v=O7Tja1S5IYQ",
+"note": ""
+},
+{
+"id": "B-44",
+"lvl": "B",
+"n": "Continents",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2035",
+"v": "https://www.youtube.com/watch?v=vLuFqaQ40RI",
+"note": ""
+},
+{
+"id": "B-45",
+"lvl": "B",
+"n": "Brownie Points",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1806",
+"v": "https://www.youtube.com/watch?v=VZ7kCc80C6o&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-46",
+"lvl": "B",
+"n": "Hanoi Tower",
+"u": "http://acm.timus.ru/problem.aspx?space=1&num=1054",
+"v": "",
+"note": ""
+},
+{
+"id": "B-47",
+"lvl": "B",
+"n": "Roma and Changing Signs",
+"u": "http://codeforces.com/contest/262/problem/B",
+"v": "https://www.youtube.com/watch?v=6Ic_MPWfhEg",
+"note": ""
+},
+{
+"id": "B-48",
+"lvl": "B",
+"n": "Bear and Strings",
+"u": "http://codeforces.com/contest/385/problem/B",
+"v": "https://www.youtube.com/watch?v=hTUYMzcMuvA",
+"note": ""
+},
+{
+"id": "B-49",
+"lvl": "B",
+"n": "I.O.U.",
+"u": "http://codeforces.com/contest/376/problem/B",
+"v": "https://www.youtube.com/watch?v=d962qNWSvas&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-50",
+"lvl": "B",
+"n": "Jeff and Periods",
+"u": "http://codeforces.com/contest/352/problem/B",
+"v": "https://www.youtube.com/watch?v=7xgzxrYuwUc",
+"note": ""
+},
+{
+"id": "B-51",
+"lvl": "B",
+"n": "Meeting",
+"u": "http://codeforces.com/contest/144/problem/B",
+"v": "https://www.youtube.com/watch?v=9fpKWAPudyo&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-52",
+"lvl": "B",
+"n": "Chocolate",
+"u": "http://codeforces.com/contest/617/problem/B",
+"v": "https://www.youtube.com/watch?v=APkfGgJJVCc",
+"note": ""
+},
+{
+"id": "B-53",
+"lvl": "B",
+"n": "Easy Number Challenge",
+"u": "http://codeforces.com/contest/236/problem/B",
+"v": "https://www.youtube.com/watch?v=Tv2JpMqQWYg",
+"note": ""
+},
+{
+"id": "B-54",
+"lvl": "B",
+"n": "Han Solo and Lazer Gun",
+"u": "http://codeforces.com/contest/514/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-55",
+"lvl": "B",
+"n": "Physics Practical",
+"u": "http://codeforces.com/contest/253/problem/B",
+"v": "https://www.youtube.com/watch?v=ZR0IxC_xoFk",
+"note": ""
+},
+{
+"id": "B-56",
+"lvl": "B",
+"n": "Two Buttons",
+"u": "http://codeforces.com/contest/520/problem/B",
+"v": "https://www.youtube.com/watch?v=tMsOxSRU4Sk",
+"note": ""
+},
+{
+"id": "B-57",
+"lvl": "B",
+"n": "Intersecting Lines",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=314",
+"v": "https://www.youtube.com/watch?v=1Vi2h7dKdEQ",
+"note": ""
+},
+{
+"id": "B-58",
+"lvl": "B",
+"n": "The Stern-Brocot Number",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1018",
+"v": "",
+"note": ""
+},
+{
+"id": "B-59",
+"lvl": "B",
+"n": "Mr. Kitayuta's Colorful Graph",
+"u": "http://codeforces.com/contest/505/problem/B",
+"v": "https://www.youtube.com/watch?v=4516VTXcDJM&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-60",
+"lvl": "B",
+"n": "DZY Loves Chemistry",
+"u": "http://codeforces.com/contest/445/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-61",
+"lvl": "B",
+"n": "Kolya and Tanya",
+"u": "http://codeforces.com/contest/584/problem/B",
+"v": "https://www.youtube.com/watch?v=-Dh_FyJiJ9Q",
+"note": ""
+},
+{
+"id": "B-62",
+"lvl": "B",
+"n": "Suffix Structures",
+"u": "http://codeforces.com/contest/448/problem/B",
+"v": "https://www.youtube.com/watch?v=-J0VaYdgbRc",
+"note": ""
+},
+{
+"id": "B-63",
+"lvl": "B",
+"n": "Complete the Word",
+"u": "http://codeforces.com/contest/716/problem/B",
+"v": "https://www.youtube.com/watch?v=lu6BhwVMNhw",
+"note": ""
+},
+{
+"id": "B-64",
+"lvl": "B",
+"n": "Sea and Islands",
+"u": "http://codeforces.com/contest/544/problem/B",
+"v": "https://www.youtube.com/watch?v=7MC9PFQTlxs",
+"note": ""
+},
+{
+"id": "B-65",
+"lvl": "B",
+"n": "Hopscotch",
+"u": "http://codeforces.com/contest/141/problem/B",
+"v": "https://www.youtube.com/watch?v=edI2c3Myaek&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-66",
+"lvl": "B",
+"n": "Valera and Contest",
+"u": "http://codeforces.com/contest/369/problem/B",
+"v": "https://www.youtube.com/watch?v=1CHX-WYiQvA",
+"note": ""
+},
+{
+"id": "B-67",
+"lvl": "B",
+"n": "Bear and Friendship Condition",
+"u": "http://codeforces.com/contest/791/problem/B",
+"v": "https://www.youtube.com/watch?v=3tVJoeUE0Ag&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-68",
+"lvl": "B",
+"n": "Preparing Olympiad",
+"u": "http://codeforces.com/contest/550/problem/B",
+"v": "https://www.youtube.com/watch?v=o5fKByvQguE",
+"note": ""
+},
+{
+"id": "B-69",
+"lvl": "B",
+"n": "Highways",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1088",
+"v": "https://www.youtube.com/watch?v=yNkLz4OVXtI",
+"note": ""
+},
+{
+"id": "B-70",
+"lvl": "B",
+"n": "ACM contest and Blackout",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1541",
+"v": "https://www.youtube.com/watch?v=94EApxauQQE&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-71",
+"lvl": "B",
+"n": "Virtual Friends",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2498",
+"v": "https://www.youtube.com/watch?v=kO_XbOt1drc",
+"note": ""
+},
+{
+"id": "B-72",
+"lvl": "B",
+"n": "Arctic Network",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1310",
+"v": "",
+"note": ""
+},
+{
+"id": "B-73",
+"lvl": "B",
+"n": "Trees on the level",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=58",
+"v": "https://www.youtube.com/watch?v=b6D-7cqN2jM",
+"note": ""
+},
+{
+"id": "B-74",
+"lvl": "B",
+"n": "Final Standings",
+"u": "http://acm.timus.ru/problem.aspx?space=1&num=1100",
+"v": "",
+"note": ""
+},
+{
+"id": "B-75",
+"lvl": "B",
+"n": "Farm",
+"u": "http://acm.timus.ru/problem.aspx?space=1&num=1349",
+"v": "",
+"note": ""
+},
+{
+"id": "B-76",
+"lvl": "B",
+"n": "Mashmokh and Tokens",
+"u": "http://codeforces.com/contest/415/problem/B",
+"v": "https://www.youtube.com/watch?v=ZNxSTHmpLGc&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-77",
+"lvl": "B",
+"n": "Approximating a Constant Range",
+"u": "http://codeforces.com/contest/602/problem/B",
+"v": "https://www.youtube.com/watch?v=g93nX3rLVuk#_=_",
+"note": ""
+},
+{
+"id": "B-78",
+"lvl": "B",
+"n": "Gena's Code",
+"u": "http://codeforces.com/contest/614/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-79",
+"lvl": "B",
+"n": "Fox And Two Dots",
+"u": "http://codeforces.com/contest/510/problem/B",
+"v": "https://www.youtube.com/watch?v=LHIZzMjnG0k&feature=youtu.be",
+"note": "OR in Matrix"
+},
+{
+"id": "B-80",
+"lvl": "B",
+"n": "Routine Problem",
+"u": "http://codeforces.com/contest/337/problem/B",
+"v": "https://www.youtube.com/watch?v=NaB4pnNbXEY",
+"note": ""
+},
+{
+"id": "B-81",
+"lvl": "B",
+"n": "Vasya and Wrestling",
+"u": "http://codeforces.com/contest/493/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-82",
+"lvl": "B",
+"n": "Hamming Distance Sum",
+"u": "http://codeforces.com/contest/608/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-83",
+"lvl": "B",
+"n": "Wet Shark and Bishops",
+"u": "http://codeforces.com/contest/621/problem/B",
+"v": "https://www.youtube.com/watch?v=zKne2u4DuIs&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-84",
+"lvl": "B",
+"n": "Kefa and Company",
+"u": "http://codeforces.com/contest/580/problem/B",
+"v": "https://www.youtube.com/watch?v=kUXDNSkFECM",
+"note": ""
+},
+{
+"id": "B-85",
+"lvl": "B",
+"n": "Tavas and SaDDas",
+"u": "http://codeforces.com/contest/535/problem/B",
+"v": "https://www.youtube.com/watch?v=NPVp5BntYZ4",
+"note": ""
+},
+{
+"id": "B-86",
+"lvl": "B",
+"n": "Minimum Ternary String",
+"u": "http://codeforces.com/contest/1009/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-87",
+"lvl": "B",
+"n": "CF1030-D12-B",
+"u": "https://codeforces.com/contest/1030/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-88",
+"lvl": "B",
+"n": "CF1051-D2-B",
+"u": "https://codeforces.com/contest/1051/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-89",
+"lvl": "B",
+"n": "CF1237-D12-B",
+"u": "https://codeforces.com/contest/1237/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-90",
+"lvl": "B",
+"n": "Painting Eggs",
+"u": "http://codeforces.com/contest/282/problem/B",
+"v": "https://www.youtube.com/watch?v=iXxP_liQklk",
+"note": ""
+},
+{
+"id": "B-91",
+"lvl": "B",
+"n": "Pasha Maximizes",
+"u": "http://codeforces.com/contest/435/problem/B",
+"v": "https://www.youtube.com/watch?v=hDsuoSTdytw&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-92",
+"lvl": "B",
+"n": "Little Girl and Game",
+"u": "http://codeforces.com/contest/276/problem/B",
+"v": "https://www.youtube.com/watch?v=WrpG_n0SrbY&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-93",
+"lvl": "B",
+"n": "Pasha and String",
+"u": "http://codeforces.com/contest/525/problem/B",
+"v": "https://www.youtube.com/watch?v=NPVp5BntYZ4",
+"note": ""
+},
+{
+"id": "B-94",
+"lvl": "B",
+"n": "Booking System",
+"u": "http://codeforces.com/contest/416/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "B-95",
+"lvl": "B",
+"n": "Vanya and Exams",
+"u": "http://codeforces.com/contest/492/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "B-96",
+"lvl": "B",
+"n": "The Skyline Problem",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=41",
+"v": "",
+"note": ""
+},
+{
+"id": "B-97",
+"lvl": "B",
+"n": "Hanoi Tower Troubles !",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1217",
+"v": "https://www.youtube.com/watch?v=ygWfse3bBLI&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-98",
+"lvl": "B",
+"n": "Maze Exploration",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=725",
+"v": "https://www.youtube.com/watch?v=khOAL6TflhE&feature=youtu.be",
+"note": ""
+},
+{
+"id": "B-99",
+"lvl": "B",
+"n": "Devu, the Dumb Guy",
+"u": "http://codeforces.com/contest/439/problem/B",
+"v": "https://www.youtube.com/watch?v=KoGeW-vs7VY",
+"note": "Optional Problems"
+},
+{
+"id": "B-100",
+"lvl": "B",
+"n": "Find The Bone",
+"u": "http://codeforces.com/contest/796/problem/B",
+"v": "https://www.youtube.com/watch?v=sLBLgccZ3CM",
+"note": ""
+},
+{
+"id": "B-101",
+"lvl": "B",
+"n": "Regular Bracket Sequence",
+"u": "http://codeforces.com/contest/26/problem/B",
+"v": "https://www.youtube.com/watch?v=bz1ZEbzCFfU",
+"note": ""
+},
+{
+"id": "B-102",
+"lvl": "B",
+"n": "Inbox (100500)",
+"u": "http://codeforces.com/contest/465/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-103",
+"lvl": "B",
+"n": "Different is Good",
+"u": "http://codeforces.com/contest/672/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-104",
+"lvl": "B",
+"n": "Permutation",
+"u": "http://codeforces.com/contest/137/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-105",
+"lvl": "B",
+"n": "Little Elephant and Magic Square",
+"u": "http://codeforces.com/contest/259/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-106",
+"lvl": "B",
+"n": "Airport",
+"u": "http://codeforces.com/contest/218/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-107",
+"lvl": "B",
+"n": "Cormen --- The Best Friend Of a Man",
+"u": "http://codeforces.com/contest/732/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-108",
+"lvl": "B",
+"n": "Prison Transfer",
+"u": "http://codeforces.com/contest/427/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-109",
+"lvl": "B",
+"n": "A and B and Compilation Errors",
+"u": "http://codeforces.com/contest/519/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-110",
+"lvl": "B",
+"n": "Letter",
+"u": "http://codeforces.com/contest/43/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-111",
+"lvl": "B",
+"n": "Game of Robots",
+"u": "http://codeforces.com/contest/670/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-112",
+"lvl": "B",
+"n": "African Crossword",
+"u": "http://codeforces.com/contest/90/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-113",
+"lvl": "B",
+"n": "Cows and Poker Game",
+"u": "http://codeforces.com/contest/284/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-114",
+"lvl": "B",
+"n": "Find Marble",
+"u": "http://codeforces.com/contest/285/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-115",
+"lvl": "B",
+"n": "Interesting drink",
+"u": "http://codeforces.com/contest/706/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-116",
+"lvl": "B",
+"n": "Megacity",
+"u": "http://codeforces.com/contest/424/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-117",
+"lvl": "B",
+"n": "Beautiful Paintings",
+"u": "http://codeforces.com/contest/651/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-118",
+"lvl": "B",
+"n": "Ilya and Queries",
+"u": "http://codeforces.com/contest/313/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-119",
+"lvl": "B",
+"n": "Code Parsing",
+"u": "http://codeforces.com/contest/255/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-120",
+"lvl": "B",
+"n": "Hungry Sequence",
+"u": "http://codeforces.com/contest/327/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-121",
+"lvl": "B",
+"n": "Chloe and the sequence",
+"u": "http://codeforces.com/contest/743/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-122",
+"lvl": "B",
+"n": "Luxurious Houses",
+"u": "http://codeforces.com/contest/581/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-123",
+"lvl": "B",
+"n": "Settlers' Training",
+"u": "http://codeforces.com/contest/63/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-124",
+"lvl": "B",
+"n": "Far Relative’s Problem",
+"u": "http://codeforces.com/contest/629/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-125",
+"lvl": "B",
+"n": "Wilbur and Array",
+"u": "http://codeforces.com/contest/596/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-126",
+"lvl": "B",
+"n": "Text Document Analysis",
+"u": "http://codeforces.com/contest/723/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-127",
+"lvl": "B",
+"n": "Shower Line",
+"u": "http://codeforces.com/contest/431/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-128",
+"lvl": "B",
+"n": "Misha and Changing Handles",
+"u": "http://codeforces.com/contest/501/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-129",
+"lvl": "B",
+"n": "Coat of Anticubism",
+"u": "http://codeforces.com/contest/667/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-130",
+"lvl": "B",
+"n": "Ternary Logic",
+"u": "http://codeforces.com/contest/136/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-131",
+"lvl": "B",
+"n": "Counting Rhombi",
+"u": "http://codeforces.com/contest/189/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-132",
+"lvl": "B",
+"n": "Pashmak and Flowers",
+"u": "http://codeforces.com/contest/459/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-133",
+"lvl": "B",
+"n": "The Monster and the Squirrel",
+"u": "http://codeforces.com/contest/592/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-134",
+"lvl": "B",
+"n": "The Fibonacci Segment",
+"u": "http://codeforces.com/contest/365/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-135",
+"lvl": "B",
+"n": "Spider Man",
+"u": "http://codeforces.com/contest/705/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-136",
+"lvl": "B",
+"n": "Little Robber Girl's Zoo",
+"u": "http://codeforces.com/contest/686/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-137",
+"lvl": "B",
+"n": "Unary",
+"u": "http://codeforces.com/contest/133/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-138",
+"lvl": "B",
+"n": "Canvas Frames",
+"u": "http://codeforces.com/contest/127/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-139",
+"lvl": "B",
+"n": "Ohana Cleans Up",
+"u": "http://codeforces.com/contest/554/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-140",
+"lvl": "B",
+"n": "Garland",
+"u": "http://codeforces.com/contest/408/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-141",
+"lvl": "B",
+"n": "Petya and Staircases",
+"u": "http://codeforces.com/contest/362/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-142",
+"lvl": "B",
+"n": "Equidistant String",
+"u": "http://codeforces.com/contest/545/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-143",
+"lvl": "B",
+"n": "Vanya and Food Processor",
+"u": "http://codeforces.com/contest/677/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-144",
+"lvl": "B",
+"n": "Calendar",
+"u": "http://codeforces.com/contest/304/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-145",
+"lvl": "B",
+"n": "Amr and Pins",
+"u": "http://codeforces.com/contest/507/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-146",
+"lvl": "B",
+"n": "Polo the Penguin and Matrix",
+"u": "http://codeforces.com/contest/289/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-147",
+"lvl": "B",
+"n": "George and Round",
+"u": "http://codeforces.com/contest/387/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-148",
+"lvl": "B",
+"n": "Alyona and flowers",
+"u": "http://codeforces.com/contest/740/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-149",
+"lvl": "B",
+"n": "Urbanization",
+"u": "http://codeforces.com/contest/735/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-150",
+"lvl": "B",
+"n": "Testing Pants for Sadness",
+"u": "http://codeforces.com/contest/104/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-151",
+"lvl": "B",
+"n": "Cells Not Under Attack",
+"u": "http://codeforces.com/contest/701/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-152",
+"lvl": "B",
+"n": "Vanya and Books",
+"u": "http://codeforces.com/contest/552/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-153",
+"lvl": "B",
+"n": "Worms",
+"u": "http://codeforces.com/contest/474/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-154",
+"lvl": "B",
+"n": "Fortune Telling",
+"u": "http://codeforces.com/contest/59/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-155",
+"lvl": "B",
+"n": "Walking in the Rain",
+"u": "http://codeforces.com/contest/192/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-156",
+"lvl": "B",
+"n": "Dima and To-do List",
+"u": "http://codeforces.com/contest/366/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-157",
+"lvl": "B",
+"n": "Sail",
+"u": "http://codeforces.com/contest/298/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-158",
+"lvl": "B",
+"n": "Fox and Cross",
+"u": "http://codeforces.com/contest/389/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-159",
+"lvl": "B",
+"n": "Rebranding",
+"u": "http://codeforces.com/contest/591/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-160",
+"lvl": "B",
+"n": "Increase and Decrease",
+"u": "http://codeforces.com/contest/246/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-161",
+"lvl": "B",
+"n": "Alyona and Mex",
+"u": "http://codeforces.com/contest/682/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-162",
+"lvl": "B",
+"n": "Coins",
+"u": "http://codeforces.com/contest/58/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-163",
+"lvl": "B",
+"n": "Berland National Library",
+"u": "http://codeforces.com/contest/567/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-164",
+"lvl": "B",
+"n": "Art Union",
+"u": "http://codeforces.com/contest/416/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-165",
+"lvl": "B",
+"n": "BerSU Ball",
+"u": "http://codeforces.com/contest/489/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-166",
+"lvl": "B",
+"n": "Random Teams",
+"u": "http://codeforces.com/contest/478/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-167",
+"lvl": "B",
+"n": "Friends",
+"u": "http://codeforces.com/contest/94/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-168",
+"lvl": "B",
+"n": "War of the Corporations",
+"u": "http://codeforces.com/contest/625/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-169",
+"lvl": "B",
+"n": "Road Construction",
+"u": "http://codeforces.com/contest/330/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-170",
+"lvl": "B",
+"n": "Binary Number",
+"u": "http://codeforces.com/contest/92/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-171",
+"lvl": "B",
+"n": "Before an Exam",
+"u": "http://codeforces.com/contest/4/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-172",
+"lvl": "B",
+"n": "Running Student",
+"u": "http://codeforces.com/contest/9/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-173",
+"lvl": "B",
+"n": "Anton and currency you all know",
+"u": "http://codeforces.com/contest/508/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "B-174",
+"lvl": "B",
+"n": "Phone Numbers",
+"u": "http://codeforces.com/contest/151/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-1",
+"lvl": "C1",
+"n": "Drazil and Factorial",
+"u": "http://codeforces.com/contest/515/problem/C",
+"v": "https://www.youtube.com/watch?v=QEh0ugyYPUw",
+"note": ""
+},
+{
+"id": "C1-2",
+"lvl": "C1",
+"n": "Lucky Permutation Triple",
+"u": "http://codeforces.com/contest/304/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-3",
+"lvl": "C1",
+"n": "Soldier and Cards",
+"u": "http://codeforces.com/contest/546/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-4",
+"lvl": "C1",
+"n": "Watchmen",
+"u": "http://codeforces.com/contest/651/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-5",
+"lvl": "C1",
+"n": "Fox Dividing Cheese",
+"u": "http://codeforces.com/contest/371/problem/B",
+"v": "https://www.youtube.com/watch?v=s9jsw8Uj4uI&feature=youtu.be",
+"note": ""
+},
+{
+"id": "C1-6",
+"lvl": "C1",
+"n": "Duff in Love",
+"u": "http://codeforces.com/contest/588/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-7",
+"lvl": "C1",
+"n": "Twin Primes",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1335",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-8",
+"lvl": "C1",
+"n": "Summation of Four",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1109",
+"v": "https://www.youtube.com/watch?v=BztjeBZmzco&feature=youtu.be",
+"note": ""
+},
+{
+"id": "C1-9",
+"lvl": "C1",
+"n": "The Lottery",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1266",
+"v": "https://www.youtube.com/watch?v=OA_J9bFxJpU",
+"note": ""
+},
+{
+"id": "C1-10",
+"lvl": "C1",
+"n": "Hamburgers",
+"u": "http://codeforces.com/contest/371/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-11",
+"lvl": "C1",
+"n": "Mint",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1658",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-12",
+"lvl": "C1",
+"n": "BITMAP - Bitmap",
+"u": "http://www.spoj.com/problems/BITMAP/",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-13",
+"lvl": "C1",
+"n": "CODECHEF GCDMOD",
+"u": "https://www.codechef.com/problems/GCDMOD",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-14",
+"lvl": "C1",
+"n": "Theory result to read",
+"u": "https://www.geeksforgeeks.org/total-number-spanning-trees-graph/",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-15",
+"lvl": "C1",
+"n": "The Child and Set",
+"u": "http://codeforces.com/contest/437/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-16",
+"lvl": "C1",
+"n": "Tanya and Postcard",
+"u": "http://codeforces.com/contest/518/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-17",
+"lvl": "C1",
+"n": "Greg and Array",
+"u": "http://codeforces.com/contest/296/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-18",
+"lvl": "C1",
+"n": "The World is a Theatre",
+"u": "http://codeforces.com/contest/131/problem/C",
+"v": "https://www.youtube.com/watch?v=96OYl0On3hc",
+"note": ""
+},
+{
+"id": "C1-19",
+"lvl": "C1",
+"n": "Trains",
+"u": "http://codeforces.com/contest/88/problem/C",
+"v": "https://www.youtube.com/watch?v=YiM38hyILmc",
+"note": ""
+},
+{
+"id": "C1-20",
+"lvl": "C1",
+"n": "Semifinals",
+"u": "http://codeforces.com/contest/378/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-21",
+"lvl": "C1",
+"n": "Towers",
+"u": "http://codeforces.com/contest/479/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-22",
+"lvl": "C1",
+"n": "To Carry or not to Carry",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1410",
+"v": "https://www.youtube.com/watch?v=jxvaNAthWRI",
+"note": ""
+},
+{
+"id": "C1-23",
+"lvl": "C1",
+"n": "Beat the Spread!",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1753",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-24",
+"lvl": "C1",
+"n": "Summation of Polynomials",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1243",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-25",
+"lvl": "C1",
+"n": "Polly the Polynomial",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=439",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-26",
+"lvl": "C1",
+"n": "UVA 11053",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1994",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-27",
+"lvl": "C1",
+"n": "LiveArchive 8078",
+"u": "https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=6100",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-28",
+"lvl": "C1",
+"n": "R U Kidding Mr. Feynman?",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1450",
+"v": "https://www.youtube.com/watch?v=O2SPaQXYHFc",
+"note": ""
+},
+{
+"id": "C1-29",
+"lvl": "C1",
+"n": "Wandering Queen",
+"u": "http://www.spoj.com/problems/QUEEN/",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-30",
+"lvl": "C1",
+"n": "HACKR sherlock-and-probability",
+"u": "https://www.hackerrank.com/challenges/sherlock-and-probability",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-31",
+"lvl": "C1",
+"n": "Searching for Graph",
+"u": "http://codeforces.com/contest/402/problem/C",
+"v": "https://www.youtube.com/watch?v=OcqD14kI3Wk",
+"note": ""
+},
+{
+"id": "C1-32",
+"lvl": "C1",
+"n": "Flying Saucer Segments",
+"u": "http://codeforces.com/contest/227/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-33",
+"lvl": "C1",
+"n": "Vasya and Petya's Game",
+"u": "http://codeforces.com/contest/577/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-34",
+"lvl": "C1",
+"n": "Round Table Knights",
+"u": "http://codeforces.com/contest/71/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-35",
+"lvl": "C1",
+"n": "Kefa and Park",
+"u": "http://codeforces.com/contest/580/problem/C",
+"v": "https://www.youtube.com/watch?v=ebC3c-YJDIk",
+"note": ""
+},
+{
+"id": "C1-36",
+"lvl": "C1",
+"n": "Knight Tournament",
+"u": "http://codeforces.com/contest/357/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-37",
+"lvl": "C1",
+"n": "Special Offer! Super Price 999 Bourles!",
+"u": "http://codeforces.com/contest/219/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-38",
+"lvl": "C1",
+"n": "Graph Coloring",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=129",
+"v": "https://www.youtube.com/watch?v=0hOK2hgqNE4",
+"note": ""
+},
+{
+"id": "C1-39",
+"lvl": "C1",
+"n": "23 out of 5",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1285",
+"v": "https://www.youtube.com/watch?v=WX7rIgcgnBs",
+"note": ""
+},
+{
+"id": "C1-40",
+"lvl": "C1",
+"n": "8 Queens Chess Problem",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=691",
+"v": "https://www.youtube.com/watch?v=3jMlUYEVgL0",
+"note": ""
+},
+{
+"id": "C1-41",
+"lvl": "C1",
+"n": "Assemble",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=3276",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-42",
+"lvl": "C1",
+"n": "Sol",
+"u": "https://stackoverflow.com/questions/25281005/calculating-probability-for-funprob",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-43",
+"lvl": "C1",
+"n": "Magic Formulas",
+"u": "http://codeforces.com/contest/424/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-44",
+"lvl": "C1",
+"n": "Pythagorean Triples",
+"u": "http://codeforces.com/contest/707/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-45",
+"lvl": "C1",
+"n": "Gerald's Hexagon",
+"u": "http://codeforces.com/contest/560/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-46",
+"lvl": "C1",
+"n": "Points on Line",
+"u": "http://codeforces.com/contest/252/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-47",
+"lvl": "C1",
+"n": "Find Maximum",
+"u": "http://codeforces.com/contest/353/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-48",
+"lvl": "C1",
+"n": "Jzzhu and Sequences",
+"u": "http://codeforces.com/contest/450/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-49",
+"lvl": "C1",
+"n": "Simple Game",
+"u": "http://codeforces.com/contest/570/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-50",
+"lvl": "C1",
+"n": "Prime Matrix",
+"u": "http://codeforces.com/contest/271/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-51",
+"lvl": "C1",
+"n": "Vacation",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1133",
+"v": "https://www.youtube.com/watch?v=vAqaki1BhS0",
+"note": ""
+},
+{
+"id": "C1-52",
+"lvl": "C1",
+"n": "Dividing coins",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=503",
+"v": "https://www.youtube.com/watch?v=HN-oKkysTmc",
+"note": ""
+},
+{
+"id": "C1-53",
+"lvl": "C1",
+"n": "The Blocks Problem",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=37",
+"v": "https://www.youtube.com/watch?v=bDlAqeWsKsg",
+"note": "SRM536-D2-1000"
+},
+{
+"id": "C1-54",
+"lvl": "C1",
+"n": "Divisibility",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=977",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-55",
+"lvl": "C1",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/UVA/UVA_11628.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-56",
+"lvl": "C1",
+"n": "Rational Resistance",
+"u": "http://codeforces.com/contest/344/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-57",
+"lvl": "C1",
+"n": "k-Multiple Free Set",
+"u": "http://codeforces.com/contest/275/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-58",
+"lvl": "C1",
+"n": "Polycarpus' Dice",
+"u": "http://codeforces.com/contest/534/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-59",
+"lvl": "C1",
+"n": "Print Check",
+"u": "http://codeforces.com/contest/631/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-60",
+"lvl": "C1",
+"n": "Playing Cubes",
+"u": "http://codeforces.com/contest/257/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-61",
+"lvl": "C1",
+"n": "T-primes",
+"u": "http://codeforces.com/contest/230/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-62",
+"lvl": "C1",
+"n": "Creating Palindrome",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2853",
+"v": "https://www.youtube.com/watch?v=1fP2Rl0-rWk",
+"note": ""
+},
+{
+"id": "C1-63",
+"lvl": "C1",
+"n": "Again Palindrome",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1558",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-64",
+"lvl": "C1",
+"n": "Exploring Pyramids",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4108",
+"v": "https://www.youtube.com/watch?v=NTxsccxXCW0",
+"note": ""
+},
+{
+"id": "C1-65",
+"lvl": "C1",
+"n": "Cutting Sticks",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=944",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-66",
+"lvl": "C1",
+"n": "Optimal Array Multiplication Sequence",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=284",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-67",
+"lvl": "C1",
+"n": "Accordian Patience",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=63",
+"v": "https://www.youtube.com/watch?v=fSZRRUPm0ro&feature=youtu.be",
+"note": ""
+},
+{
+"id": "C1-68",
+"lvl": "C1",
+"n": "Software CRC",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=64",
+"v": "https://www.youtube.com/watch?v=ifTqIif9WJg",
+"note": ""
+},
+{
+"id": "C1-69",
+"lvl": "C1",
+"n": "Maze",
+"u": "http://codeforces.com/contest/378/problem/C",
+"v": "",
+"note": "ZOJ 1200"
+},
+{
+"id": "C1-70",
+"lvl": "C1",
+"n": "Thor",
+"u": "http://codeforces.com/contest/705/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-71",
+"lvl": "C1",
+"n": "Hard problem",
+"u": "http://codeforces.com/contest/706/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-72",
+"lvl": "C1",
+"n": "Unusual Product",
+"u": "http://codeforces.com/contest/405/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-73",
+"lvl": "C1",
+"n": "Palindrome Transformation",
+"u": "http://codeforces.com/contest/486/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-74",
+"lvl": "C1",
+"n": "Removing Columns",
+"u": "http://codeforces.com/contest/496/problem/C",
+"v": "https://www.youtube.com/watch?v=skSCRsMLPMI",
+"note": ""
+},
+{
+"id": "C1-75",
+"lvl": "C1",
+"n": "Crazy Town",
+"u": "http://codeforces.com/contest/499/problem/C",
+"v": "https://www.youtube.com/watch?v=xwaGi6lx6Fg",
+"note": ""
+},
+{
+"id": "C1-76",
+"lvl": "C1",
+"n": "Queue",
+"u": "http://codeforces.com/contest/490/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-77",
+"lvl": "C1",
+"n": "Vika and Squares",
+"u": "http://codeforces.com/contest/610/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-78",
+"lvl": "C1",
+"n": "Cosmic Tables",
+"u": "http://codeforces.com/contest/222/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-79",
+"lvl": "C1",
+"n": "Prime Factors",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=524",
+"v": "https://www.youtube.com/watch?v=-5ApOQDhBtU",
+"note": ""
+},
+{
+"id": "C1-80",
+"lvl": "C1",
+"n": "Mr. Azad and his Son",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1431",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-81",
+"lvl": "C1",
+"n": "Perfect P-th Powers",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1563",
+"v": "https://www.youtube.com/watch?v=sRZgiQc5x7U",
+"note": ""
+},
+{
+"id": "C1-82",
+"lvl": "C1",
+"n": "Prime Land",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=457",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-83",
+"lvl": "C1",
+"n": "Spreadsheet",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=132",
+"v": "",
+"note": "SRM274-D1-500"
+},
+{
+"id": "C1-84",
+"lvl": "C1",
+"n": "Text Editor",
+"u": "http://codeforces.com/contest/253/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-85",
+"lvl": "C1",
+"n": "Alternative Thinking",
+"u": "http://codeforces.com/contest/604/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-86",
+"lvl": "C1",
+"n": "Tennis Championship",
+"u": "http://codeforces.com/contest/735/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-87",
+"lvl": "C1",
+"n": "Guess Your Way Out!",
+"u": "http://codeforces.com/contest/507/problem/C",
+"v": "https://www.youtube.com/watch?v=1Ki1L9BAJIQ",
+"note": ""
+},
+{
+"id": "C1-88",
+"lvl": "C1",
+"n": "Biathlon",
+"u": "http://codeforces.com/contest/84/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-89",
+"lvl": "C1",
+"n": "Marina and Vasya",
+"u": "http://codeforces.com/contest/584/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-90",
+"lvl": "C1",
+"n": "Divide by Three",
+"u": "http://codeforces.com/contest/792/problem/C",
+"v": "https://www.youtube.com/watch?v=BgG5sjJslYk",
+"note": ""
+},
+{
+"id": "C1-91",
+"lvl": "C1",
+"n": "Covered Path",
+"u": "http://codeforces.com/contest/534/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-92",
+"lvl": "C1",
+"n": "Facetook Priority Wall",
+"u": "http://codeforces.com/contest/75/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-93",
+"lvl": "C1",
+"n": "Treasure Hunt",
+"u": "http://codeforces.com/contest/979/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-94",
+"lvl": "C1",
+"n": "How Many Points of ?",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1731",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-95",
+"lvl": "C1",
+"n": "Factovisors",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&Itemid=8&page=show_problem&problem=1080",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-96",
+"lvl": "C1",
+"n": "Fractions Again?!",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1917",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-97",
+"lvl": "C1",
+"n": "Cut Ribbon",
+"u": "http://codeforces.com/contest/189/problem/A",
+"v": "https://www.youtube.com/watch?v=4VBt8sKocyw",
+"note": ""
+},
+{
+"id": "C1-98",
+"lvl": "C1",
+"n": "Cows and Cars",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1432",
+"v": "https://www.youtube.com/playlist?list=PLC58778F28211FA19",
+"note": ""
+},
+{
+"id": "C1-99",
+"lvl": "C1",
+"n": "What is the Probability?",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=997",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-100",
+"lvl": "C1",
+"n": "Let’s Dance",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1159",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-101",
+"lvl": "C1",
+"n": "Probability|Given",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2122",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-102",
+"lvl": "C1",
+"n": "Another lottery",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2675",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-103",
+"lvl": "C1",
+"n": "Airplane",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3904",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-104",
+"lvl": "C1",
+"n": "HACKR tower-3-coloring",
+"u": "https://www.hackerrank.com/contests/infinitum18/challenges/tower-3-coloring",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-105",
+"lvl": "C1",
+"n": "CF445-D2-C",
+"u": "http://codeforces.com/contest/445/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-106",
+"lvl": "C1",
+"n": "HACKR a-circle-and-a-square",
+"u": "https://www.hackerrank.com/challenges/a-circle-and-a-square",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-107",
+"lvl": "C1",
+"n": "Learn 0/1 BFS",
+"u": "https://www.geeksforgeeks.org/0-1-bfs-shortest-path-binary-graph/",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-108",
+"lvl": "C1",
+"n": "Rankings",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3415",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-109",
+"lvl": "C1",
+"n": "Hacker, pack your bags!",
+"u": "http://codeforces.com/contest/822/problem/C",
+"v": "https://www.youtube.com/watch?v=VvR9spazigA",
+"note": ""
+},
+{
+"id": "C1-110",
+"lvl": "C1",
+"n": "The Meaningless Game",
+"u": "http://codeforces.com/contest/834/problem/C",
+"v": "https://www.youtube.com/watch?v=tge-NMPdndc",
+"note": ""
+},
+{
+"id": "C1-111",
+"lvl": "C1",
+"n": "Star sky",
+"u": "http://codeforces.com/contest/835/problem/C",
+"v": "https://www.youtube.com/watch?v=McKM0CgVLUM",
+"note": ""
+},
+{
+"id": "C1-112",
+"lvl": "C1",
+"n": "Diverse Permutation",
+"u": "http://codeforces.com/contest/483/problem/C",
+"v": "",
+"note": "Optional Problems"
+},
+{
+"id": "C1-113",
+"lvl": "C1",
+"n": "Replacement",
+"u": "http://codeforces.com/contest/136/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-114",
+"lvl": "C1",
+"n": "Homework",
+"u": "http://codeforces.com/contest/102/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-115",
+"lvl": "C1",
+"n": "Little Elephant and Problem",
+"u": "http://codeforces.com/contest/221/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-116",
+"lvl": "C1",
+"n": "Developing Skills",
+"u": "http://codeforces.com/contest/581/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-117",
+"lvl": "C1",
+"n": "Maxim and Discounts",
+"u": "http://codeforces.com/contest/262/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-118",
+"lvl": "C1",
+"n": "Fox and Box Accumulation",
+"u": "http://codeforces.com/contest/389/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-119",
+"lvl": "C1",
+"n": "Ice Skating",
+"u": "http://codeforces.com/contest/218/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-120",
+"lvl": "C1",
+"n": "Valera and Tubes",
+"u": "http://codeforces.com/contest/441/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-121",
+"lvl": "C1",
+"n": "Secret",
+"u": "http://codeforces.com/contest/271/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-122",
+"lvl": "C1",
+"n": "Key Task",
+"u": "http://www.spoj.com/problems/CERC07K/",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-123",
+"lvl": "C1",
+"n": "Cleaning Robot",
+"u": "http://www.spoj.com/problems/CLEANRBT/",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-124",
+"lvl": "C1",
+"n": "They Are Everywhere",
+"u": "http://codeforces.com/contest/701/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-125",
+"lvl": "C1",
+"n": "Monitor",
+"u": "http://codeforces.com/contest/16/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-126",
+"lvl": "C1",
+"n": "System Administrator",
+"u": "http://codeforces.com/contest/22/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-127",
+"lvl": "C1",
+"n": "Lucky Sum",
+"u": "http://codeforces.com/contest/122/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-128",
+"lvl": "C1",
+"n": "NP-Hard Problem",
+"u": "http://codeforces.com/contest/688/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-129",
+"lvl": "C1",
+"n": "Vladik and fractions",
+"u": "http://codeforces.com/contest/743/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-130",
+"lvl": "C1",
+"n": "Case of Matryoshkas",
+"u": "http://codeforces.com/contest/556/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-131",
+"lvl": "C1",
+"n": "Vanya and Label",
+"u": "http://codeforces.com/contest/677/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-132",
+"lvl": "C1",
+"n": "Exams",
+"u": "http://codeforces.com/contest/479/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-133",
+"lvl": "C1",
+"n": "Boredom",
+"u": "http://codeforces.com/contest/456/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-134",
+"lvl": "C1",
+"n": "Learning Languages",
+"u": "http://codeforces.com/contest/278/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-135",
+"lvl": "C1",
+"n": "Beautiful Sets of Points",
+"u": "http://codeforces.com/contest/268/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-136",
+"lvl": "C1",
+"n": "Strategic Defense Initiative",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=438",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-137",
+"lvl": "C1",
+"n": "String to Palindrome",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1680",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-138",
+"lvl": "C1",
+"n": "Trouble of 13-Dots",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1760",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-139",
+"lvl": "C1",
+"n": "Sagheer and Nubian Market",
+"u": "http://codeforces.com/contest/812/problem/C",
+"v": "https://www.youtube.com/watch?v=SDEpB87Uxpg",
+"note": ""
+},
+{
+"id": "C1-140",
+"lvl": "C1",
+"n": "Purification",
+"u": "http://codeforces.com/contest/330/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-141",
+"lvl": "C1",
+"n": "Division into Teams",
+"u": "http://codeforces.com/contest/149/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-142",
+"lvl": "C1",
+"n": "Disposition",
+"u": "http://codeforces.com/contest/49/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-143",
+"lvl": "C1",
+"n": "Mashmokh and Numbers",
+"u": "http://codeforces.com/contest/415/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-144",
+"lvl": "C1",
+"n": "Statues",
+"u": "http://codeforces.com/contest/129/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-145",
+"lvl": "C1",
+"n": "Inna and Huge Candy Matrix",
+"u": "http://codeforces.com/contest/400/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-146",
+"lvl": "C1",
+"n": "Anagram Search",
+"u": "http://codeforces.com/contest/144/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-147",
+"lvl": "C1",
+"n": "Ilya and Sticks",
+"u": "http://codeforces.com/contest/525/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-148",
+"lvl": "C1",
+"n": "Day at the Beach",
+"u": "http://codeforces.com/contest/599/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-149",
+"lvl": "C1",
+"n": "Appleman and Toastman",
+"u": "http://codeforces.com/contest/462/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-150",
+"lvl": "C1",
+"n": "Anya and Smartphone",
+"u": "http://codeforces.com/contest/518/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-151",
+"lvl": "C1",
+"n": "Little Girl and Maximum Sum",
+"u": "http://codeforces.com/contest/276/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-152",
+"lvl": "C1",
+"n": "Sereja and Algorithm",
+"u": "http://codeforces.com/contest/368/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-153",
+"lvl": "C1",
+"n": "The Child and Toy",
+"u": "http://codeforces.com/contest/437/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-154",
+"lvl": "C1",
+"n": "Perfect Pair",
+"u": "http://codeforces.com/contest/318/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-155",
+"lvl": "C1",
+"n": "Another Problem on Strings",
+"u": "http://codeforces.com/contest/165/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-156",
+"lvl": "C1",
+"n": "Socks",
+"u": "http://codeforces.com/contest/731/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C1-157",
+"lvl": "C1",
+"n": "Valera and Elections",
+"u": "http://codeforces.com/contest/369/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-1",
+"lvl": "C2",
+"n": "Win or Freeze",
+"u": "http://codeforces.com/contest/151/problem/C",
+"v": "https://www.youtube.com/watch?v=SY88_vndOgI",
+"note": ""
+},
+{
+"id": "C2-2",
+"lvl": "C2",
+"n": "Euclid's Game",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1309",
+"v": "https://www.youtube.com/watch?v=86oGEiHeDO0",
+"note": ""
+},
+{
+"id": "C2-3",
+"lvl": "C2",
+"n": "Pyramids",
+"u": "http://www.spoj.com/problems/PIR/",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-4",
+"lvl": "C2",
+"n": "Power of Cryptography",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=49",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-5",
+"lvl": "C2",
+"n": "Is There A Second Way Left?",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1403",
+"v": "",
+"note": "SRM458-D2-500"
+},
+{
+"id": "C2-6",
+"lvl": "C2",
+"n": "Modified GCD",
+"u": "http://codeforces.com/contest/75/problem/C",
+"v": "https://www.youtube.com/watch?v=EZg71v0Z5iE",
+"note": "SRM381-D2-1000"
+},
+{
+"id": "C2-7",
+"lvl": "C2",
+"n": "Alyona and mex",
+"u": "http://codeforces.com/contest/740/problem/C",
+"v": "https://www.youtube.com/watch?v=yDt7GWiPeV4",
+"note": ""
+},
+{
+"id": "C2-8",
+"lvl": "C2",
+"n": "Hamburgers",
+"u": "http://codeforces.com/contest/371/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-9",
+"lvl": "C2",
+"n": "Wet Shark and Flowers",
+"u": "http://codeforces.com/contest/621/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-10",
+"lvl": "C2",
+"n": "Predict Outcome of the Game",
+"u": "http://codeforces.com/contest/451/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-11",
+"lvl": "C2",
+"n": "Balls and Boxes",
+"u": "http://codeforces.com/contest/260/problem/C",
+"v": "https://www.youtube.com/watch?v=W3Zp3yqNsOs",
+"note": ""
+},
+{
+"id": "C2-12",
+"lvl": "C2",
+"n": "Alice and Bob",
+"u": "http://codeforces.com/contest/347/problem/C",
+"v": "https://www.youtube.com/watch?v=CfBk2dwfLaE",
+"note": ""
+},
+{
+"id": "C2-13",
+"lvl": "C2",
+"n": "Mahmoud and Ehab and the wrong algorithm",
+"u": "http://codeforces.com/contest/959/problem/C",
+"v": "https://www.youtube.com/watch?v=bvDYHy9ESnY&",
+"note": ""
+},
+{
+"id": "C2-14",
+"lvl": "C2",
+"n": "Almost Equal",
+"u": "https://codeforces.com/contest/1206/problem/C",
+"v": "https://www.youtube.com/watch?v=7D-8VO66OF8",
+"note": ""
+},
+{
+"id": "C2-15",
+"lvl": "C2",
+"n": "CF1220-D12-C",
+"u": "https://codeforces.com/contest/1220/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-16",
+"lvl": "C2",
+"n": "CF1065-D2-C",
+"u": "http://codeforces.com/contest/1065/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-17",
+"lvl": "C2",
+"n": "CF1036-D2-C",
+"u": "http://codeforces.com/contest/1036/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-18",
+"lvl": "C2",
+"n": "CF1068-D2-C",
+"u": "https://codeforces.com/contest/1068/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-19",
+"lvl": "C2",
+"n": "CF313-D2-C",
+"u": "http://codeforces.com/contest/313/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-20",
+"lvl": "C2",
+"n": "Balls Game",
+"u": "http://codeforces.com/contest/430/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-21",
+"lvl": "C2",
+"n": "Magical Array",
+"u": "http://codeforces.com/contest/84/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-22",
+"lvl": "C2",
+"n": "Jugs",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=512",
+"v": "https://www.youtube.com/watch?v=y0J3Jznp3kE",
+"note": ""
+},
+{
+"id": "C2-23",
+"lvl": "C2",
+"n": "Sending email",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1927",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-24",
+"lvl": "C2",
+"n": "Lift Hopping",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1742",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-25",
+"lvl": "C2",
+"n": "Shopping",
+"u": "http://www.spoj.com/problems/SHOP/",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-26",
+"lvl": "C2",
+"n": "Ordering",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=813",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-27",
+"lvl": "C2",
+"n": "CF1064-D2-C",
+"u": "https://codeforces.com/contest/1064/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-28",
+"lvl": "C2",
+"n": "CF1059-D2-C",
+"u": "https://codeforces.com/contest/1059/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-29",
+"lvl": "C2",
+"n": "CF101933-GYM-K",
+"u": "https://codeforces.com/gym/101933/problem/K",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-30",
+"lvl": "C2",
+"n": "Karen and Coffee",
+"u": "http://codeforces.com/contest/816/problem/B",
+"v": "https://www.youtube.com/watch?v=S0nKXwwWG8Y",
+"note": ""
+},
+{
+"id": "C2-31",
+"lvl": "C2",
+"n": "Bulls and Cows",
+"u": "http://codeforces.com/contest/63/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-32",
+"lvl": "C2",
+"n": "Xor-tree",
+"u": "http://codeforces.com/contest/430/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-33",
+"lvl": "C2",
+"n": "Median Smoothing",
+"u": "http://codeforces.com/contest/591/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-34",
+"lvl": "C2",
+"n": "Coloring Trees",
+"u": "http://codeforces.com/contest/711/problem/C",
+"v": "https://www.youtube.com/watch?v=aYERNlE7KLU",
+"note": ""
+},
+{
+"id": "C2-35",
+"lvl": "C2",
+"n": "Clear Symmetry",
+"u": "http://codeforces.com/contest/202/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-36",
+"lvl": "C2",
+"n": "CF1237-D12-C2",
+"u": "https://codeforces.com/contest/1237/problem/C2",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-37",
+"lvl": "C2",
+"n": "Sereja and Mirroring",
+"u": "http://codeforces.com/contest/426/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-38",
+"lvl": "C2",
+"n": "Restoring Painting",
+"u": "http://codeforces.com/contest/675/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-39",
+"lvl": "C2",
+"n": "Gleaming the Cubes",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=678",
+"v": "https://www.youtube.com/watch?v=k5fDfC9vfWM",
+"note": ""
+},
+{
+"id": "C2-40",
+"lvl": "C2",
+"n": "Intersecting Line Segments",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=807",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-41",
+"lvl": "C2",
+"n": "The Circumference of the Circle",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=379",
+"v": "https://www.youtube.com/watch?v=Fa69kqT9NPY",
+"note": ""
+},
+{
+"id": "C2-42",
+"lvl": "C2",
+"n": "Points in Figures: Rectangles and Circles",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=418",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-43",
+"lvl": "C2",
+"n": "Square Pegs And Round Holes",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=292",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-44",
+"lvl": "C2",
+"n": "Learn Handling Precisions",
+"u": "https://github.com/MeGaCrazy/CompetitiveProgramming/blob/c099628e643065a7bae09af22c4cbce1216e4db9/UVA/UVA_453.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-45",
+"lvl": "C2",
+"n": "Divisibility of Factors",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1425",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-46",
+"lvl": "C2",
+"n": "CF975-D2-C",
+"u": "http://codeforces.com/contest/975/problem/C",
+"v": "",
+"note": "SRM436-D2-500"
+},
+{
+"id": "C2-47",
+"lvl": "C2",
+"n": "CF1047-D2-C",
+"u": "http://codeforces.com/contest/1047/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-48",
+"lvl": "C2",
+"n": "CF1075-D2-C",
+"u": "http://codeforces.com/contest/1075/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-49",
+"lvl": "C2",
+"n": "CF758-D2-C",
+"u": "http://codeforces.com/contest/758/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-50",
+"lvl": "C2",
+"n": "Prime Permutation",
+"u": "http://codeforces.com/contest/124/problem/C",
+"v": "https://www.youtube.com/watch?v=MR5APvYis-o&feature=youtu.be",
+"note": "UVA 10525"
+},
+{
+"id": "C2-51",
+"lvl": "C2",
+"n": "Hometask",
+"u": "http://codeforces.com/contest/155/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-52",
+"lvl": "C2",
+"n": "Terse princess",
+"u": "http://codeforces.com/contest/148/problem/C",
+"v": "https://www.youtube.com/watch?v=BX2HhPefv6g",
+"note": ""
+},
+{
+"id": "C2-53",
+"lvl": "C2",
+"n": "Hacking Cypher",
+"u": "http://codeforces.com/contest/490/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-54",
+"lvl": "C2",
+"n": "Dreamoon and Sums",
+"u": "http://codeforces.com/contest/476/problem/C",
+"v": "https://www.youtube.com/watch?v=KS9POnQMfmY",
+"note": ""
+},
+{
+"id": "C2-55",
+"lvl": "C2",
+"n": "Try and Catch",
+"u": "http://codeforces.com/contest/195/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-56",
+"lvl": "C2",
+"n": "Primes or Palindromes?",
+"u": "http://codeforces.com/contest/569/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-57",
+"lvl": "C2",
+"n": "View Angle",
+"u": "http://codeforces.com/contest/257/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-58",
+"lvl": "C2",
+"n": "Little Pony and Sort by Shift",
+"u": "http://codeforces.com/contest/454/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-59",
+"lvl": "C2",
+"n": "Unidirectional TSP",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=52",
+"v": "https://www.youtube.com/watch?v=s3IGwpJwCTA",
+"note": ""
+},
+{
+"id": "C2-60",
+"lvl": "C2",
+"n": "Make Palindrome",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1394",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-61",
+"lvl": "C2",
+"n": "Fast Food",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=603",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-62",
+"lvl": "C2",
+"n": "Palindromic Subsequence",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2399",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-63",
+"lvl": "C2",
+"n": "Gone Fishing",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=698",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-64",
+"lvl": "C2",
+"n": "Special Olympics",
+"u": "http://codeforces.com/contest/199/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-65",
+"lvl": "C2",
+"n": "Rings and Glue",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1242",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-66",
+"lvl": "C2",
+"n": "k-Tree",
+"u": "http://codeforces.com/contest/431/problem/C",
+"v": "https://www.youtube.com/watch?v=M7UEOmsCxuQ",
+"note": ""
+},
+{
+"id": "C2-67",
+"lvl": "C2",
+"n": "Caesar's Legions",
+"u": "http://codeforces.com/contest/118/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-68",
+"lvl": "C2",
+"n": "UnsealTheSafe",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=4471&rd=10711",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-69",
+"lvl": "C2",
+"n": "DiceGames",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=7601&rd=10673",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-70",
+"lvl": "C2",
+"n": "Sol - text clarification",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/SPOJ/SPOJ_TWINSNOW.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-71",
+"lvl": "C2",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/SPOJ/SPOJ_FACENEMY.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-72",
+"lvl": "C2",
+"n": "No to Palindromes!",
+"u": "http://codeforces.com/contest/465/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-73",
+"lvl": "C2",
+"n": "Triangle",
+"u": "http://codeforces.com/contest/408/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-74",
+"lvl": "C2",
+"n": "To Add or Not to Add",
+"u": "http://codeforces.com/contest/231/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-75",
+"lvl": "C2",
+"n": "Number of Ways",
+"u": "http://codeforces.com/contest/466/problem/C",
+"v": "https://www.youtube.com/watch?v=8G06-YDc2-I",
+"note": ""
+},
+{
+"id": "C2-76",
+"lvl": "C2",
+"n": "Queue",
+"u": "http://codeforces.com/contest/141/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-77",
+"lvl": "C2",
+"n": "Magical Boxes",
+"u": "http://codeforces.com/contest/270/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-78",
+"lvl": "C2",
+"n": "Find Pair",
+"u": "http://codeforces.com/contest/160/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-79",
+"lvl": "C2",
+"n": "Multitasking",
+"u": "http://codeforces.com/contest/384/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-80",
+"lvl": "C2",
+"n": "Non-square Equation",
+"u": "http://codeforces.com/contest/233/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-81",
+"lvl": "C2",
+"n": "Frogger",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=475",
+"v": "https://www.youtube.com/watch?v=ZIJLCVn4KzQ",
+"note": ""
+},
+{
+"id": "C2-82",
+"lvl": "C2",
+"n": "Identifying Concurrent",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=270",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-83",
+"lvl": "C2",
+"n": "Numbering Paths",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=61",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-84",
+"lvl": "C2",
+"n": "Jack Straws",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=209",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-85",
+"lvl": "C2",
+"n": "Longest Match",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1041",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-86",
+"lvl": "C2",
+"n": "Isolated Segments",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2318",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-87",
+"lvl": "C2",
+"n": "Counting",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1139",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-88",
+"lvl": "C2",
+"n": "Mafia",
+"u": "http://codeforces.com/contest/349/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-89",
+"lvl": "C2",
+"n": "Sereja and Prefixes",
+"u": "http://codeforces.com/contest/381/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-90",
+"lvl": "C2",
+"n": "About Bacteria",
+"u": "http://codeforces.com/contest/199/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-91",
+"lvl": "C2",
+"n": "DNA Alignment",
+"u": "http://codeforces.com/contest/520/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-92",
+"lvl": "C2",
+"n": "Geometric Progression",
+"u": "http://codeforces.com/contest/567/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-93",
+"lvl": "C2",
+"n": "Watering Flowers",
+"u": "http://codeforces.com/contest/617/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-94",
+"lvl": "C2",
+"n": "Quiz",
+"u": "http://codeforces.com/contest/337/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-95",
+"lvl": "C2",
+"n": "Secret Combination",
+"u": "http://codeforces.com/contest/496/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-96",
+"lvl": "C2",
+"n": "MUH and Important Things",
+"u": "http://codeforces.com/contest/471/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-97",
+"lvl": "C2",
+"n": "Lucky Mask",
+"u": "http://codeforces.com/contest/146/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-98",
+"lvl": "C2",
+"n": "PT07Z",
+"u": "http://www.spoj.com/problems/PT07Z/",
+"v": "https://www.youtube.com/watch?v=RASvnfG2SSE",
+"note": ""
+},
+{
+"id": "C2-99",
+"lvl": "C2",
+"n": "Roads in the North",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1249",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-100",
+"lvl": "C2",
+"n": "Subway tree systems",
+"u": "https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=936",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-101",
+"lvl": "C2",
+"n": "Shaass and Lights",
+"u": "http://codeforces.com/contest/294/problem/C",
+"v": "https://www.youtube.com/watch?v=xB6St1GAKUg",
+"note": ""
+},
+{
+"id": "C2-102",
+"lvl": "C2",
+"n": "Journey",
+"u": "http://codeforces.com/contest/721/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-103",
+"lvl": "C2",
+"n": "Captain Marmot",
+"u": "http://codeforces.com/contest/474/problem/C",
+"v": "https://www.youtube.com/watch?v=TpRObCQT9Lw",
+"note": ""
+},
+{
+"id": "C2-104",
+"lvl": "C2",
+"n": "The Big Race",
+"u": "http://codeforces.com/contest/592/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-105",
+"lvl": "C2",
+"n": "Molly's Chemicals",
+"u": "http://codeforces.com/contest/776/problem/C",
+"v": "https://www.youtube.com/watch?v=5roeMaM3T3Y",
+"note": ""
+},
+{
+"id": "C2-106",
+"lvl": "C2",
+"n": "Anatoly and Cockroaches",
+"u": "http://codeforces.com/contest/719/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-107",
+"lvl": "C2",
+"n": "Opposites Attract",
+"u": "http://codeforces.com/contest/131/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-108",
+"lvl": "C2",
+"n": "Railway",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1204",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-109",
+"lvl": "C2",
+"n": "Factorial Factors",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=825",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-110",
+"lvl": "C2",
+"n": "Wifi Access",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=4601",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-111",
+"lvl": "C2",
+"n": "Lining Up",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=206",
+"v": "https://www.youtube.com/watch?v=EbB6g4GuNrQ",
+"note": ""
+},
+{
+"id": "C2-112",
+"lvl": "C2",
+"n": "Pouring water",
+"u": "http://www.spoj.com/problems/POUR1/",
+"v": "https://www.youtube.com/watch?v=dMacXPeTyak&feature=youtu.be",
+"note": ""
+},
+{
+"id": "C2-113",
+"lvl": "C2",
+"n": "CF23-D12-C",
+"u": "http://codeforces.com/contest/23/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-114",
+"lvl": "C2",
+"n": "CF869-D2-C",
+"u": "http://codeforces.com/problemset/problem/869/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-115",
+"lvl": "C2",
+"n": "God, Save me",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1718",
+"v": "https://www.youtube.com/watch?v=j__Kredt7vY",
+"note": "SRM321-D1-500"
+},
+{
+"id": "C2-116",
+"lvl": "C2",
+"n": "CF839-D2-C",
+"u": "http://codeforces.com/contest/839/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-117",
+"lvl": "C2",
+"n": "CF454-D2-C",
+"u": "http://codeforces.com/contest/454/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-118",
+"lvl": "C2",
+"n": "Editorial",
+"u": "https://apps.topcoder.com/wiki/display/tc/Algorithm+Problem+Set+Analysis",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-119",
+"lvl": "C2",
+"n": "HACKR lazy-sorting",
+"u": "https://www.hackerrank.com/challenges/lazy-sorting",
+"v": "https://www.youtube.com/watch?v=j__Kredt7vY",
+"note": ""
+},
+{
+"id": "C2-120",
+"lvl": "C2",
+"n": "SPOJ ALIENS",
+"u": "http://www.spoj.com/problems/ALIENS/",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-121",
+"lvl": "C2",
+"n": "CF340-D2-B",
+"u": "http://codeforces.com/contest/340/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-122",
+"lvl": "C2",
+"n": "Checkposts",
+"u": "http://codeforces.com/contest/427/problem/C",
+"v": "",
+"note": "Optional Problems"
+},
+{
+"id": "C2-123",
+"lvl": "C2",
+"n": "Literature Lesson",
+"u": "http://codeforces.com/contest/139/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-124",
+"lvl": "C2",
+"n": "Arpa's loud Owf and Mehrdad's evil plan",
+"u": "http://codeforces.com/contest/742/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-125",
+"lvl": "C2",
+"n": "Parity Game",
+"u": "http://codeforces.com/contest/298/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-126",
+"lvl": "C2",
+"n": "Beauty Pageant",
+"u": "http://codeforces.com/contest/246/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-127",
+"lvl": "C2",
+"n": "Heroes",
+"u": "http://codeforces.com/contest/80/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-128",
+"lvl": "C2",
+"n": "Dynasty Puzzles",
+"u": "http://codeforces.com/contest/192/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-129",
+"lvl": "C2",
+"n": "Buns",
+"u": "http://codeforces.com/contest/106/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-130",
+"lvl": "C2",
+"n": "Counting Kangaroos is Fun",
+"u": "http://codeforces.com/contest/373/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-131",
+"lvl": "C2",
+"n": "Corporation Mail",
+"u": "http://codeforces.com/contest/56/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-132",
+"lvl": "C2",
+"n": "Matrix",
+"u": "http://codeforces.com/contest/365/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-133",
+"lvl": "C2",
+"n": "Pick up sticks",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2733",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-134",
+"lvl": "C2",
+"n": "Little Elephant and Interval",
+"u": "http://codeforces.com/contest/205/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-135",
+"lvl": "C2",
+"n": "Sereja and Contest",
+"u": "http://codeforces.com/contest/315/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-136",
+"lvl": "C2",
+"n": "Vasya and Robot",
+"u": "http://codeforces.com/contest/355/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-137",
+"lvl": "C2",
+"n": "Hockey",
+"u": "http://codeforces.com/contest/96/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-138",
+"lvl": "C2",
+"n": "Petya and File System",
+"u": "http://codeforces.com/contest/66/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-139",
+"lvl": "C2",
+"n": "Kyoya and Colored Balls",
+"u": "http://codeforces.com/contest/554/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-140",
+"lvl": "C2",
+"n": "George and Job",
+"u": "http://codeforces.com/contest/467/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-141",
+"lvl": "C2",
+"n": "Harmony Analysis",
+"u": "http://codeforces.com/contest/610/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-142",
+"lvl": "C2",
+"n": "Anton and Making Potions",
+"u": "http://codeforces.com/contest/734/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-143",
+"lvl": "C2",
+"n": "Table Decorations",
+"u": "http://codeforces.com/contest/478/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-144",
+"lvl": "C2",
+"n": "Recycling Bottles",
+"u": "http://codeforces.com/contest/672/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-145",
+"lvl": "C2",
+"n": "Message",
+"u": "http://codeforces.com/contest/157/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-146",
+"lvl": "C2",
+"n": "Wilbur and Points",
+"u": "http://codeforces.com/contest/596/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-147",
+"lvl": "C2",
+"n": "Cows and Sequence",
+"u": "http://codeforces.com/contest/284/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-148",
+"lvl": "C2",
+"n": "Ladder",
+"u": "http://codeforces.com/contest/279/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-149",
+"lvl": "C2",
+"n": "Not Wool Sequences",
+"u": "http://codeforces.com/contest/239/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-150",
+"lvl": "C2",
+"n": "Anagram",
+"u": "http://codeforces.com/contest/254/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-151",
+"lvl": "C2",
+"n": "DZY Loves Sequences",
+"u": "http://codeforces.com/contest/447/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-152",
+"lvl": "C2",
+"n": "DZY Loves Physics",
+"u": "http://codeforces.com/contest/445/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-153",
+"lvl": "C2",
+"n": "Misha and Forest",
+"u": "http://codeforces.com/contest/501/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-154",
+"lvl": "C2",
+"n": "Jzzhu and Chocolate",
+"u": "http://codeforces.com/contest/450/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-155",
+"lvl": "C2",
+"n": "Cinema",
+"u": "http://codeforces.com/contest/670/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-156",
+"lvl": "C2",
+"n": "Report",
+"u": "http://codeforces.com/contest/631/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-157",
+"lvl": "C2",
+"n": "Bear and Prime Numbers",
+"u": "http://codeforces.com/contest/385/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-158",
+"lvl": "C2",
+"n": "Robbery",
+"u": "http://codeforces.com/contest/90/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-159",
+"lvl": "C2",
+"n": "Vasya and Basketball",
+"u": "http://codeforces.com/contest/493/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-160",
+"lvl": "C2",
+"n": "Vanya and Scales",
+"u": "http://codeforces.com/contest/552/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-161",
+"lvl": "C2",
+"n": "Pashmak and Buses",
+"u": "http://codeforces.com/contest/459/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "C2-162",
+"lvl": "C2",
+"n": "Fancy Number",
+"u": "http://codeforces.com/contest/118/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-1",
+"lvl": "D1",
+"n": "Dividing Island",
+"u": "http://codeforces.com/contest/63/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-2",
+"lvl": "D1",
+"n": "Flowers",
+"u": "http://codeforces.com/contest/474/problem/D",
+"v": "https://www.youtube.com/watch?v=uRCruqJOQXw",
+"note": ""
+},
+{
+"id": "D1-3",
+"lvl": "D1",
+"n": "Dima and Bacteria",
+"u": "http://codeforces.com/contest/400/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-4",
+"lvl": "D1",
+"n": "CF1043-D12-C",
+"u": "http://codeforces.com/contest/1043/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-5",
+"lvl": "D1",
+"n": "CF1033-D12-C",
+"u": "https://codeforces.com/contest/1033/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-6",
+"lvl": "D1",
+"n": "CF1066-D3-E",
+"u": "https://codeforces.com/contest/1066/problem/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-7",
+"lvl": "D1",
+"n": "CF534-D2-D",
+"u": "http://codeforces.com/contest/534/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-8",
+"lvl": "D1",
+"n": "CF899-D2-E",
+"u": "http://codeforces.com/problemset/problem/899/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-9",
+"lvl": "D1",
+"n": "CF729-D12-D",
+"u": "http://codeforces.com/contest/729/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-10",
+"lvl": "D1",
+"n": "Tourist Problem",
+"u": "http://codeforces.com/contest/340/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-11",
+"lvl": "D1",
+"n": "Lorenzo Von Matterhorn",
+"u": "http://codeforces.com/contest/697/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-12",
+"lvl": "D1",
+"n": "Restore Graph",
+"u": "http://codeforces.com/contest/404/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-13",
+"lvl": "D1",
+"n": "CF309-D1-C",
+"u": "http://codeforces.com/contest/309/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-14",
+"lvl": "D1",
+"n": "CF101-D1-B",
+"u": "http://codeforces.com/contest/101/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-15",
+"lvl": "D1",
+"n": "CF961-D12-D",
+"u": "http://codeforces.com/problemset/problem/961/D",
+"v": "",
+"note": "SRM569-D2-1000"
+},
+{
+"id": "D1-16",
+"lvl": "D1",
+"n": "CF955-D2-C",
+"u": "http://codeforces.com/problemset/problem/955/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-17",
+"lvl": "D1",
+"n": "Sol",
+"u": "https://pastebin.com/WHzEMUew",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-18",
+"lvl": "D1",
+"n": "CF372-D1-B",
+"u": "http://codeforces.com/contest/372/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-19",
+"lvl": "D1",
+"n": "Interval Product",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3977",
+"v": "https://www.youtube.com/watch?v=OLu5oskGGqw&list=PLPt2dINI2MIZX2EtY81WI-lDkvhKziLKM&index=11",
+"note": ""
+},
+{
+"id": "D1-20",
+"lvl": "D1",
+"n": "Potentiometers",
+"u": "https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=192",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-21",
+"lvl": "D1",
+"n": "Halt The War",
+"u": "http://www.spoj.com/problems/CDC12_H",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-22",
+"lvl": "D1",
+"n": "Counting Primes",
+"u": "http://www.spoj.com/problems/CNTPRIME",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-23",
+"lvl": "D1",
+"n": "Horrible Queries",
+"u": "http://www.spoj.com/problems/HORRIBLE",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-24",
+"lvl": "D1",
+"n": "Light Switching",
+"u": "http://www.spoj.com/problems/LITE/",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-25",
+"lvl": "D1",
+"n": "Circular RMQ",
+"u": "http://codeforces.com/contest/52/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-26",
+"lvl": "D1",
+"n": "A Famous City",
+"u": "http://www.spoj.com/problems/CITY2/",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-27",
+"lvl": "D1",
+"n": "RMQ with Shifts",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3720",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-28",
+"lvl": "D1",
+"n": "R2D2 and Droid Army",
+"u": "http://codeforces.com/problemset/problem/514/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-29",
+"lvl": "D1",
+"n": "Ahoy, Pirates!",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2397",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-30",
+"lvl": "D1",
+"n": "Brackets",
+"u": "http://www.spoj.com/problems/BRCKTS",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-31",
+"lvl": "D1",
+"n": "Present",
+"u": "http://codeforces.com/contest/460/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-32",
+"lvl": "D1",
+"n": "MessageMess",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=1331&rd=4550",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-33",
+"lvl": "D1",
+"n": "DiceGames",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=7601&rd=10673",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-34",
+"lvl": "D1",
+"n": "Mirror, Mirror",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=407",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-35",
+"lvl": "D1",
+"n": "Maximum Sum",
+"u": "http://www.spoj.com/problems/KGSS/",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-36",
+"lvl": "D1",
+"n": "CF201-D1-B",
+"u": "http://codeforces.com/contest/201/problem/B",
+"v": "",
+"note": "SRM441-D1-250"
+},
+{
+"id": "D1-37",
+"lvl": "D1",
+"n": "CF380-D1-C",
+"u": "http://codeforces.com/contest/380/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-38",
+"lvl": "D1",
+"n": "CF161-D12-D",
+"u": "http://codeforces.com/contest/161/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-39",
+"lvl": "D1",
+"n": "CF61-D2-E",
+"u": "https://codeforces.com/problemset/problem/61/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-40",
+"lvl": "D1",
+"n": "Quantity of Strings",
+"u": "http://codeforces.com/contest/151/problem/D",
+"v": "",
+"note": "SPOJ KOMPICI"
+},
+{
+"id": "D1-41",
+"lvl": "D1",
+"n": "Eternal Victory",
+"u": "http://codeforces.com/contest/61/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-42",
+"lvl": "D1",
+"n": "Array Division",
+"u": "http://codeforces.com/contest/808/problem/D",
+"v": "https://www.youtube.com/watch?v=wL0s8xIQYbk",
+"note": ""
+},
+{
+"id": "D1-43",
+"lvl": "D1",
+"n": "CF45-D12-D",
+"u": "http://codeforces.com/contest/45/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-44",
+"lvl": "D1",
+"n": "SGU 321",
+"u": "http://codeforces.com/problemsets/acmsguru/problem/99999/321",
+"v": "",
+"note": "SRM428-D2-1000"
+},
+{
+"id": "D1-45",
+"lvl": "D1",
+"n": "CODECHEF OPPOSITE",
+"u": "https://www.codechef.com/LTIME64B/problems/OPPOSITE",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-46",
+"lvl": "D1",
+"n": "Hiring Staff",
+"u": "http://codeforces.com/contest/216/problem/C",
+"v": "",
+"note": "SRM405-D2-1000"
+},
+{
+"id": "D1-47",
+"lvl": "D1",
+"n": "Tavas and Karafs",
+"u": "http://codeforces.com/contest/535/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-48",
+"lvl": "D1",
+"n": "Permutations",
+"u": "http://codeforces.com/contest/189/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-49",
+"lvl": "D1",
+"n": "Spider's Web",
+"u": "http://codeforces.com/contest/216/problem/D",
+"v": "https://www.youtube.com/watch?v=n-Xwrr8RFQ0",
+"note": ""
+},
+{
+"id": "D1-50",
+"lvl": "D1",
+"n": "Chips",
+"u": "http://codeforces.com/contest/334/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-51",
+"lvl": "D1",
+"n": "Vasya and String",
+"u": "http://codeforces.com/contest/676/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-52",
+"lvl": "D1",
+"n": "The SetStack Computer",
+"u": "https://icpcarchive.ecs.baylor.edu/index.php?option=com_onlinejudge&Itemid=8&category=19&page=show_problem&problem=1635",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-53",
+"lvl": "D1",
+"n": "Database",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4467",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-54",
+"lvl": "D1",
+"n": "Can you answer these queries I",
+"u": "http://www.spoj.com/problems/GSS1/",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-55",
+"lvl": "D1",
+"n": "SPOJ BILLIARD",
+"u": "https://www.spoj.com/problems/BILLIARD/",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-56",
+"lvl": "D1",
+"n": "Can you answer these queries III",
+"u": "http://www.spoj.com/problems/GSS3/",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-57",
+"lvl": "D1",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/SPOJ/SPOJ_ABA12E.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-58",
+"lvl": "D1",
+"n": "Sol",
+"u": "https://github.com/ilyesG/Competitive-Programming/blob/master/UVA/UVA%2011825.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-59",
+"lvl": "D1",
+"n": "CF472-D12-D",
+"u": "http://codeforces.com/contest/472/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-60",
+"lvl": "D1",
+"n": "Prove your Solution",
+"u": "https://github.com/yazanKabbany/CompetitiveProgramming/blob/master/UVA/UVA%2012325.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-61",
+"lvl": "D1",
+"n": "Sol",
+"u": "https://github.com/ilyesG/Competitive-Programming/blob/master/UVA/UVA%2012047.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-62",
+"lvl": "D1",
+"n": "Sol",
+"u": "https://github.com/ilyesG/Competitive-Programming/blob/master/UVA/UVA%2010705.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-63",
+"lvl": "D1",
+"n": "UVA 1555",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=4330",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-64",
+"lvl": "D1",
+"n": "CF80-D2-D",
+"u": "http://codeforces.com/contest/80/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-65",
+"lvl": "D1",
+"n": "Mahmoud and a Dictionary",
+"u": "http://codeforces.com/contest/766/problem/D",
+"v": "https://www.youtube.com/watch?v=W0O3QNh0-DU",
+"note": ""
+},
+{
+"id": "D1-66",
+"lvl": "D1",
+"n": "An overnight dance in discotheque",
+"u": "http://codeforces.com/contest/814/problem/D",
+"v": "https://www.youtube.com/watch?v=UWtHck3a4SA",
+"note": ""
+},
+{
+"id": "D1-67",
+"lvl": "D1",
+"n": "Polyline",
+"u": "http://codeforces.com/contest/617/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-68",
+"lvl": "D1",
+"n": "Queue",
+"u": "http://codeforces.com/contest/92/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-69",
+"lvl": "D1",
+"n": "CF1038-D2-D",
+"u": "http://codeforces.com/contest/1038/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-70",
+"lvl": "D1",
+"n": "CF552-D2-D",
+"u": "http://codeforces.com/contest/552/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-71",
+"lvl": "D1",
+"n": "CF101917-D12-E",
+"u": "https://codeforces.com/gym/101917/problem/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-72",
+"lvl": "D1",
+"n": "CF1058-D2-D",
+"u": "http://codeforces.com/contest/1058/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-73",
+"lvl": "D1",
+"n": "CF1042-D12-D",
+"u": "http://codeforces.com/contest/1043/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-74",
+"lvl": "D1",
+"n": "Sol",
+"u": "https://github.com/MNT95/Competitive-Programming/blob/master/SPOJ/BIA.cpp?fbclid=IwAR1xR9CTVVj2L_Hr-1m5uIqAFHRc8Bh78z11v46sPyVjHwHeE3MvPrcMbn8",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-75",
+"lvl": "D1",
+"n": "Plant",
+"u": "http://codeforces.com/contest/186/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-76",
+"lvl": "D1",
+"n": "Reberland Linguistics",
+"u": "http://codeforces.com/contest/667/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-77",
+"lvl": "D1",
+"n": "Lucky Permutation",
+"u": "http://codeforces.com/contest/287/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-78",
+"lvl": "D1",
+"n": "Dice Throwing",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1700",
+"v": "https://www.youtube.com/watch?v=nv6Z6n02Oi0",
+"note": ""
+},
+{
+"id": "D1-79",
+"lvl": "D1",
+"n": "TestBettingStrategy",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=7422&rd=10663",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-80",
+"lvl": "D1",
+"n": "Collecting Bugs",
+"u": "http://poj.org/problem?id=2096",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-81",
+"lvl": "D1",
+"n": "France '98",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=483",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-82",
+"lvl": "D1",
+"n": "Tribbles",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1962",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-83",
+"lvl": "D1",
+"n": "Tennis contest",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3888",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-84",
+"lvl": "D1",
+"n": "Water Falls",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=774",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-85",
+"lvl": "D1",
+"n": "Number Sequence",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1647",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-86",
+"lvl": "D1",
+"n": "Is It A Tree?",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=556",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-87",
+"lvl": "D1",
+"n": "Help R2-D2!",
+"u": "http://www.spoj.com/problems/HELPR2D2",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-88",
+"lvl": "D1",
+"n": "CF1016-D2-E",
+"u": "https://github.com/racsosabe/CompetitiveProgramming/blob/master/CodeForces/CF1016-D2-E.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-89",
+"lvl": "D1",
+"n": "Sol",
+"u": "https://github.com/thackerhelik/UVA/blob/master/11997.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-90",
+"lvl": "D1",
+"n": "FbHkrCup 18-R1-A",
+"u": "https://www.facebook.com/hackercup/problem/180494849326631/",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-91",
+"lvl": "D1",
+"n": "Andrey and Problem",
+"u": "http://codeforces.com/contest/443/problem/D",
+"v": "",
+"note": "SRM456-D2-1000"
+},
+{
+"id": "D1-92",
+"lvl": "D1",
+"n": "Three Logos",
+"u": "http://codeforces.com/contest/581/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-93",
+"lvl": "D1",
+"n": "Good Sequences",
+"u": "http://codeforces.com/contest/265/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-94",
+"lvl": "D1",
+"n": "Party",
+"u": "http://codeforces.com/contest/116/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-95",
+"lvl": "D1",
+"n": "Cupboard and Balloons",
+"u": "http://codeforces.com/contest/342/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-96",
+"lvl": "D1",
+"n": "Cycles",
+"u": "http://codeforces.com/contest/233/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-97",
+"lvl": "D1",
+"n": "Pebble Solitaire",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1592",
+"v": "https://www.youtube.com/watch?v=8aATaY9sdeE&index=10&list=PLPt2dINI2MIattDutu7IOAMlUuLeN8k2p&t=3s",
+"note": ""
+},
+{
+"id": "D1-98",
+"lvl": "D1",
+"n": "Kefa and Dishes",
+"u": "http://codeforces.com/contest/580/problem/D",
+"v": "https://www.youtube.com/watch?v=GvWLpm0tBEU&index=29&list=PLPSFnlxEu99Eds9cvJPk49sljXXvarTxM",
+"note": ""
+},
+{
+"id": "D1-99",
+"lvl": "D1",
+"n": "Permutations",
+"u": "http://www.spoj.com/problems/PERMUT1/",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-100",
+"lvl": "D1",
+"n": "Assignments",
+"u": "http://www.spoj.com/problems/ASSIGN/",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-101",
+"lvl": "D1",
+"n": "CF16-D2-E",
+"u": "http://codeforces.com/contest/16/problem/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-102",
+"lvl": "D1",
+"n": "Count the Faces.",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1119",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-103",
+"lvl": "D1",
+"n": "LCM Cardinality",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1833",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-104",
+"lvl": "D1",
+"n": "Robot Rapping Results Report time",
+"u": "http://codeforces.com/contest/645/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-105",
+"lvl": "D1",
+"n": "Wavio Sequence",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1475",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-106",
+"lvl": "D1",
+"n": "Sol - read the statement clarification",
+"u": "https://ideone.com/x8zpRc",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-107",
+"lvl": "D1",
+"n": "Directed Roads",
+"u": "http://codeforces.com/contest/711/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-108",
+"lvl": "D1",
+"n": "Block Tower",
+"u": "http://codeforces.com/contest/327/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-109",
+"lvl": "D1",
+"n": "A and B and Interesting Substrings",
+"u": "http://codeforces.com/contest/519/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-110",
+"lvl": "D1",
+"n": "As Fast As Possible",
+"u": "http://codeforces.com/contest/701/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-111",
+"lvl": "D1",
+"n": "Chloe and pleasant prizes",
+"u": "http://codeforces.com/contest/743/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-112",
+"lvl": "D1",
+"n": "Roads in Berland",
+"u": "http://codeforces.com/contest/25/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-113",
+"lvl": "D1",
+"n": "Photographer",
+"u": "http://codeforces.com/contest/203/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-114",
+"lvl": "D1",
+"n": "LCM Challenge",
+"u": "http://codeforces.com/contest/236/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-115",
+"lvl": "D1",
+"n": "Search in the dictionary!",
+"u": "http://www.spoj.com/problems/DICT/",
+"v": "https://www.youtube.com/watch?v=IGaJWl0jPY4",
+"note": ""
+},
+{
+"id": "D1-116",
+"lvl": "D1",
+"n": "Disk Tree",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4331",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-117",
+"lvl": "D1",
+"n": "Phone List",
+"u": "http://www.spoj.com/problems/PHONELST/",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-118",
+"lvl": "D1",
+"n": "Cellphone Typing",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3971",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-119",
+"lvl": "D1",
+"n": "Vasiliy's Multiset",
+"u": "http://codeforces.com/contest/706/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-120",
+"lvl": "D1",
+"n": "Exchange Rates",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1054",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-121",
+"lvl": "D1",
+"n": "Equation",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=668",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-122",
+"lvl": "D1",
+"n": "Safe",
+"u": "http://codeforces.com/contest/47/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-123",
+"lvl": "D1",
+"n": "Central Post Office",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=3801",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-124",
+"lvl": "D1",
+"n": "Permalex",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=89",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-125",
+"lvl": "D1",
+"n": "UVA 507",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=448",
+"v": "https://www.youtube.com/watch?v=t-52tQ3vEgo",
+"note": ""
+},
+{
+"id": "D1-126",
+"lvl": "D1",
+"n": "UVA 10667",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1608",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-127",
+"lvl": "D1",
+"n": "Volleyball",
+"u": "http://codeforces.com/contest/96/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-128",
+"lvl": "D1",
+"n": "Lazy Student",
+"u": "http://codeforces.com/contest/606/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-129",
+"lvl": "D1",
+"n": "Multiplication Table",
+"u": "http://codeforces.com/contest/448/problem/D",
+"v": "https://www.youtube.com/watch?v=up_Z5e9ZsCU",
+"note": ""
+},
+{
+"id": "D1-130",
+"lvl": "D1",
+"n": "CF486-D2-D",
+"u": "http://codeforces.com/contest/486/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-131",
+"lvl": "D1",
+"n": "CF1040-D2-D",
+"u": "http://codeforces.com/contest/1040/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-132",
+"lvl": "D1",
+"n": "CF264-D1-C",
+"u": "http://codeforces.com/contest/264/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-133",
+"lvl": "D1",
+"n": "CF506-D1-A",
+"u": "http://codeforces.com/contest/506/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-134",
+"lvl": "D1",
+"n": "CODECHEF KSUM",
+"u": "https://www.codechef.com/problems/KSUM",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-135",
+"lvl": "D1",
+"n": "CF623-D1-B",
+"u": "http://codeforces.com/contest/623/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-136",
+"lvl": "D1",
+"n": "Divisible by Seven",
+"u": "http://codeforces.com/contest/376/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-137",
+"lvl": "D1",
+"n": "Devu and Partitioning of the Array",
+"u": "http://codeforces.com/contest/439/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D1-138",
+"lvl": "D1",
+"n": "Arthur and Table",
+"u": "http://codeforces.com/contest/557/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-1",
+"lvl": "D2",
+"n": "Oulipo",
+"u": "http://poj.org/problem?id=3461",
+"v": "https://www.youtube.com/watch?v=vjxLlFTKhrU&index=2&list=PLPt2dINI2MIYrtHBahPW16S-Wz9wx24Nc",
+"note": ""
+},
+{
+"id": "D2-2",
+"lvl": "D2",
+"n": "A Needle in the Haystack",
+"u": "http://www.spoj.com/problems/NHAY",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-3",
+"lvl": "D2",
+"n": "Finding the Tesserect",
+"u": "http://www.spoj.com/problems/TESSER/",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-4",
+"lvl": "D2",
+"n": "Period",
+"u": "http://www.spoj.com/problems/PERIOD/",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-5",
+"lvl": "D2",
+"n": "Prefixes and Suffixes",
+"u": "http://codeforces.com/contest/432/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-6",
+"lvl": "D2",
+"n": "Tavas and Malekas",
+"u": "http://codeforces.com/contest/535/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-7",
+"lvl": "D2",
+"n": "Be Efficient",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2096",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-8",
+"lvl": "D2",
+"n": "Vertex Cover",
+"u": "http://www.spoj.com/problems/PT07X/",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-9",
+"lvl": "D2",
+"n": "First Digit Law",
+"u": "http://codeforces.com/contest/54/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-10",
+"lvl": "D2",
+"n": "CF500-D12-D",
+"u": "http://codeforces.com/contest/500/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-11",
+"lvl": "D2",
+"n": "HACKR vertical-sticks",
+"u": "https://www.hackerrank.com/challenges/vertical-sticks",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-12",
+"lvl": "D2",
+"n": "Sol - Text/Background Clarification",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/UVA/UVA_1333.txt",
+"v": "",
+"note": "UVA 10174"
+},
+{
+"id": "D2-13",
+"lvl": "D2",
+"n": "CF842-D2-D",
+"u": "http://codeforces.com/contest/842/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-14",
+"lvl": "D2",
+"n": "CF709-D2-D",
+"u": "http://codeforces.com/contest/709/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-15",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/SPOJ/SPOJ_MSKYCODE.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-16",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/ahmed-osama-iv/CompetitiveProgramming/blob/master/LiveArchive/8015.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-17",
+"lvl": "D2",
+"n": "Robin Hood",
+"u": "http://codeforces.com/contest/672/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-18",
+"lvl": "D2",
+"n": "End of Exams",
+"u": "http://codeforces.com/contest/94/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-19",
+"lvl": "D2",
+"n": "Equivalent Strings",
+"u": "http://codeforces.com/contest/560/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-20",
+"lvl": "D2",
+"n": "Count Good Substrings",
+"u": "http://codeforces.com/contest/451/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-21",
+"lvl": "D2",
+"n": "Mushroom Scientists",
+"u": "http://codeforces.com/contest/186/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-22",
+"lvl": "D2",
+"n": "Analyzing Polyline",
+"u": "http://codeforces.com/contest/195/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-23",
+"lvl": "D2",
+"n": "CF1023-D12-E",
+"u": "http://codeforces.com/contest/1023/problem/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-24",
+"lvl": "D2",
+"n": "CF1060-D12-C",
+"u": "https://codeforces.com/contest/1060/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-25",
+"lvl": "D2",
+"n": "Bear and Prime 100",
+"u": "http://codeforces.com/contest/680/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-26",
+"lvl": "D2",
+"n": "Team",
+"u": "http://codeforces.com/contest/401/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-27",
+"lvl": "D2",
+"n": "Bachet's Game",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1345",
+"v": "https://www.youtube.com/watch?v=X-cMRvuTGuM&list=PLPt2dINI2MIattDutu7IOAMlUuLeN8k2p&index=19",
+"note": ""
+},
+{
+"id": "D2-28",
+"lvl": "D2",
+"n": "EllysCheckers",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=11791&rd=14727",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-29",
+"lvl": "D2",
+"n": "RowAndCoins",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=11566&rd=14547",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-30",
+"lvl": "D2",
+"n": "BagsOfGold",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=3491&rd=6517",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-31",
+"lvl": "D2",
+"n": "Bag of mice",
+"u": "http://codeforces.com/contest/148/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-32",
+"lvl": "D2",
+"n": "CF1147-D1-B",
+"u": "https://codeforces.com/contest/1147/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-33",
+"lvl": "D2",
+"n": "MELE3",
+"u": "http://www.spoj.com/problems/MELE3/",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-34",
+"lvl": "D2",
+"n": "Roads",
+"u": "http://www.spoj.com/problems/ROADS/en/",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-35",
+"lvl": "D2",
+"n": "The Tree Root",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1400",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-36",
+"lvl": "D2",
+"n": "SKYLINE",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3673",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-37",
+"lvl": "D2",
+"n": "Ordering the Soldiers",
+"u": "http://www.spoj.com/problems/ORDERS/",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-38",
+"lvl": "D2",
+"n": "Playlist",
+"u": "http://codeforces.com/contest/268/problem/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-39",
+"lvl": "D2",
+"n": "Little Girl and Maximum XOR",
+"u": "http://codeforces.com/contest/276/problem/D",
+"v": "",
+"note": "SRM481-D1-500"
+},
+{
+"id": "D2-40",
+"lvl": "D2",
+"n": "Two Strings",
+"u": "http://codeforces.com/contest/224/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-41",
+"lvl": "D2",
+"n": "Big Maximum Sum",
+"u": "http://codeforces.com/contest/75/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-42",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/MedoN11/CompetitiveProgramming/blob/master/SPOJ/BRCKTS2.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-43",
+"lvl": "D2",
+"n": "CF1057-D12-C",
+"u": "https://codeforces.com/contest/1057/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-44",
+"lvl": "D2",
+"n": "CF1066-D3-F",
+"u": "https://codeforces.com/contest/1066/problem/F",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-45",
+"lvl": "D2",
+"n": "CF1064-D2-E",
+"u": "https://codeforces.com/contest/1064/problem/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-46",
+"lvl": "D2",
+"n": "CF459-D2-E",
+"u": "http://codeforces.com/contest/459/problem/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-47",
+"lvl": "D2",
+"n": "CF1043-D12-D",
+"u": "http://codeforces.com/contest/1043/problem/D",
+"v": "",
+"note": "UVA 10888"
+},
+{
+"id": "D2-48",
+"lvl": "D2",
+"n": "Football Championship",
+"u": "http://codeforces.com/contest/200/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-49",
+"lvl": "D2",
+"n": "Given Length and Sum of Digits...",
+"u": "http://codeforces.com/contest/489/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-50",
+"lvl": "D2",
+"n": "Trip Routing",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=122",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-51",
+"lvl": "D2",
+"n": "Scheduling Lectures",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=548",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-52",
+"lvl": "D2",
+"n": "Weird Function",
+"u": "http://www.spoj.com/problems/WEIRDFN/",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-53",
+"lvl": "D2",
+"n": "The ? 1 ? 2 ? ... ? n = k problem",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=966",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-54",
+"lvl": "D2",
+"n": "Dictionary Subsequences",
+"u": "http://www.spoj.com/problems/DICTSUB/",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-55",
+"lvl": "D2",
+"n": "Jimmi's Riddles",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=999",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-56",
+"lvl": "D2",
+"n": "Friends and Subsequences",
+"u": "http://codeforces.com/contest/689/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-57",
+"lvl": "D2",
+"n": "Sum of Squares with Segment Tree",
+"u": "http://www.spoj.com/problems/SEGSQRSS",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-58",
+"lvl": "D2",
+"n": "Travel in Desert",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1757",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-59",
+"lvl": "D2",
+"n": "Almost Union-Find",
+"u": "https://github.com/VAMPIER000001/CompetitiveProgramming/blob/master/UVA/V-119/UVA%2011987.Cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-60",
+"lvl": "D2",
+"n": "CF513-D12-C",
+"u": "http://codeforces.com/contest/513/problem/C",
+"v": "",
+"note": "SRM537-D2-1000"
+},
+{
+"id": "D2-61",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/SPOJ/SPOJ_PARSUMS.txt",
+"v": "",
+"note": "SRM453.5-D2-1000"
+},
+{
+"id": "D2-62",
+"lvl": "D2",
+"n": "CF1138-D2-D",
+"u": "https://codeforces.com/contest/1138/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-63",
+"lvl": "D2",
+"n": "Cow Program",
+"u": "http://codeforces.com/contest/284/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-64",
+"lvl": "D2",
+"n": "Random Task",
+"u": "http://codeforces.com/contest/431/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-65",
+"lvl": "D2",
+"n": "Greg and Graph",
+"u": "http://codeforces.com/contest/296/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-66",
+"lvl": "D2",
+"n": "Russian Roulette",
+"u": "http://codeforces.com/contest/104/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-67",
+"lvl": "D2",
+"n": "Bicycle Race",
+"u": "http://codeforces.com/contest/659/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-68",
+"lvl": "D2",
+"n": "Greenhouse Effect",
+"u": "http://codeforces.com/contest/270/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-69",
+"lvl": "D2",
+"n": "CF645-D12-D",
+"u": "http://codeforces.com/contest/645/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-70",
+"lvl": "D2",
+"n": "CF459-D2-C",
+"u": "http://codeforces.com/contest/459/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-71",
+"lvl": "D2",
+"n": "CODECHEF REDCGAME",
+"u": "https://www.codechef.com/ACMIND18/problems/REDCGAME",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-72",
+"lvl": "D2",
+"n": "CF1005-D3-F",
+"u": "http://codeforces.com/contest/1005/problem/F",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-73",
+"lvl": "D2",
+"n": "Pocket Book",
+"u": "http://codeforces.com/contest/152/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-74",
+"lvl": "D2",
+"n": "Levko and Array Recovery",
+"u": "http://codeforces.com/contest/361/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-75",
+"lvl": "D2",
+"n": "Ice Cave",
+"u": "http://codeforces.com/contest/540/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-76",
+"lvl": "D2",
+"n": "Robbery",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=648",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-77",
+"lvl": "D2",
+"n": "The Errant Physicist",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=62",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-78",
+"lvl": "D2",
+"n": "Brackets sequence",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4501",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-79",
+"lvl": "D2",
+"n": "Bad Luck Island",
+"u": "http://codeforces.com/contest/540/problem/D",
+"v": "https://www.youtube.com/watch?v=OWlJ8chpit0",
+"note": "Unique World"
+},
+{
+"id": "D2-80",
+"lvl": "D2",
+"n": "Shopping Trip",
+"u": "https://github.com/SaraElkadi/competitive-programming-/blob/master/UVA/11284.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-81",
+"lvl": "D2",
+"n": "Hotel booking",
+"u": "https://github.com/BRAINOOO/CompetitiveProgramming/blob/master/UVA/V-116/UVA%2011635.Cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-82",
+"lvl": "D2",
+"n": "CF337-D2-D",
+"u": "http://codeforces.com/contest/337/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-83",
+"lvl": "D2",
+"n": "HACKR ajourney",
+"u": "https://www.hackerrank.com/challenges/ajourney",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-84",
+"lvl": "D2",
+"n": "CF665-D12-E",
+"u": "https://codeforces.com/contest/665/problem/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-85",
+"lvl": "D2",
+"n": "Hit Ball",
+"u": "http://codeforces.com/contest/203/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-86",
+"lvl": "D2",
+"n": "Sereja ans Anagrams",
+"u": "http://codeforces.com/contest/368/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-87",
+"lvl": "D2",
+"n": "Choosing Capital for Treeland",
+"u": "http://codeforces.com/contest/219/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-88",
+"lvl": "D2",
+"n": "Coloring Brackets",
+"u": "http://codeforces.com/contest/149/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-89",
+"lvl": "D2",
+"n": "Cycle in Graph",
+"u": "http://codeforces.com/contest/263/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-90",
+"lvl": "D2",
+"n": "CF101187-GYM-F",
+"u": "https://codeforces.com/gym/101187/problem/F",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-91",
+"lvl": "D2",
+"n": "Atcoder092-ARC-B",
+"u": "https://beta.atcoder.jp/contests/arc092/tasks/arc092_b",
+"v": "",
+"note": "SRM319-D1-500"
+},
+{
+"id": "D2-92",
+"lvl": "D2",
+"n": "AtCoder002-AGC-C",
+"u": "https://agc002.contest.atcoder.jp/tasks/agc002_c",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-93",
+"lvl": "D2",
+"n": "Fixing Typos",
+"u": "http://codeforces.com/contest/363/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-94",
+"lvl": "D2",
+"n": "Cutting Figure",
+"u": "http://codeforces.com/contest/194/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-95",
+"lvl": "D2",
+"n": "Escape from Stones",
+"u": "http://codeforces.com/contest/265/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-96",
+"lvl": "D2",
+"n": "BestTriangulation",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=5923&rd=8075",
+"v": "w.youtube.com/watch?v=Cce_O7EKv2Y",
+"note": ""
+},
+{
+"id": "D2-97",
+"lvl": "D2",
+"n": "Trees on My Island",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1029",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-98",
+"lvl": "D2",
+"n": "Packing polygons",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=946",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-99",
+"lvl": "D2",
+"n": "Use polygon cut",
+"u": "https://github.com/MeGaCrazy/CompetitiveProgramming/blob/c9f4ed6571a135dbc26cfeeb099384a8fec2ff92/LiveArchive/LIVEARCHIVE_2831.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-100",
+"lvl": "D2",
+"n": "Video Surveillance",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=529",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-101",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/aboodJAD/CompetitiveProgramming/blob/master/UVA/UVA%20557.cpp",
+"v": "",
+"note": "SRM555-D2-1000"
+},
+{
+"id": "D2-102",
+"lvl": "D2",
+"n": "Xrange's Pancakes",
+"u": "https://www.hackerrank.com/challenges/xrange-and-pizza",
+"v": "",
+"note": "SRM285-D1-500"
+},
+{
+"id": "D2-103",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/UVA/UVA_11648.txt",
+"v": "",
+"note": "SRM525-D1-500"
+},
+{
+"id": "D2-104",
+"lvl": "D2",
+"n": "CF101864-GYM-A",
+"u": "http://codeforces.com/gym/101864/problem/A",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-105",
+"lvl": "D2",
+"n": "CF101864-GYM-L",
+"u": "http://codeforces.com/gym/101864/problem/L",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-106",
+"lvl": "D2",
+"n": "CF28-D12-C",
+"u": "http://codeforces.com/contest/28/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-107",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/UVA/UVA_881.txt",
+"v": "https://www.youtube.com/watch?v=I5A6OYH1yuM",
+"note": ""
+},
+{
+"id": "D2-108",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/AbdelrahmanRamadan/competitive-programming/blob/master/UVA/11665%20-%20Chinese%20Ink.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-109",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/AbdelrahmanRamadan/competitive-programming/blob/master/Timus/1599-Winding-Number.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-110",
+"lvl": "D2",
+"n": "Polygons",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=73",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-111",
+"lvl": "D2",
+"n": "Potholers",
+"u": "http://www.spoj.com/problems/POTHOLE/",
+"v": "https://www.youtube.com/watch?v=QuOiEwefssM&t=2s&list=PLPt2dINI2MIb4OXlJ_EEwIDV9WVUpRQ5K&index=16",
+"note": ""
+},
+{
+"id": "D2-112",
+"lvl": "D2",
+"n": "Power Transmission",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1271",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-113",
+"lvl": "D2",
+"n": "Gopher II",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1021",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-114",
+"lvl": "D2",
+"n": "Software Allocation",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=195",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-115",
+"lvl": "D2",
+"n": "UVA 10349",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1290",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-116",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/BRAINOOOO/CompetitiveProgramming/blob/master/UVA/V-121/UVA%2012168.Cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-117",
+"lvl": "D2",
+"n": "A Plug for UNIX",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=694",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-118",
+"lvl": "D2",
+"n": "UVA 10349",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1290",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-119",
+"lvl": "D2",
+"n": "Intergalactic Map",
+"u": "http://www.spoj.com/problems/IM",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-120",
+"lvl": "D2",
+"n": "UVA 11159",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2100",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-121",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/ilyesG/Competitive-Programming/blob/master/UVA/UVA%201194.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-122",
+"lvl": "D2",
+"n": "Fence Obstacle Course",
+"u": "http://poj.org/problem?id=2374",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-123",
+"lvl": "D2",
+"n": "River Crossing",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/UVA/UVA_10514.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-124",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/AbdelrahmanRamadan/competitive-programming/blob/master/Topcoder/SRM368%20Jumping%20Board.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-125",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/AbdelrahmanRamadan/competitive-programming/blob/master/Topcoder/SRM373%20RectangleCrossings.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-126",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/WaleedAbdelhakim/Competitive-Programming/blob/master/ZOJ/2587.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-127",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/OmarHashim/Competitive-Programming/blob/master/UVA/10180.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-128",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/AhmedRamadanAbdElghany/CompetitiveProgramming/blob/master/UVA/1184.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D2-129",
+"lvl": "D2",
+"n": "Sol",
+"u": "https://github.com/tanmoy13/CompetitveProgramming/blob/master/Online-Judge-Solutions/UVA/670%20-%20The%20dog%20task.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-1",
+"lvl": "D3",
+"n": "The Bottom of a Graph",
+"u": "http://www.spoj.com/problems/BOTTOM/",
+"v": "https://www.youtube.com/watch?v=xVMe4JSEQo0&index=14&list=PLPt2dINI2MIb4OXlJ_EEwIDV9WVUpRQ5K",
+"note": ""
+},
+{
+"id": "D3-2",
+"lvl": "D3",
+"n": "Test",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1672",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-3",
+"lvl": "D3",
+"n": "CF467-D2-D",
+"u": "http://codeforces.com/contest/467/problem/D",
+"v": "",
+"note": "SRM312-D1-500"
+},
+{
+"id": "D3-4",
+"lvl": "D3",
+"n": "Theseus and labyrinth",
+"u": "http://codeforces.com/contest/676/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-5",
+"lvl": "D3",
+"n": "Cunning Gena",
+"u": "http://codeforces.com/contest/418/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-6",
+"lvl": "D3",
+"n": "Sabotage",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1421",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-7",
+"lvl": "D3",
+"n": "Garland",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=4330",
+"v": "",
+"note": "SRM352-D2-1000"
+},
+{
+"id": "D3-8",
+"lvl": "D3",
+"n": "CF101589-GYM-F",
+"u": "http://codeforces.com/gym/101589/problem/F",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-9",
+"lvl": "D3",
+"n": "CF1016-D12-D",
+"u": "http://codeforces.com/problemset/problem/1016/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-10",
+"lvl": "D3",
+"n": "CF26-D12-D",
+"u": "http://codeforces.com/contest/26/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-11",
+"lvl": "D3",
+"n": "CF1012-D1-B",
+"u": "http://codeforces.com/contest/1012/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-12",
+"lvl": "D3",
+"n": "CF1010-D1-C",
+"u": "http://codeforces.com/contest/1010/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-13",
+"lvl": "D3",
+"n": "CF633-D12-D",
+"u": "http://codeforces.com/contest/633/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-14",
+"lvl": "D3",
+"n": "HACKR house-location",
+"u": "https://www.hackerrank.com/challenges/house-location",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-15",
+"lvl": "D3",
+"n": "CF621-D2-D",
+"u": "http://codeforces.com/contest/621/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-16",
+"lvl": "D3",
+"n": "CF101992-GYM-D",
+"u": "https://codeforces.com/gym/101992/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-17",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/TopCoder/SRM608-D2-1000.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-18",
+"lvl": "D3",
+"n": "Gifts by the List",
+"u": "http://codeforces.com/contest/681/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-19",
+"lvl": "D3",
+"n": "DZY Loves Modification",
+"u": "http://codeforces.com/contest/447/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-20",
+"lvl": "D3",
+"n": "Mike and Feet",
+"u": "http://codeforces.com/contest/548/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-21",
+"lvl": "D3",
+"n": "Special Grid",
+"u": "http://codeforces.com/contest/435/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-22",
+"lvl": "D3",
+"n": "Roman and Numbers",
+"u": "http://codeforces.com/contest/401/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-23",
+"lvl": "D3",
+"n": "Persistent Bookcase",
+"u": "http://codeforces.com/contest/707/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-24",
+"lvl": "D3",
+"n": "Regular Bridge",
+"u": "http://codeforces.com/contest/550/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-25",
+"lvl": "D3",
+"n": "CF1059-D2-D",
+"u": "https://codeforces.com/contest/1059/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-26",
+"lvl": "D3",
+"n": "Almost Arithmetical Progression",
+"u": "http://codeforces.com/contest/255/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-27",
+"lvl": "D3",
+"n": "Title",
+"u": "http://codeforces.com/contest/59/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-28",
+"lvl": "D3",
+"n": "Treasure",
+"u": "http://codeforces.com/contest/495/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-29",
+"lvl": "D3",
+"n": "Unique Attack",
+"u": "http://acm.zju.edu.cn/onlinejudge/showProblem.do?problemCode=2587",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-30",
+"lvl": "D3",
+"n": "End of Fun",
+"u": "http://www.spoj.com/problems/DCEPC12E",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-31",
+"lvl": "D3",
+"n": "Grammar Evaluation",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=563",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-32",
+"lvl": "D3",
+"n": "Find the Winning Move",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1052",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-33",
+"lvl": "D3",
+"n": "Check the difficulty of problems",
+"u": "http://poj.org/problem?id=2151",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-34",
+"lvl": "D3",
+"n": "Proving Equivalences",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3319",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-35",
+"lvl": "D3",
+"n": "DDF",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=488",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-36",
+"lvl": "D3",
+"n": "Dominos",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2499",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-37",
+"lvl": "D3",
+"n": "Winning Streak",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2117",
+"v": "",
+"note": "SRM419-D2-1000"
+},
+{
+"id": "D3-38",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/yazanKabbany/CompetitiveProgramming/blob/master/Topcoder/SRM465-D1-500.cpp",
+"v": "",
+"note": "SRM391-D2-1000"
+},
+{
+"id": "D3-39",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/UVA/UVA_10740.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-40",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/morris821028/UVa/blob/master/volume013/1342%20-%20That%20Nice%20Euler%20Circuit.cpp",
+"v": "",
+"note": "LIVEARCHIVE 4008"
+},
+{
+"id": "D3-41",
+"lvl": "D3",
+"n": "CF811-D2-D",
+"u": "http://codeforces.com/contest/811/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-42",
+"lvl": "D3",
+"n": "AtCoder026-AGC-B",
+"u": "https://beta.atcoder.jp/contests/agc026/tasks/agc026_b",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-43",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/SPOJ/SPOJ_FISHES.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-44",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/Huvok/CompetitiveProgramming/blob/master/UVA/11475.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-45",
+"lvl": "D3",
+"n": "Red-Green Towers",
+"u": "http://codeforces.com/contest/478/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-46",
+"lvl": "D3",
+"n": "Renting Bikes",
+"u": "http://codeforces.com/contest/363/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-47",
+"lvl": "D3",
+"n": "Lucky Number 2",
+"u": "http://codeforces.com/contest/146/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-48",
+"lvl": "D3",
+"n": "Tennis Game",
+"u": "http://codeforces.com/contest/496/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-49",
+"lvl": "D3",
+"n": "Bubble Sort Graph",
+"u": "http://codeforces.com/contest/340/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-50",
+"lvl": "D3",
+"n": "Upgrading Array",
+"u": "http://codeforces.com/contest/402/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-51",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/magdy-hasan/competitive-programming/blob/master/Other/ZOJ%20Get%20Sauce.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-52",
+"lvl": "D3",
+"n": "CF1017-D12-D",
+"u": "http://codeforces.com/problemset/problem/1017/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-53",
+"lvl": "D3",
+"n": "Game",
+"u": "http://codeforces.com/contest/69/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-54",
+"lvl": "D3",
+"n": "Ciel and Robot",
+"u": "http://codeforces.com/contest/322/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-55",
+"lvl": "D3",
+"n": "Plus and Square Root",
+"u": "http://codeforces.com/contest/716/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-56",
+"lvl": "D3",
+"n": "Boxes in a Line",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4395",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-57",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/BRAINOOOO/CompetitiveProgramming/blob/master/Spoj/SPOJ%20QUEST4.Cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-58",
+"lvl": "D3",
+"n": "Multifactorials",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2322",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-59",
+"lvl": "D3",
+"n": "Crimewave",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=504",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-60",
+"lvl": "D3",
+"n": "Primitive Root",
+"u": "http://www.spoj.com/problems/PROOT/",
+"v": "",
+"note": "SRM495-D1-500"
+},
+{
+"id": "D3-61",
+"lvl": "D3",
+"n": "Of Zorcs and Axes",
+"u": "http://codeforces.com/problemset/gymProblem/101149/G",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-62",
+"lvl": "D3",
+"n": "Connected Components",
+"u": "http://codeforces.com/contest/292/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-63",
+"lvl": "D3",
+"n": "AND Rounds",
+"u": "http://www.spoj.com/problems/ANDROUND",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-64",
+"lvl": "D3",
+"n": "Campus Roads",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2468",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-65",
+"lvl": "D3",
+"n": "The Child and Zoo",
+"u": "http://codeforces.com/contest/437/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-66",
+"lvl": "D3",
+"n": "CF403-D1-C",
+"u": "http://codeforces.com/contest/403/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-67",
+"lvl": "D3",
+"n": "CF787-D2-C",
+"u": "http://codeforces.com/contest/787/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-68",
+"lvl": "D3",
+"n": "CF309-D12-B",
+"u": "http://codeforces.com/contest/309/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-69",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/MeGaCrazy/CompetitiveProgramming/blob/2a3c686ba85081a14c9df160224fc1659f7f93ab/Timus/TIMUS_1362.cpp",
+"v": "",
+"note": "UVA 12128"
+},
+{
+"id": "D3-70",
+"lvl": "D3",
+"n": "CF1012-D1-C",
+"u": "http://codeforces.com/contest/1012/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-71",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/Huvok/CompetitiveProgramming/blob/master/SPOJ/COCONUTS.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-72",
+"lvl": "D3",
+"n": "FbHkrCup 18-RQ-C",
+"u": "https://www.facebook.com/hackercup/problem/1153996538071503/",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-73",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/HosamEissa/Competitive-programming-/blob/master/ACM-ICPC%20Live%20Archive/4682.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-74",
+"lvl": "D3",
+"n": "Image Preview",
+"u": "http://codeforces.com/contest/651/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-75",
+"lvl": "D3",
+"n": "Maximum Xor Secondary",
+"u": "http://codeforces.com/contest/281/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-76",
+"lvl": "D3",
+"n": "Ilya and Roads",
+"u": "http://codeforces.com/contest/313/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-77",
+"lvl": "D3",
+"n": "Mr. Bender and Square",
+"u": "http://codeforces.com/contest/255/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-78",
+"lvl": "D3",
+"n": "Fish Weight",
+"u": "http://codeforces.com/contest/298/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-79",
+"lvl": "D3",
+"n": "T-decomposition",
+"u": "http://codeforces.com/contest/237/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-80",
+"lvl": "D3",
+"n": "Wizards and Huge Prize",
+"u": "http://codeforces.com/contest/168/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-81",
+"lvl": "D3",
+"n": "CODECHEF BJUDGE",
+"u": "https://www.codechef.com/LTIME64B/problems/BJUDGE",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-82",
+"lvl": "D3",
+"n": "Dima and Salad",
+"u": "http://codeforces.com/contest/366/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-83",
+"lvl": "D3",
+"n": "Arbitrage",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=40",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-84",
+"lvl": "D3",
+"n": "Random Task",
+"u": "http://codeforces.com/contest/431/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-85",
+"lvl": "D3",
+"n": "Black Box",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=442",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-86",
+"lvl": "D3",
+"n": "Expressions",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2175",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-87",
+"lvl": "D3",
+"n": "Showstopper",
+"u": "http://www.spoj.com/problems/MSE07E/",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-88",
+"lvl": "D3",
+"n": "Tobo or not Tobo",
+"u": "http://www.spoj.com/problems/ANARC08A/",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-89",
+"lvl": "D3",
+"n": "Sum-up the Primes",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1360",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-90",
+"lvl": "D3",
+"n": "Largest Rectangle in a Histogram",
+"u": "http://www.spoj.com/problems/HISTOGRA/",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-91",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/BRAINOOOO/CompetitiveProgramming/blob/master/UVA/V-6/UVA%20663.Cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-92",
+"lvl": "D3",
+"n": "KingdomReorganization",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=11282&rd=14724",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-93",
+"lvl": "D3",
+"n": "The Problem with the Problem Setter",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1033",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-94",
+"lvl": "D3",
+"n": "Psycho",
+"u": "http://www.spoj.com/problems/PSYCHON/",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-95",
+"lvl": "D3",
+"n": "Minimal Ratio Tree",
+"u": "https://icpcarchive.ecs.baylor.edu/index.php?option=onlinejudge&page=show_problem&problem=2327",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-96",
+"lvl": "D3",
+"n": "RACING",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3675",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-97",
+"lvl": "D3",
+"n": "ActivateGame",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=10750&rd=14153",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-98",
+"lvl": "D3",
+"n": "Pair of Numbers",
+"u": "http://codeforces.com/contest/359/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-99",
+"lvl": "D3",
+"n": "Probability",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2321",
+"v": "",
+"note": "Nuts for nuts"
+},
+{
+"id": "D3-100",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://ideone.com/Hkl19P",
+"v": "",
+"note": "SRM470-D1-500"
+},
+{
+"id": "D3-101",
+"lvl": "D3",
+"n": "CF592-D2-D",
+"u": "http://codeforces.com/contest/592/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-102",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/UVA/UVA_1218.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-103",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/mostafa-saad/MyCompetitiveProgramming/blob/master/SPOJ/SPOJ_IOPC1207.txt",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-104",
+"lvl": "D3",
+"n": "CF867-D12-E",
+"u": "https://codeforces.com/contest/867/problem/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-105",
+"lvl": "D3",
+"n": "AlgoRace",
+"u": "http://codeforces.com/contest/189/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-106",
+"lvl": "D3",
+"n": "Moodular Arithmetic",
+"u": "http://codeforces.com/contest/604/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-107",
+"lvl": "D3",
+"n": "Lucky Transformation",
+"u": "http://codeforces.com/contest/122/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-108",
+"lvl": "D3",
+"n": "Boring Partition",
+"u": "http://codeforces.com/contest/239/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-109",
+"lvl": "D3",
+"n": "Spongebob and Squares",
+"u": "http://codeforces.com/contest/599/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-110",
+"lvl": "D3",
+"n": "How many trees?",
+"u": "http://codeforces.com/contest/9/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-111",
+"lvl": "D3",
+"n": "CF1043-D12-E",
+"u": "http://codeforces.com/contest/1043/problem/E",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-112",
+"lvl": "D3",
+"n": "Sol",
+"u": "https://github.com/jebouin/CompetitiveProgramming/blob/master/UVA/UVA%2010982.cpp",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-113",
+"lvl": "D3",
+"n": "CF1060-D12-D",
+"u": "https://codeforces.com/contest/1060/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-114",
+"lvl": "D3",
+"n": "Cthulhu",
+"u": "http://codeforces.com/contest/104/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-115",
+"lvl": "D3",
+"n": "Anya and Ghosts",
+"u": "http://codeforces.com/contest/508/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-116",
+"lvl": "D3",
+"n": "Square Subsets",
+"u": "http://codeforces.com/contest/895/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-117",
+"lvl": "D3",
+"n": "Angry Programmer",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2501",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-118",
+"lvl": "D3",
+"n": "The New Rule in Euphomia",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1683",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-119",
+"lvl": "D3",
+"n": "Multiples of 3",
+"u": "http://www.spoj.com/problems/MULTQ3/",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-120",
+"lvl": "D3",
+"n": "TimeTravellingSalesman",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=11049&rd=14245",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-121",
+"lvl": "D3",
+"n": "March of the Penguins",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3277",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-122",
+"lvl": "D3",
+"n": "PeopleYouMayKnow",
+"u": "https://community.topcoder.com/stat?c=problem_statement&pm=10580",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-123",
+"lvl": "D3",
+"n": "The Game of 31",
+"u": "https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1519",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-124",
+"lvl": "D3",
+"n": "Can you answer these queries IV",
+"u": "http://www.spoj.com/problems/GSS4",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-125",
+"lvl": "D3",
+"n": "Area",
+"u": "acm.tju.edu.cn/toj/showp1011.html",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-126",
+"lvl": "D3",
+"n": "Volatile Kite",
+"u": "http://codeforces.com/contest/801/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-127",
+"lvl": "D3",
+"n": "Antifloyd",
+"u": "https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1928",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-128",
+"lvl": "D3",
+"n": "Messenger",
+"u": "http://codeforces.com/contest/631/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-129",
+"lvl": "D3",
+"n": "CF280-D1-C",
+"u": "http://codeforces.com/contest/280/problem/C",
+"v": "",
+"note": "SRM509-D1-500"
+},
+{
+"id": "D3-130",
+"lvl": "D3",
+"n": "CF110-D2-D",
+"u": "http://codeforces.com/contest/110/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-131",
+"lvl": "D3",
+"n": "CF163-D12-C",
+"u": "http://codeforces.com/contest/163/problem/C",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-132",
+"lvl": "D3",
+"n": "CF455-D1-B",
+"u": "http://codeforces.com/contest/455/problem/B",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-133",
+"lvl": "D3",
+"n": "Infinite Maze",
+"u": "http://codeforces.com/contest/197/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-134",
+"lvl": "D3",
+"n": "Jeff and Furik",
+"u": "http://codeforces.com/contest/352/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-135",
+"lvl": "D3",
+"n": "Sagheer and Kindergarten",
+"u": "http://codeforces.com/contest/812/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-136",
+"lvl": "D3",
+"n": "Dispute",
+"u": "http://codeforces.com/contest/242/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-137",
+"lvl": "D3",
+"n": "Remainders Game",
+"u": "http://codeforces.com/contest/688/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-138",
+"lvl": "D3",
+"n": "CF1075-D2-D",
+"u": "http://codeforces.com/contest/1075/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-139",
+"lvl": "D3",
+"n": "CF1033-D12-D",
+"u": "http://codeforces.com/problemset/problem/1033/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-140",
+"lvl": "D3",
+"n": "CF442-D1-B",
+"u": "http://codeforces.com/problemset/problem/442/B",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-141",
+"lvl": "D3",
+"n": "CF1025-D2-D",
+"u": "http://codeforces.com/contest/1025/problem/D",
+"v": "",
+"note": ""
+},
+{
+"id": "D3-142",
+"lvl": "D3",
+"n": "CF1072-D2-D",
+"u": "http://codeforces.com/contest/1071/problem/B",
+"v": "",
+"note": ""
+}
+]

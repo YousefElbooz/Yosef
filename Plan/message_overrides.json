@@ -1,0 +1,12 @@
+{
+  "_how": "Hand-written messages that replace the generated ones. Key = profile link (lowercase, no trailing slash). Fields use the plan's column names. build_engagement_plan.py applies them on every run.",
+  "https://www.linkedin.com/in/mina-soryal-42622b235": {
+    "Why": "works at Ejada, talked in April (pointed you to HR, you reacted 🫡)",
+    "History": "Talked before",
+    "Suggested Language": "English (professional)",
+    "Message 1 (EN)": "Hi Mina, hope you're doing well.\n\nWe talked back in April and you pointed me to HR, thanks again for that. Since then I've moved into my final year at FCIS Ain Shams (graduating in June inshallah), and I'm spending this year getting ready for Software Engineering \"FullStack\" roles. Ejada is still one of the first places on my dream list.\n\nWould you mind telling me who the right HR contact is for new-grad software engineer roles or internships? And if you have a minute, what does your team look for most in a junior software engineer in the current market with the AI bubble?\n\nThanks a lot,\n\nYosef",
+    "Message 1 (AR)": "السلام عليكم يا Mina\nاحنا كنا اتكلمنا في ابريل وحضرتك نصحتني اكلم ال HR، وشكرا تاني علي النصيحة دي. انا دلوقتي في اخر سنة في حاسبات ومعلومات عين شمس وباذن الله هتخرج شهر 6 الجاي، والسنة دي بجهز نفسي لل Software Engineering roles وبالذات ال FullStack، و Ejada لسه من اول الشركات في ال dream list بتاعتي.\nفلو ينفع اعرف مين ال HR المسؤول عن ال new-grad software engineer roles او ال internships عندكم؟ ولو فيه وقت، ايه اكتر حاجة الفريق بيدور عليها في ال junior software engineer في ال Market دلوقتي مع ال AI bubble؟\nشكرا جدا",
+    "Relationship Goal": "Get the right Ejada HR contact for new-grad software engineer roles or internships, then a referral",
+    "Game Plan": "1) Reply now: thank them, ask who the HR contact is  2) Message that HR person, mentioning Mina pointed you there  3) Tell Mina once you've reached out (short thank-you)  4) Comment on their posts 1-2x/month  5) When Ejada opens a matching role: ask Mina for a referral (job ID + CV + 3-line summary)"
+  }
+}

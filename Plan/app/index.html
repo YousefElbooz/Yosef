@@ -1,0 +1,1818 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Yosef's Daily Plan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": []}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+/* Layout: one narrow reading column; sticky date bar; day = stack of task cards, checks first, written work after. */
+:root {
+  --bg: #f3f5f2; --surface: #ffffff; --sunk: #eaeeea; --ink: #14201b; --muted: #5a6a63; --line: #d9e0db;
+  --accent: #1d6a54; --accent-ink: #ffffff; --accent-soft: #dfeee7; --warn: #a85a16; --warn-soft: #f6e7d6;
+  --focus: #2f8f72;
+  --c-learn: #2c3a8e; --c-learn-bg: #e5e9fb; --c-work: #145240; --c-work-bg: #dcede5; --c-body: #8a4214; --c-body-bg: #fbe8da;
+  --c-people: #7d2a5c; --c-people-bg: #f7e3ef; --c-rest: #56655e; --c-rest-bg: #eceeec;
+  --f-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --r: 12px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0d1311; --surface: #141c19; --sunk: #101714; --ink: #e4ece8; --muted: #92a29b; --line: #24302b;
+  --accent: #5cc8a1; --accent-ink: #052019; --accent-soft: #15302a; --warn: #e3a264; --warn-soft: #33251a; --focus: #7fdcbb;
+  --c-learn: #b3bdff; --c-learn-bg: #1b2247; --c-work: #8fe0c1; --c-work-bg: #133028; --c-body: #f2b98d; --c-body-bg: #3a2416;
+  --c-people: #f2abd5; --c-people-bg: #36192b; --c-rest: #93a39c; --c-rest-bg: #19211e;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0d1311; --surface: #141c19; --sunk: #101714; --ink: #e4ece8; --muted: #92a29b; --line: #24302b;
+  --accent: #5cc8a1; --accent-ink: #052019; --accent-soft: #15302a; --warn: #e3a264; --warn-soft: #33251a; --focus: #7fdcbb;
+  --c-learn: #b3bdff; --c-learn-bg: #1b2247; --c-work: #8fe0c1; --c-work-bg: #133028; --c-body: #f2b98d; --c-body-bg: #3a2416;
+  --c-people: #f2abd5; --c-people-bg: #36192b; --c-rest: #93a39c; --c-rest-bg: #19211e;
+  color-scheme: dark }
+
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--f-body); -webkit-font-smoothing: antialiased }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+a { color: var(--accent) }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 6px }
+
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px); border-bottom: 1px solid var(--line) }
+.wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+.bar .wrap { padding-block: 10px; display: grid; gap: 8px }
+.row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap }
+.brand { font: 700 17px/1 var(--f-display); letter-spacing: -0.01em; margin-right: auto }
+.toprow { display: flex; align-items: center; gap: 8px; min-width: 0 }
+.daynav { display: flex; gap: 6px; flex: none }
+.status:empty { display: none }
+.tabrow { min-width: 0 }
+.tabs { display: flex; gap: 2px; background: var(--sunk); padding: 3px; border-radius: 10px; overflow-x: auto; scrollbar-width: none; max-width: 100%; width: max-content }
+.tabs::-webkit-scrollbar { display: none }
+@media (max-width: 600px) {
+  /* Phone: tabs become a bottom bar like a native app. The header drops its blur, which would otherwise trap the fixed bar inside it. */
+  .bar { backdrop-filter: none; background: var(--bg) }
+  .tabrow { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: color-mix(in srgb, var(--surface) 94%, transparent);
+    backdrop-filter: blur(10px); border-top: 1px solid var(--line);
+    padding: 6px max(8px, env(safe-area-inset-right, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px)) }
+  .tabs { width: 100%; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); background: none; padding: 0; gap: 2px }
+  .tabs .tab { display: block; padding: 9px 0; font-size: 11px; letter-spacing: -0.01em; text-align: center; white-space: nowrap }
+  .tabs .tab[aria-current="page"] { background: var(--accent-soft); color: var(--accent); box-shadow: none }
+  main.wrap { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)) }
+  .toprow .status { min-width: 0; font-size: 11px }
+}
+.tab { all: unset; cursor: pointer; padding: 6px 12px; border-radius: 8px; font-weight: 500; font-size: 13.5px; color: var(--muted); white-space: nowrap;
+  transition: background-color 150ms ease, color 150ms ease }
+.tab[aria-current="page"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgb(0 0 0 / .08) }
+.btn { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 9px;
+  background: var(--surface); border: 1px solid var(--line); font-weight: 500; font-size: 13.5px; transition: transform 160ms var(--ease-out), background-color 150ms ease }
+.btn:active { transform: scale(0.97) }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: transparent }
+.btn.icon { padding: 7px 10px; font-family: var(--f-mono) }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--sunk) } .btn.primary:hover { background: color-mix(in srgb, var(--accent) 88%, black) } }
+.status { font: 12px var(--f-mono); color: var(--muted); min-width: 9ch; text-align: right }
+
+main.wrap { padding-block: 18px 64px; display: grid; gap: 14px }
+.dayhead { display: grid; gap: 6px }
+.dayhead h1 { font: 700 clamp(24px, 5vw, 32px)/1.1 var(--f-display); letter-spacing: -0.02em; margin: 0; text-wrap: balance }
+.meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; color: var(--muted); font-size: 13px }
+.pill { font: 500 11px/1 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; padding: 5px 8px; border-radius: 99px; background: var(--accent-soft); color: var(--accent) }
+.pill.warn { background: var(--warn-soft); color: var(--warn) }
+.progress { height: 6px; border-radius: 99px; background: var(--sunk); overflow: hidden }
+.progress > i { display: block; height: 100%; width: 100%; background: var(--accent); transform-origin: left; transition: transform 300ms var(--ease-out) }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: grid; gap: 12px; min-width: 0 }
+.card h2 { font: 600 16px/1.25 var(--f-display); margin: 0; display: flex; align-items: center; gap: 8px }
+.card h2 .tag { font: 500 11px var(--f-mono); color: var(--muted); letter-spacing: .05em; text-transform: uppercase; margin-left: auto }
+.lede { margin: 0; font-size: 15px }
+.small { font-size: 13px; color: var(--muted); margin: 0 }
+.lab { background: var(--accent-soft); border-radius: 9px; padding: 10px 12px; font-size: 14px }
+.links { display: flex; flex-wrap: wrap; gap: 6px }
+.links a { font: 500 12.5px var(--f-mono); padding: 4px 8px; border-radius: 7px; background: var(--sunk); text-decoration: none; color: var(--ink) }
+
+.checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px }
+.chk { all: unset; cursor: pointer; display: flex; align-items: center; gap: 9px; padding: 9px 10px; border-radius: 9px; border: 1px solid var(--line);
+  font-size: 14px; transition: transform 160ms var(--ease-out), background-color 150ms ease, border-color 150ms ease }
+.chk:active { transform: scale(0.97) }
+.chk .box { width: 18px; height: 18px; border-radius: 6px; border: 1.5px solid var(--muted); display: grid; place-items: center; flex: none;
+  transition: background-color 150ms ease, border-color 150ms ease }
+.chk .box svg { width: 12px; height: 12px; opacity: 0; transform: scale(0.85); transition: opacity 150ms var(--ease-out), transform 150ms var(--ease-out) }
+.chk[aria-checked="true"] { background: var(--accent-soft); border-color: transparent }
+.chk[aria-checked="true"] .box { background: var(--accent); border-color: var(--accent) }
+.chk[aria-checked="true"] .box svg { opacity: 1; transform: scale(1) }
+.chk a { font-size: 12px }
+
+.field { display: grid; gap: 5px; min-width: 0 }
+.field label, .q { font-size: 13.5px; font-weight: 500 }
+.q { display: grid; grid-template-columns: 22px 1fr; gap: 4px }
+.q b { font: 500 12px/1.6 var(--f-mono); color: var(--muted) }
+textarea, input[type="number"] { width: 100%; font: 14.5px/1.5 var(--f-body); color: var(--ink); background: var(--bg); border: 1px solid var(--line);
+  border-radius: 9px; padding: 9px 11px; resize: vertical; transition: border-color 150ms ease }
+textarea { min-height: 64px; field-sizing: content; max-height: 420px }
+textarea:focus, input:focus { outline: none; border-color: var(--focus) }
+.nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px }
+.seg { display: inline-flex; background: var(--sunk); padding: 3px; border-radius: 9px; gap: 2px }
+.seg button { all: unset; cursor: pointer; padding: 5px 11px; border-radius: 7px; font-size: 13px; color: var(--muted); transition: background-color 150ms ease, color 150ms ease }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgb(0 0 0 / .08) }
+details.qs > summary { cursor: pointer; font-weight: 500; font-size: 14px; list-style: none }
+details.qs > summary::before { content: "+ "; font-family: var(--f-mono); color: var(--muted) }
+details.qs[open] > summary::before { content: "− " }
+.qlist { display: grid; gap: 12px; margin-top: 10px }
+
+.review { border-color: color-mix(in srgb, var(--accent) 40%, var(--line)) }
+.review .body { white-space: pre-wrap; font-size: 14.5px }
+.empty { color: var(--muted); font-size: 14px }
+.note { font-size: 13px; color: var(--warn); background: var(--warn-soft); padding: 9px 12px; border-radius: 9px }
+
+.week { display: grid; gap: 6px }
+.wday { all: unset; cursor: pointer; display: grid; grid-template-columns: 92px 1fr 64px; gap: 12px; align-items: center; padding: 12px; border-radius: 10px;
+  background: var(--surface); border: 1px solid var(--line); transition: transform 160ms var(--ease-out) }
+.wday:active { transform: scale(0.985) }
+.wday .d { font: 500 13px var(--f-mono) }
+.wday .t { font-size: 13.5px; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2 }
+.wday .pct { font: 500 13px var(--f-mono); text-align: right; font-variant-numeric: tabular-nums }
+.wday.today { border-color: var(--accent) }
+.res h3 { font: 600 14px var(--f-display); margin: 4px 0 0 }
+.res ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14px }
+
+/* Day calendar: hour gutter + one event column; prayers are time markers across the column. */
+.cal { display: grid; grid-template-columns: 56px 1fr; position: relative }
+.cal .gut { position: relative }
+.cal .hr { position: absolute; right: 10px; transform: translateY(-50%); font: 500 11px var(--f-mono); color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap }
+.cal .col { position: relative; border-left: 1px solid var(--line) }
+.cal .line { position: absolute; left: 0; right: 0; height: 1px; background: var(--line) }
+.cal .line.half { background: color-mix(in srgb, var(--line) 45%, transparent) }
+.ev { position: absolute; border-radius: 8px; padding: 5px 9px; overflow: hidden; background: var(--ev-bg); color: var(--ev-fg);
+  border: 1px solid color-mix(in srgb, var(--ev-fg) 18%, transparent); display: flex; flex-direction: column; gap: 1px; min-width: 0;
+  transition: box-shadow 200ms ease }
+.ev .t { font-weight: 600; font-size: 13px; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: anywhere }
+.ev > * { flex: none }
+.ev:not(.compact) .tm { white-space: normal }
+@media (max-width: 360px) { .ev.compact .tm { display: none } }
+.ev.compact .t { display: block; white-space: nowrap; text-overflow: ellipsis; flex: 1 1 auto; min-width: 0 }
+.ev.compact .tm { flex: none }
+.ev .tm { font: 500 11px var(--f-mono); opacity: .8; font-variant-numeric: tabular-nums; white-space: nowrap }
+.ev .dt { font-size: 12px; line-height: 1.35; opacity: .85; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--lines, 2) }
+.ev.compact { flex-direction: row; align-items: center; gap: 8px; padding-block: 2px }
+.ev.compact .dt { display: none }
+.ev.now { box-shadow: 0 0 0 2px var(--ev-fg) }
+.ev.cat-learn { --ev-bg: var(--c-learn-bg); --ev-fg: var(--c-learn) }
+.ev.cat-work { --ev-bg: var(--c-work-bg); --ev-fg: var(--c-work) }
+.ev.cat-body { --ev-bg: var(--c-body-bg); --ev-fg: var(--c-body) }
+.ev.cat-people { --ev-bg: var(--c-people-bg); --ev-fg: var(--c-people) }
+.ev.cat-rest { --ev-bg: var(--c-rest-bg); --ev-fg: var(--c-rest) }
+.mark { position: absolute; left: 0; right: 0; height: 0; border-top: 1.5px dashed var(--accent); z-index: 2; pointer-events: none }
+.mark span { position: absolute; right: 6px; top: 0; transform: translateY(-50%); font: 500 11px var(--f-mono); white-space: nowrap;
+  background: var(--surface); color: var(--accent); padding: 2px 7px; border-radius: 99px; border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)) }
+.mark.stop { border-top-color: var(--muted) }
+.mark.stop span { color: var(--muted); border-color: var(--line) }
+.nowline { position: absolute; left: -5px; right: 0; height: 0; border-top: 2px solid var(--warn); z-index: 3; pointer-events: none }
+.nowline::before { content: ""; position: absolute; left: 0; top: -6px; width: 10px; height: 10px; border-radius: 50%; background: var(--warn) }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--muted) }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: var(--ev-bg); border: 1px solid var(--ev-fg) }
+/* Workout: each exercise = looping demo figure + dose + cues + set chips */
+.wo-head { display: grid; gap: 8px }
+.ex { display: grid; grid-template-columns: 210px 1fr; gap: 16px; align-items: start }
+.demo { background: var(--sunk); border-radius: 10px; width: 100%; aspect-ratio: 200 / 160; position: relative; overflow: hidden }
+.demo svg { width: 100%; height: 100%; display: block }
+.demo .flip { position: absolute; right: 6px; bottom: 6px; font-size: 12px; padding: 4px 8px }
+.fig line { stroke: var(--ink); stroke-width: 5; stroke-linecap: round }
+.fig line.far { stroke: var(--muted); opacity: .55 }
+.fig circle.head { fill: var(--ink) }
+.fig .floor { stroke: var(--line); stroke-width: 2 }
+.fig .prop { fill: color-mix(in srgb, var(--muted) 30%, transparent) }
+.fig .bar { stroke: var(--muted); stroke-width: 4; stroke-linecap: round }
+.fig circle.db { fill: var(--accent) }
+.ex h3 { font: 600 16px/1.25 var(--f-display); margin: 0 }
+.dose { font: 500 13px var(--f-mono); color: var(--accent); margin: 2px 0 6px }
+.ex ul { margin: 0; padding-left: 18px; display: grid; gap: 3px; font-size: 14px }
+.ex .miss { font-size: 13px; color: var(--warn); margin: 6px 0 0 }
+.sets { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px }
+.setchip { all: unset; cursor: pointer; font: 500 12px var(--f-mono); padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line);
+  transition: transform 160ms var(--ease-out), background-color 150ms ease, color 150ms ease }
+.setchip:active { transform: scale(0.96) }
+.setchip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: transparent }
+.ev.link { cursor: pointer }
+.chk a.demo-link { font-size: 12px }
+@media (max-width: 560px) { .ex { grid-template-columns: 1fr } .demo { max-width: 320px } }
+/* Network: add forms, contact rows */
+input[type="text"], input[type="url"], input[type="search"] { width: 100%; font: 14.5px/1.4 var(--f-body); color: var(--ink); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 9px; padding: 9px 11px; transition: border-color 150ms ease }
+.form { display: grid; gap: 8px; padding: 12px; border-radius: 10px; background: var(--sunk) }
+.form h3 { font: 600 14px var(--f-display); margin: 0 }
+.form .two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px }
+.form .msg { font-size: 13px; color: var(--muted); min-height: 1em; margin: 0 }
+.form .msg.err { color: var(--warn) }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px }
+.stat { background: var(--sunk); border-radius: 10px; padding: 10px 12px }
+.stat b { display: block; font: 600 22px/1.1 var(--f-display); font-variant-numeric: tabular-nums }
+.stat span { font-size: 12px; color: var(--muted) }
+.people { display: grid; gap: 6px }
+.person { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; align-items: center }
+.person .nm { font-weight: 600; font-size: 14px; min-width: 0; overflow-wrap: anywhere }
+.person .sub { grid-column: 1 / -1; font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere }
+.person .acts { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end }
+.person.due { border-color: var(--warn) }
+.badge { font: 500 11px var(--f-mono); padding: 3px 7px; border-radius: 99px; background: var(--sunk); color: var(--muted); white-space: nowrap }
+.badge.due { background: var(--warn-soft); color: var(--warn) }
+.badge.ok { background: var(--accent-soft); color: var(--accent) }
+.btn.sm { padding: 5px 9px; font-size: 12.5px }
+/* Books inside Week */
+details.book { border: 1px solid var(--line); border-radius: 10px; background: var(--surface) }
+details.book > summary { cursor: pointer; list-style: none; padding: 12px 14px; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap }
+details.book > summary::-webkit-details-marker { display: none }
+details.book > summary .ttl { font: 600 14.5px var(--f-display); flex: 1 1 240px; min-width: 0 }
+.sess { all: unset; cursor: pointer; display: grid; grid-template-columns: 52px 1fr auto; gap: 10px; padding: 8px 14px; border-top: 1px solid var(--line); align-items: baseline }
+.sess:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px }
+.sess .id { font: 500 12px var(--f-mono); color: var(--muted) }
+.sess .tp { font-size: 13.5px; min-width: 0 }
+.sess .tp small { display: block; color: var(--muted); font-size: 12px }
+.sess.thisweek { background: var(--accent-soft) }
+@media (max-width: 520px) { .form .two { grid-template-columns: 1fr } .sess { grid-template-columns: 44px 1fr } .sess .badge { grid-column: 2 } }
+.legend .dash { display: inline-block; width: 16px; border-top: 1.5px dashed var(--accent); vertical-align: 3px; margin-right: 6px }
+@media (max-width: 520px) { .cal { grid-template-columns: 44px 1fr } .cal .hr { right: 6px; font-size: 10px } }
+@media (max-width: 520px) { .wday { grid-template-columns: 74px 1fr 48px } .brand { font-size: 15px } }
+/* Outreach plan: one card per person = who, stage, ready message (EN / Egyptian Arabic), plan details */
+:lang(ar) { font-family: "Noto Sans Arabic", var(--f-body) }
+.op { display: grid; gap: 10px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; min-width: 0 }
+.op.due { border-color: var(--warn) }
+.op.sent { background: var(--sunk) }
+.op-top { display: flex; gap: 8px 10px; align-items: baseline; flex-wrap: wrap }
+.op-top .nm { font-weight: 600; font-size: 15px; min-width: 0; overflow-wrap: anywhere; margin-right: auto }
+.op .sub { font-size: 13px; color: var(--muted); overflow-wrap: anywhere }
+.badge.tA { background: var(--accent); color: var(--accent-ink) }
+.badge.tB { background: var(--accent-soft); color: var(--accent) }
+.msgbox { background: var(--bg); border: 1px solid var(--line); border-radius: 9px; padding: 10px 12px; font-size: 14.5px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere }
+.msgbox:lang(ar) { line-height: 1.85 }
+.op-acts { display: flex; gap: 6px; flex-wrap: wrap; align-items: center }
+.op-acts .seg { margin-right: auto }
+details.more > summary { cursor: pointer; font-size: 13.5px; font-weight: 500; color: var(--accent); list-style: none }
+details.more > summary::-webkit-details-marker { display: none }
+details.more > summary::before { content: "+ "; font-family: var(--f-mono) }
+details.more[open] > summary::before { content: "− " }
+.kv { display: grid; grid-template-columns: 130px 1fr; gap: 6px 12px; font-size: 13.5px; margin-top: 8px }
+.kv dt { color: var(--muted); font-weight: 500 }
+.kv dd { margin: 0; min-width: 0; overflow-wrap: anywhere }
+.kv ol { margin: 0; padding-left: 18px; display: grid; gap: 2px }
+@media (max-width: 520px) { .kv { grid-template-columns: 1fr } .kv dd { margin-bottom: 4px } }
+.guide { display: grid; gap: 10px; font-size: 14.5px; min-width: 0 }
+.guide h2 { font: 600 18px/1.25 var(--f-display); margin: 14px 0 0; text-wrap: balance }
+.guide h3 { font: 600 15px/1.3 var(--f-display); margin: 8px 0 0 }
+.guide p, .guide ul, .guide ol { margin: 0; max-width: 68ch }
+.guide ul, .guide ol { padding-left: 20px; display: grid; gap: 4px }
+.guide blockquote { margin: 0; padding: 8px 12px; border-radius: 9px; background: var(--sunk); color: var(--muted); font-size: 13.5px }
+.guide code { font: 12.5px var(--f-mono); background: var(--sunk); padding: 1px 5px; border-radius: 5px }
+.guide hr { border: 0; border-top: 1px solid var(--line); width: 100% }
+.tscroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px }
+.tscroll table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 13.5px }
+.tscroll th, .tscroll td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line) }
+.tscroll th { background: var(--sunk); font-weight: 600 }
+.tscroll tr:last-child td { border-bottom: 0 }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+/* Dated notes log */
+.notes { display: grid; gap: 6px }
+.note-row { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: start; padding: 8px 10px; background: var(--sunk); border-radius: 9px; font-size: 14px }
+.note-row .at { font: 500 11.5px var(--f-mono); color: var(--muted); white-space: nowrap; padding-top: 2px; font-variant-numeric: tabular-nums }
+.note-row .tx { white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0 }
+@media (max-width: 520px) { .note-row { grid-template-columns: 1fr auto } .note-row .at { grid-column: 1 / -1 } }
+/* Network analysis: one-hue horizontal bars (single series), numbers always printed as text */
+.bars { display: grid; gap: 7px }
+.bar-row { display: grid; grid-template-columns: minmax(0, 190px) 1fr minmax(0, max-content); gap: 10px; align-items: center; font-size: 13.5px }
+.bar-row .bl { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.bar-row .bt { height: 10px; background: var(--sunk); border-radius: 4px; overflow: hidden }
+.bar-row .bt i { display: block; height: 100%; min-width: 2px; background: var(--accent); border-radius: 0 4px 4px 0 }
+.bar-row .bv { font: 500 12.5px var(--f-mono); color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap }
+.bar-row .bv b { color: var(--ink); font-weight: 600 }
+@media (max-width: 520px) { .bar-row { grid-template-columns: 1fr auto } .bar-row .bt { grid-column: 1 / -1; grid-row: 2 } }
+.vbars { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; align-items: end; height: 150px; padding-top: 16px }
+.vbars .vb { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; gap: 3px; min-width: 0 }
+.vbars .vb i { display: block; width: 70%; max-width: 26px; background: var(--accent); border-radius: 4px 4px 0 0; min-height: 2px }
+.vbars .vb span { font: 500 10.5px var(--f-mono); color: var(--muted); font-variant-numeric: tabular-nums }
+.vlabels { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; font: 500 10.5px var(--f-mono); color: var(--muted); text-align: center }
+/* Streaks: a year of days per site, one cell a day */
+.heat { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, 11px); grid-auto-columns: 11px; gap: 3px; overflow-x: auto; padding-bottom: 4px }
+.heat i { width: 11px; height: 11px; border-radius: 3px; background: var(--sunk); box-shadow: inset 0 0 0 1px var(--line); display: block }
+.heat i.on { background: var(--accent) }
+.heat i.future { opacity: .35 }
+.heat i.today { outline: 1.5px solid var(--ink); outline-offset: 1px }
+.site { display: grid; gap: 10px }
+.site-head { display: flex; gap: 10px; align-items: center; flex-wrap: wrap }
+.site-head h3 { font: 600 16px var(--f-display); margin: 0; margin-right: auto }
+.bigchk { all: unset; cursor: pointer; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--line); font-weight: 600; font-size: 14px; transition: background-color 150ms ease, transform 160ms var(--ease-out) }
+.bigchk:active { transform: scale(0.97) }
+.bigchk[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: transparent }
+.insights { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14.5px; max-width: 70ch }
+@media (prefers-reduced-motion: reduce) { * { transition-duration: 0ms !important } }
+</style>
+
+<header class="bar">
+  <div class="wrap">
+    <div class="toprow">
+      <span class="brand">Daily Plan</span>
+      <span class="status" id="status" aria-live="polite"></span>
+      <button class="btn" id="install" hidden>Install app</button>
+      <span class="daynav" id="daynav">
+        <button class="btn icon" id="prev" aria-label="Previous">‹</button>
+        <button class="btn" id="today">Today</button>
+        <button class="btn icon" id="next" aria-label="Next">›</button>
+      </span>
+    </div>
+    <div class="tabrow">
+      <nav class="tabs" aria-label="Views">
+        <button class="tab" data-view="day" id="tab-day">Day</button>
+        <button class="tab" data-view="week" id="tab-week">Week</button>
+        <button class="tab" data-view="workout" id="tab-workout">Workout</button>
+        <button class="tab" data-view="network" id="tab-network">Network</button>
+        <button class="tab" data-view="streaks" id="tab-streaks">Streaks</button>
+        <button class="tab" data-view="reviews" id="tab-reviews">Reviews</button>
+        <button class="tab" data-view="resources" id="tab-resources">Links</button>
+      </nav>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main"><p class="empty">Loading your plan…</p></main>
+
+<script>
+(() => {
+"use strict";
+const $ = (s) => document.querySelector(s);
+function h(tag, props, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") el.className = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else if (k === "text") el.textContent = v;
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const c of kids.flat()) if (c != null && c !== false) el.append(c.nodeType ? c : document.createTextNode(String(c)));
+  return el;
+}
+const CHECK = '<svg viewBox="0 0 12 12" fill="none"><path d="M2.5 6.2 5 8.6l4.5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:var(--accent-ink)"/></svg>';
+
+let DATA = null, byDate = {}, cur = null, view = "day";
+const store = {};      // date -> {c:{}, v:{}}
+const reviews = {};    // date -> {text, verdict, at}
+let db = null, dbOk = false, loaded = false;
+const LS = "yosef-plan-v1";
+
+const fmt = (iso, o) => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", o);
+const longDate = (iso) => fmt(iso, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+const shortDate = (iso) => fmt(iso, { weekday: "short", day: "2-digit", month: "short" });
+const todayISO = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
+const dow = (iso) => new Date(iso + "T12:00:00").getDay(); // 0 Sun
+
+function setStatus(t) { $("#status").textContent = t; }
+function rec(d) { return store[d] || (store[d] = { c: {}, v: {} }); }
+
+/* ---------- local fallback ---------- */
+function lsLoad() { try { const j = JSON.parse(localStorage.getItem(LS) || "{}"); for (const k in j) store[k] = j[k]; } catch (e) {} }
+function lsSave() { try { localStorage.setItem(LS, JSON.stringify(store)); } catch (e) {} }
+
+/* ---------- saving: one write at a time per day, coalesced ---------- */
+const dirty = new Set(); let timer = null, writing = false;
+function markDirty(d) { dirty.add(d); lsSave(); setStatus("Saving…"); clearTimeout(timer); timer = setTimeout(flush, 700); }
+async function flush() {
+  if (writing) { timer = setTimeout(flush, 300); return; }
+  if (!dbOk) { dirty.clear(); setStatus("Saved here"); return; }
+  writing = true;
+  try {
+    for (const d of [...dirty]) {
+      dirty.delete(d);
+      const r = rec(d);
+      await db.doc("plan/" + d).set({ date: d, c: r.c, v: r.v, updatedAt: new Date().toISOString() });
+    }
+    setStatus("Saved");
+  } catch (e) {
+    setStatus(e && e.code === "invalid_argument" ? "Read-only" : "Not saved");
+    if (e && e.code === "unavailable") setTimeout(flush, 1500 + Math.random() * 1000);
+  } finally { writing = false; }
+}
+
+/* ---------- day model ---------- */
+function habits(day) {
+  const w = dow(day.d);
+  const list = [["fajr", "Fajr"], ["dhuhr", "Dhuhr"], ["asr", "Asr"], ["maghrib", "Maghrib"], ["isha", "Isha"]];
+  if (w === 5) list.push(["jumuah", "Jumu'ah"]);
+  list.push(["quran", "Quran p. " + day.qp], ["posture", "Posture 10 min"]);
+  const wt = day.d === LATE_DAY ? null : WORKOUT_OVERRIDE[day.d] || workoutType(day.d);
+  list.push(wt ? ["workout", "Strength " + wt] : ["walk", "Walk 7k steps"]);
+  list.push(["family", "Family task"], ["phone", "Phone out of bedroom"], ["sleep", "Asleep by 10:30"]);
+  if (EXTRA_HABITS[day.d]) list.push(...EXTRA_HABITS[day.d]);
+  if (day.d >= STREAK_START) list.push(...STREAK_SITES.map((x) => [x.key, x.habit]));
+  return list;
+}
+function sections(day) {
+  const s = ["ps", "focus", "journal"];
+  if (day.t != null) s.push("tech");
+  if (day.n != null) s.push("night");
+  if (day.cp && day.cp.k !== "off") s.push("cp");
+  return s;
+}
+function sectionDone(day, key) {
+  const v = rec(day.d).v, has = (k) => (v[k] || "").trim().length > 0;
+  if (key === "ps") return has("ps_notes");
+  if (key === "focus") return has("focus_notes");
+  if (key === "journal") return has("j_did") && has("j_prio");
+  if (key === "tech") return [1, 2, 3, 4, 5].filter((i) => has("tq" + i)).length >= 4;
+  if (key === "night") return [1, 2, 3].filter((i) => has("nq" + i)).length >= 2;
+  if (key === "cp") return has("cp_notes") || Object.keys(rec(day.d).c).some((k) => k.startsWith("js:") && rec(day.d).c[k]);
+  return false;
+}
+function pct(day) {
+  const r = rec(day.d), hs = habits(day), ss = sections(day);
+  const done = hs.filter(([k]) => r.c[k]).length + ss.filter((k) => sectionDone(day, k)).length;
+  return Math.round((done / (hs.length + ss.length)) * 100);
+}
+
+/* ---------- time blocks ---------- */
+// Approximate Cairo prayer times (Egypt summer time assumed from 30 Apr 2027).
+const PT = [
+  ["2026-11-29", "05:00", "11:50", "14:40", "17:00", "18:25"],
+  ["2027-01-01", "05:15", "12:00", "14:55", "17:15", "18:40"],
+  ["2027-02-01", "05:05", "12:05", "15:10", "17:40", "19:00"],
+  ["2027-03-01", "04:40", "12:00", "15:25", "18:00", "19:15"],
+  ["2027-04-01", "04:10", "11:55", "15:30", "18:15", "19:35"],
+  ["2027-04-30", "04:30", "12:52", "16:30", "19:40", "21:05"],
+  ["2027-06-01", "04:10", "12:55", "16:35", "19:57", "21:30"],
+];
+const toMin = (s) => +s.slice(0, 2) * 60 + +s.slice(3);
+const fmtT = (m) => { const hh = Math.floor(m / 60) % 24, mm = m % 60; return ((hh + 11) % 12 + 1) + ":" + String(mm).padStart(2, "0") + (hh < 12 ? " am" : " pm"); };
+function prayerTimes(iso) {
+  let r = PT[0]; for (const p of PT) if (iso >= p[0]) r = p;
+  return { fajr: toMin(r[1]), dhuhr: toMin(r[2]), asr: toMin(r[3]), maghrib: toMin(r[4]), isha: toMin(r[5]) };
+}
+// One-off: woke at 10:15 after a 2 am night, so this day starts late and still ends with sleep at 10:30.
+const LATE_DAY = "2026-11-29";
+// Days rebuilt by hand (schedule, focus, workout, extra habits, catch-up problems), keyed by date.
+// Empty since the plan restarted on 2 Dec 2026.
+// All-day events, 10 AM – 5 PM, about 1.5 h of travel each way. Only the morning problem-solving block happens.
+const eventDay = (where, extra) => (add, P, day) => {
+  add(P.fajr, P.fajr + 15, "Fajr", "Then Quran p. " + day.qp, "pray");
+  add(5 * 60 + 20, 7 * 60 + 20, "Problem solving (2 h): 2 LeetCode + 3 sheet", day.p);
+  if (extra) add(7 * 60 + 20, 7 * 60 + 50, extra[0], extra[1]);
+  add(extra ? 7 * 60 + 50 : 7 * 60 + 20, 8 * 60 + 20, "Breakfast · get ready", "CV, charged phone, LinkedIn QR code, water", "rest");
+  add(8 * 60 + 20, 9 * 60 + 50, "Travel to " + where, "About 1.5 h", "rest");
+  add(10 * 60, 17 * 60, "Event: " + where, "Pray Dhuhr and Asr there · talk to 3 people · note their names");
+  add(17 * 60, 18 * 60 + 30, "Travel back", "About 1.5 h", "rest");
+  add(18 * 60 + 45, 19 * 60 + 30, "Dinner · rest", "", "rest");
+  add(19 * 60 + 30, 20 * 60 + 30, "LinkedIn: connect with the people you met", "Within 24 hours, with a note that mentions the conversation");
+  add(21 * 60, 21 * 60 + 30, "Night reading + journal", "");
+  add(22 * 60, 22 * 60 + 30, "Sleep", "", "rest");
+};
+const CUSTOM = {
+  "2026-12-16": eventDay("Smart Village (GDG 6th October / ITIDA)", ["Submit the game project", "Last check that it's uploaded (it's due today)"]),
+  "2026-12-19": eventDay("the Greek Campus (GDG)", ["Check today's practical exam time", "If a lab exam is today, it replaces the event"]),
+};
+const CUSTOM_FOCUS = {};
+const WORKOUT_OVERRIDE = {};
+const EXTRA_HABITS = {};
+const CATCHUP = {};
+function schedule(day) {
+  const P = prayerTimes(day.d), w = dow(day.d), m = day.m, B = [];
+  const late = day.d === LATE_DAY;
+  const add = (s, e, label, detail, kind) => { if (e > s) B.push({ s, e, label, detail: detail || "", kind: kind || "" }); };
+  const exam = m === "FINALS 1" || m === "FINALS 2";
+  const friday = w === 5 || m === "RESET";
+  const summer = day.d >= "2027-04-30";
+  const sleepAt = summer ? 22 * 60 : 22 * 60 + 30;
+  const focusPart = (re) => { const x = day.f.match(re); return x ? x[1].replace(/[|·].*$/, "").trim() : ""; };
+
+  if (late) add(10 * 60 + 20, 10 * 60 + 35, "Fajr (make up)", "Optional this week: the build-up commitment is Isha. Then Quran p. " + day.qp, "pray");
+  else if (!CUSTOM[day.d]) add(P.fajr, P.fajr + 15, "Fajr", "Then 1 page of Quran (p. " + day.qp + ")", "pray");
+  add(P.dhuhr, P.dhuhr + 15, w === 5 ? "Jumu'ah" : "Dhuhr", w === 5 ? "Go early" : "", "pray");
+  add(P.asr, P.asr + 10, "Asr", "", "pray");
+  add(P.maghrib, P.maghrib + 10, "Maghrib", "", "pray");
+  add(P.isha, P.isha + 15, "Isha", "", "pray");
+
+  if (late) {
+    add(10 * 60 + 15, 10 * 60 + 20, "Wake up · water", "", "rest");
+    add(10 * 60 + 35, 11 * 60 + 5, "Breakfast · family task · shower", "Cat litter + garbage before anyone asks", "rest");
+    add(11 * 60 + 5, 11 * 60 + 45, "Problem solving", day.p + " · 40 min, no AI");
+    add(12 * 60 + 5, 12 * 60 + 35, "Project list (30 min)", "Skipped last night: for each project write what's left, hours needed, real deadline");
+    add(12 * 60 + 35, 14 * 60 + 35, "Project block A", day.f);
+    add(15 * 60, 16 * 60 + 55, "Project block B", "Continue, then test and save what's done");
+    add(17 * 60 + 15, 17 * 60 + 45, "Posture routine + walk", "No strength today: late start");
+    add(18 * 60 + 45, 20 * 60 + 45, "Project overflow", "Makes up the lost morning");
+    add(20 * 60 + 45, 21 * 60 + 30, "People time", "Call your girlfriend or a friend");
+    add(21 * 60 + 30, 22 * 60 + 15, "Night reading + journal", "Phone charges outside the bedroom");
+    add(22 * 60 + 30, 23 * 60, "Sleep", "No nap today, so you fall asleep on time", "rest");
+  } else if (CUSTOM[day.d]) {
+    CUSTOM[day.d](add, P, day);
+  } else {
+  // Morning
+  let t = P.fajr + 20;
+  // Problem solving is capped at 2 hours a day: LeetCode 30 min + the sheet / Level 2 for 90 min.
+  // On contest Saturdays the 2-hour contest is the whole budget, so there's no morning block.
+  const cpk = day.cp && !day.cp.min ? day.cp.k : "";
+  const cpMorning = cpk === "sheet" || cpk === "l2" || cpk === "upsolve";
+  const satSheet = (cpk === "vc" || cpk === "l2c") && day.cp.n;
+  const psLen = exam ? 20 : satSheet ? 120 : cpk === "vc" || cpk === "l2c" ? 0 : cpMorning ? 120 : (/TIMED/.test(day.p) ? 90 : 60);
+  const cpWhat = cpk === "sheet" ? `Junior Sheet (${day.cp.light ? day.cp.n : "about half of " + day.cp.n} problems)` : cpk === "l2" ? `Level 2: ${day.cp.topic}` : "Upsolve";
+  add(t, t + psLen, exam ? "Problem solving (minimum)" : satSheet ? "Problem solving (2 h): Junior Sheet" : cpMorning ? "Problem solving (2 h): 2 LeetCode + sheet" : "Problem solving",
+    satSheet ? `${day.cp.n} sheet problems · the contest is this afternoon` : cpMorning ? `${day.p} (60 min) · ${cpWhat} (60 min)` : day.p); t += psLen;
+  if (exam) { add(t, t + 10, "Posture routine", "10 min"); t += 10; }
+  else { add(t, t + 40, [0, 2, 4].includes(w) ? "Strength workout" : "Posture routine + walk", [0, 2, 4].includes(w) ? "Posture routine first, then A or B" : ""); t += 40; }
+  const dayStart = Math.max(8 * 60, t + 40);
+  add(t, dayStart, "Breakfast · family task · shower", "Do the family task before anyone asks", "rest");
+
+  const evening = (techAt) => {
+    // 4-hour problem solving: the second sheet block takes 7–9 pm on Sun–Thu.
+    // On finals-prep Saturdays the 2-hour contest also goes in this evening slot.
+    const satContest = w === 6 && day.cp && (day.cp.k === "vc" || day.cp.k === "l2c");
+    const eve = day.cp && (day.cp.eve || satContest);
+    if (eve) add(19 * 60, 21 * 60, satContest ? (day.cp.k === "l2c" ? "Level 2 contest (2 h)" : "Codeforces virtual contest (2 h)") : "Topic + sheet (2 h)",
+      satContest ? "Virtual contest, then upsolve one problem tomorrow" : (day.cp.topic ? day.cp.topic.name + " (video + 1 Codeforces problem) · then " : "") + "the rest of today's sheet · no AI");
+    if (techAt) { if (!eve) add(19 * 60, 21 * 60, "People time", "Girlfriend, friends, family"); add(21 * 60, 21 * 60 + 30, "Tech reading + 5 questions", "In the Tech reading card"); }
+    else add(eve ? 21 * 60 : 19 * 60, 21 * 60 + 30, "People time", "Girlfriend, friends, family");
+    add(21 * 60 + 30, Math.min(sleepAt, 22 * 60 + 15), "Night reading + journal", "Phone charges outside the bedroom");
+    add(sleepAt, sleepAt + 30, "Sleep", summer ? "Early Fajr: take a 20-min nap after Dhuhr" : "", "rest");
+  };
+
+  if (exam) {
+    add(dayStart, 12 * 60, "Exam / study the next exam", "", "");
+    add(13 * 60, 17 * 60, "Study the next exam", "Past papers first, then weak topics");
+    add(17 * 60, 19 * 60, "Rest, family", "", "rest");
+    add(19 * 60, 21 * 60, "Light revision", "Summary sheets only");
+    add(21 * 60 + 30, 22 * 60 + 15, "Night reading + journal", "");
+    add(sleepAt, sleepAt + 30, "Sleep", "", "rest");
+  } else if (friday) {
+    if (m === "FINALS PREP 1" || m === "FINALS PREP 2") add(9 * 60, 11 * 60, "Light study", focusPart(/STUDY A \(8-11\): ([^|·]+)/));
+    else if (m === "RESET") add(9 * 60, 10 * 60, "Reset tasks (1 hour)", "Fix CV · PentaValue message · collect past papers");
+    else add(9 * 60, 11 * 60, "Family time / rest", "", "rest");
+    add(P.dhuhr + 45, P.dhuhr + 120, "Lunch with family", "", "rest");
+    add(P.asr + 20, P.asr + 50, "Weekly review", "Fill it in the Journal card");
+    add(19 * 60, 21 * 60 + 30, "Free · family · friends", "", "rest");
+    add(21 * 60 + 30, 22 * 60 + 15, "Journal: weekly reflection", "");
+    add(sleepAt, sleepAt + 30, "Sleep", "", "rest");
+  } else if (m === "CRUNCH") {
+    add(dayStart, 12 * 60 + 30, "Project block A", day.f);
+    add(13 * 60, 16 * 60 + 30, "Project block B", "Continue, then test and submit what's done");
+    add(16 * 60 + 30, 17 * 60 + 30, "Break", "", "rest");
+    if (day.cp && day.cp.eve) add(19 * 60, 21 * 60, "Topic + sheet (2 h)", day.cp.topic ? day.cp.topic.name + " · then the rest of the sheet" : "The rest of today's sheet problems");
+    else add(19 * 60, 21 * 60, "Project overflow (only if needed)", "Otherwise people time");
+    add(21 * 60 + 30, 22 * 60 + 15, "Night reading + journal", "");
+    add(sleepAt, sleepAt + 30, "Sleep", "Protect sleep even in crunch week", "rest");
+  } else if (m === "FINALS PREP 1" || m === "FINALS PREP 2") {
+    add(dayStart, 11 * 60, "Study block A", focusPart(/STUDY A \(8-11\): ([^|·]+)/) || "Term-2 courses (your timetable)");
+    add(12 * 60 + 30, 14 * 60 + 30, "Study block B", focusPart(/STUDY B \(12:30-2:30\): ([^|·]+)/) || "Term-2 courses / SolarSense thesis");
+    add(15 * 60, 16 * 60 + 30, "Dentafolio", "1.5 hours");
+    if (day.d >= "2026-12-13" && m === "FINALS PREP 1") add(16 * 60 + 30, 17 * 60, "LinkedIn outreach", "10 requests + follow-ups");
+    add(17 * 60, 17 * 60 + 5, "Work stops", "", "rest");
+    evening(day.t != null);
+  } else if (m === "GRAD PROJECT") {
+    add(dayStart, 12 * 60, "SolarSense final defense prep", "");
+    add(13 * 60, 15 * 60, "Interviews · applications · mock", "");
+    add(15 * 60, 17 * 60, "Dentafolio", "");
+    evening(false);
+  } else if (m === "ACPC SUMMER") {
+    add(dayStart, 12 * 60, "Applications · interviews · Dentafolio", "Job search comes first in the mornings");
+    if (day.cp && day.cp.k === "team") add(12 * 60 + 30, 17 * 60 + 30, "Team contest (5 h) + upsolve", "A past ECPC / ACPC set from Codeforces Gym, one computer, like the real contest");
+    else { add(12 * 60 + 30, 14 * 60 + 30, "Codeforces training", day.cp && day.cp.topic ? day.cp.topic : "Upsolve last team contest"); add(15 * 60, 17 * 60, "Dentafolio / projects", ""); }
+    evening(false);
+  } else if (w === 6) {
+    add(10 * 60, 13 * 60, "System design write-up", day.f.replace(/^SYSTEM DESIGN write-up: /, "").replace(/\s*[|·]\s*friends\s*$/, ""));
+    add(15 * 60, 15 * 60 + 15, "LinkedIn follow-ups", "Everything due in the tracker");
+    if (day.cp && day.cp.k === "vc") add(15 * 60 + 15, 17 * 60 + 15, "Codeforces virtual contest (2 h)", "A past Div. 2 or Div. 3 round, then upsolve one problem");
+    if (day.cp && day.cp.k === "l2c") add(15 * 60 + 15, 17 * 60 + 15, "Level 2 contest (2 h)", `${day.cp.topic} · on vjudge as a virtual contest`);
+    add(18 * 60, 21 * 60 + 30, "Friends", "", "rest");
+    add(21 * 60 + 30, 22 * 60 + 15, "Night reading + journal", "");
+    add(sleepAt, sleepAt + 30, "Sleep", "", "rest");
+  } else {
+    const term = m === "TERM 2";
+    add(dayStart, 11 * 60, term ? "Dentafolio (or lectures)" : "Dentafolio", term ? "On lecture days, lectures replace 8:00 – 2:30" : "Paid work first, 3 hours");
+    if (summer) add(P.dhuhr + 20, P.dhuhr + 40, "Nap", "20 min", "rest");
+    const sol = (day.f.match(/SolarSense: ([^|·]+)/) || [])[1] || "";
+    add(12 * 60 + 30, 14 * 60 + 30, day.t != null ? "Tech reading, then SolarSense" : "SolarSense", sol.trim());
+    add(15 * 60, 16 * 60 + 30, "Career block", "15 LinkedIn requests · follow-ups · applications");
+    add(17 * 60, 17 * 60 + 5, "Work stops", "Shutdown: write tomorrow's first task", "rest");
+    evening(false);
+  }
+  } // end of normal (non-late) day
+  // Fill every gap between blocks so the day has no unexplained empty time.
+  const solid = B.filter((b) => b.kind !== "pray" && b.label !== "Work stops").sort((a, b) => a.s - b.s);
+  let edge = solid.length ? solid[0].e : 0, lunchDone = false;
+  const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+  for (const b of solid.slice(1)) {
+    if (b.s - edge >= 10) {
+      const inGap = (p) => p >= edge && p < b.s;
+      const names = [];
+      if (inGap(P.dhuhr)) names.push(w === 5 ? "Jumu'ah" : "Dhuhr");
+      if (inGap(P.asr)) names.push("Asr");
+      if (inGap(P.maghrib)) names.push("Maghrib");
+      if (inGap(P.isha)) names.push("Isha");
+      let label, detail;
+      const pre = names.length ? names.join(" · ") + " · " : "";
+      if (!lunchDone && edge >= 11 * 60 && edge < 15 * 60 && b.s - edge >= 25) { lunchDone = true; label = pre + "lunch"; detail = "Eat away from the screen; short walk"; }
+      else if (edge >= 16 * 60 && edge < 20 * 60 && b.s - edge >= 45) {
+        const dinner = inGap(P.maghrib) || inGap(P.isha);
+        label = pre + (dinner ? "dinner with family" : "rest · family time");
+        detail = dinner ? "Off work: rest, help at home, eat together" : "Off work: rest, help at home";
+      }
+      else if (b.label === "Sleep") { label = pre + "get ready for bed"; detail = "Phone charges outside the bedroom"; }
+      else if (edge >= 20 * 60 + 30) { label = pre + "wind down"; detail = "Screens down before reading"; }
+      else if (names.length) { label = names.join(" · ") + " · short break"; detail = "Pray, stretch, water"; }
+      else { label = "Buffer / free"; detail = "Catch up on anything that ran over, or rest"; }
+      B.push({ s: edge, e: b.s, label: cap(label), detail, kind: "rest" });
+    }
+    edge = Math.max(edge, b.e);
+  }
+  return B.sort((a, b) => a.s - b.s || (a.kind === "pray" ? -1 : 1));
+}
+const PX = 1.25; // pixels per minute
+let calStart = 0;
+function category(b) {
+  const l = b.label;
+  if (/Problem|reading|Tech reading|System design|revision|Study the next|Exam|Light study/i.test(l)) return "learn";
+  if (/workout|Posture|walk/i.test(l)) return "body";
+  if (b.kind === "rest" || /Break|Breakfast|Sleep|Nap/i.test(l)) return /People|Friends|Free/i.test(l) ? "people" : "rest";
+  if (/People|Friends|family|Free|Lunch/i.test(l)) return "people";
+  return "work";
+}
+function layoutLanes(evs) {
+  // Group overlapping events into clusters, then give each a column inside its cluster.
+  let cluster = [], clusterEnd = -1;
+  const done = () => { const cols = []; for (const e of cluster) { let c = cols.findIndex((end) => end <= e.s); if (c < 0) { c = cols.length; cols.push(0); } cols[c] = e.e; e.col = c; } for (const e of cluster) e.cols = cols.length; };
+  for (const e of evs) { if (e.s >= clusterEnd && cluster.length) { done(); cluster = []; } cluster.push(e); clusterEnd = Math.max(clusterEnd, e.e); }
+  if (cluster.length) done();
+}
+function markNow() {
+  const col = document.querySelector(".cal .col"); if (!col) return;
+  const old = col.querySelector(".nowline"); if (old) old.remove();
+  const evs = col.querySelectorAll(".ev");
+  if (cur !== todayISO()) { evs.forEach((e) => e.classList.remove("now")); return; }
+  const d = new Date(), now = d.getHours() * 60 + d.getMinutes();
+  evs.forEach((e) => e.classList.toggle("now", +e.dataset.s <= now && now < +e.dataset.e));
+  const top = (now - calStart) * PX;
+  if (top >= 0 && top <= col.offsetHeight) col.append(h("div", { class: "nowline", style: `top:${top}px`, "aria-hidden": "true" }));
+}
+setInterval(markNow, 60000);
+function scheduleCard(day) {
+  const all = schedule(day);
+  const marks = all.filter((b) => b.kind === "pray" || b.label === "Work stops");
+  const evs = all.filter((b) => !marks.includes(b)).map((b) => ({ ...b, cat: category(b) }));
+  layoutLanes(evs);
+  calStart = Math.floor(Math.min(...all.map((b) => b.s)) / 60) * 60;
+  const end = Math.ceil(Math.max(...all.map((b) => b.e)) / 60) * 60;
+  const H = (end - calStart) * PX;
+  const gut = h("div", { class: "gut", style: `height:${H}px`, "aria-hidden": "true" });
+  const col = h("div", { class: "col", style: `height:${H}px` });
+  for (let m = calStart; m <= end; m += 30) {
+    col.append(h("div", { class: "line" + (m % 60 ? " half" : ""), style: `top:${(m - calStart) * PX}px` }));
+    if (m % 60 === 0 && m < end) gut.append(h("span", { class: "hr", style: `top:${(m - calStart) * PX}px`, text: fmtT(m).replace(":00", "") }));
+  }
+  for (const e of evs) {
+    const top = (e.s - calStart) * PX, ht = Math.max((e.e - e.s) * PX - 2, 22);
+    const compact = ht < 46;
+    const lines = Math.floor((ht - 12 - 18 - 15) / 16);
+    const range = compact ? fmtT(e.s) : fmtT(e.s) + " – " + fmtT(e.e);
+    const isWo = /workout|Posture/i.test(e.label);
+    col.append(h("div", { class: `ev cat-${e.cat}${compact ? " compact" : ""}${isWo ? " link" : ""}`, "data-s": e.s, "data-e": e.e, title: `${e.label}\n${fmtT(e.s)} – ${fmtT(e.e)}${e.detail ? "\n" + e.detail : ""}${isWo ? "\nTap to see how" : ""}`,
+      onclick: isWo ? () => go("workout") : null, role: isWo ? "link" : null, tabindex: isWo ? "0" : null,
+      style: `top:${top + 1}px;height:${ht}px;left:calc(${(100 * e.col) / e.cols}% + 4px);width:calc(${100 / e.cols}% - 8px);--lines:${lines}` },
+      h("span", { class: "t", text: e.label }), h("span", { class: "tm", text: range }), e.detail && lines >= 1 && !compact ? h("span", { class: "dt", text: e.detail }) : null));
+  }
+  for (const m of marks) {
+    col.append(h("div", { class: "mark" + (m.kind === "pray" ? "" : " stop"), style: `top:${(m.s - calStart) * PX}px` },
+      h("span", { text: m.label + " " + fmtT(m.s) })));
+  }
+  const L = (c, t) => h("span", { class: "ev-key" }, h("i", { class: "ev cat-" + c, style: "position:static;padding:0;display:inline-block" }), t);
+  return h("section", { class: "card" },
+    h("h2", {}, "Time blocks", h("span", { class: "tag", text: day.d === todayISO() ? "now line in orange" : "plan" })),
+    h("div", { class: "legend" }, L("learn", "Learning"), L("work", "Work & study"), L("body", "Body"), L("people", "People"), L("rest", "Rest"), h("span", {}, h("b", { class: "dash" }), "Prayer")),
+    h("div", { class: "cal" }, gut, col),
+    h("p", { class: "small", text: "Prayer times are approximate for Cairo. Follow your adhan app and slide the blocks with them. Hover or long-press a block for its full details." }));
+}
+
+/* ---------- render helpers ---------- */
+function textField(day, key, label, ph) {
+  const id = "f-" + key;
+  const ta = h("textarea", { id, placeholder: ph || "", oninput: (e) => { rec(day.d).v[key] = e.target.value; markDirty(day.d); updateProgress(day); } });
+  ta.value = rec(day.d).v[key] || "";
+  return h("div", { class: "field" }, label ? h("label", { for: id, text: label }) : null, ta);
+}
+function qField(day, key, n, q) {
+  const id = "f-" + key;
+  const ta = h("textarea", { id, dir: "auto", "aria-label": "Answer " + n, placeholder: "Your answer, in your own words", oninput: (e) => { rec(day.d).v[key] = e.target.value; markDirty(day.d); updateProgress(day); } });
+  ta.value = rec(day.d).v[key] || "";
+  return h("div", { class: "field" }, h("div", { class: "q" }, h("b", { text: n + "." }), h("span", { dir: "auto", text: q })), ta);
+}
+// A notes log: every line you add is saved with the date and time you wrote it (stored as JSON in the day's record).
+const parseLog = (s) => { try { const a = JSON.parse(s || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
+const fmtAt = (iso) => new Date(iso).toLocaleString("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+function noteLog(day, key, otherLabel, collect) {
+  const r = rec(day.d), wrap = h("div", { class: "field" });
+  const row = (n, del) => h("div", { class: "note-row" }, h("span", { class: "at", text: fmtAt(n.at) }), h("span", { class: "tx", dir: "auto", text: n.t }), del || h("span"));
+  const draw = () => {
+    const items = parseLog(r.v[key]);
+    const ta = h("textarea", { id: "f-" + key + "-new", dir: "auto", placeholder: "اكتب ملاحظة او اجابة تمرين… (Ctrl+Enter للحفظ)" });
+    const add = () => {
+      const t = ta.value.trim(); if (!t) return;
+      const list = parseLog(r.v[key]); list.push({ at: new Date().toISOString(), t });
+      r.v[key] = JSON.stringify(list); markDirty(day.d); updateProgress(day); draw();
+      const again = document.getElementById(ta.id); if (again) again.focus();
+    };
+    ta.addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); add(); } });
+    const others = collect ? collect() : [];
+    wrap.replaceChildren(...[
+      h("label", { for: ta.id, text: "Notes · each one is saved with its date and time" }),
+      items.length ? h("div", { class: "notes" }, items.map((n, i) => row(n, h("button", { class: "btn sm", "aria-label": "Delete this note", onclick: () => {
+        const l = parseLog(r.v[key]); l.splice(i, 1); r.v[key] = JSON.stringify(l); markDirty(day.d); draw(); } }, "×")))) : null,
+      ta, h("div", { class: "row" }, h("button", { class: "btn primary sm", onclick: add }, "Add note")),
+      others.length ? h("details", { class: "more" }, h("summary", {}, `${otherLabel} (${others.length})`),
+        h("div", { class: "notes", style: "margin-top:8px" }, others.map((n) => row(n)))) : null,
+    ].filter(Boolean));
+  };
+  draw();
+  return wrap;
+}
+// Notes from every other night of the same book, newest first.
+function bookNotes(book, exceptDay) {
+  const out = [];
+  for (const d in store) {
+    const day = byDate[d];
+    if (d === exceptDay || !day || day.n == null || !DATA.nt[day.n] || DATA.nt[day.n].b !== book) continue;
+    for (const n of parseLog(store[d].v && store[d].v.nr_log)) out.push(n);
+  }
+  return out.sort((a, b) => b.at.localeCompare(a.at));
+}
+function numField(day, key, label) {
+  const id = "f-" + key;
+  const inp = h("input", { id, type: "number", min: "0", inputmode: "numeric", oninput: (e) => { rec(day.d).v[key] = e.target.value; markDirty(day.d); } });
+  inp.value = rec(day.d).v[key] || "";
+  return h("div", { class: "field" }, h("label", { for: id, text: label }), inp);
+}
+function seg(day, key, opts) {
+  const wrap = h("div", { class: "seg", role: "group", "aria-label": "Solved alone?" });
+  const paint = () => wrap.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(rec(day.d).v[key] === b.dataset.v)));
+  for (const o of opts) wrap.append(h("button", { "data-v": o, text: o, onclick: () => { const r = rec(day.d); r.v[key] = r.v[key] === o ? "" : o; paint(); markDirty(day.d); } }));
+  paint(); return wrap;
+}
+function lcLinks(day) {
+  if (!day.lc.length) return null;
+  return h("div", { class: "links" }, day.lc.map((n) => h("a", { href: "https://leetcode.com/problemset/?search=" + n, target: "_blank", rel: "noopener", text: "LC " + n + " ↗" })),
+    /\*/.test(day.p) ? h("a", { href: "https://neetcode.io/practice", target: "_blank", rel: "noopener", text: "NeetCode (premium ones) ↗" }) : null);
+}
+function updateProgress(day) {
+  const bar = $("#prog"); if (!bar) return;
+  const p = pct(day); bar.style.transform = `scaleX(${p / 100})`;
+  $("#pctlabel").textContent = p + "% done";
+}
+
+const TECH_LINKS = {
+  APOSD: ["https://web.stanford.edu/~ouster/cgi-bin/book.php", "Book page"],
+  SDI: ["https://bytebytego.com/", "ByteByteGo"],
+  DDIA: ["https://dataintensive.net/", "Book site"],
+  PGI: ["https://postgrespro.com/community/books/internals", "Free PDF"],
+};
+
+function renderDay() {
+  const day = byDate[cur]; const main = $("#main"); main.replaceChildren();
+  if (!day) { main.append(h("p", { class: "empty", text: "No plan for this date." })); return; }
+  const r = rec(day.d), w = dow(day.d);
+  const warn = /CRUNCH|FINALS 1|FINALS 2/.test(day.m) && !/PREP/.test(day.m);
+
+  main.append(h("section", { class: "dayhead" },
+    h("div", { class: "meta" }, h("span", { class: "pill" + (warn ? " warn" : ""), text: day.m }), day.d === todayISO() ? h("span", { text: "Today" }) : null),
+    h("h1", { text: longDate(day.d) }),
+    h("div", { class: "progress", "aria-hidden": "true" }, h("i", { id: "prog", style: "transform:scaleX(0)" })),
+    h("p", { class: "small", id: "pctlabel" }),
+    day.cp && day.cp.ev ? h("p", { class: "note" }, h("strong", { text: "Road to ACPC: " }), day.cp.ev) : null));
+
+  main.append(scheduleCard(day));
+
+  /* habits */
+  const grid = h("div", { class: "checks" });
+  for (const [k, label] of habits(day)) {
+    const b = h("button", { class: "chk", role: "checkbox", "aria-checked": String(!!r.c[k]), onclick: (e) => {
+      if (e.target.closest("a")) return;
+      r.c[k] = !r.c[k]; b.setAttribute("aria-checked", String(r.c[k])); markDirty(day.d); updateProgress(day); } });
+    const box = h("span", { class: "box" }); box.innerHTML = CHECK;
+    b.append(box, h("span", { text: label }));
+    if (k === "quran") b.append(h("a", { href: "https://quran.com/page/" + day.qp, target: "_blank", rel: "noopener", text: "open ↗" }));
+    if (k === "workout" || k === "posture") b.append(h("a", { href: "#workout", class: "demo-link", text: "how →" }));
+    grid.append(b);
+  }
+  main.append(h("section", { class: "card" }, h("h2", {}, "Daily habits", h("span", { class: "tag", text: "tick when done" })), grid));
+
+  /* problem solving */
+  main.append(h("section", { class: "card" },
+    h("h2", {}, "Problem solving", h("span", { class: "tag", text: day.d === LATE_DAY ? "11:05 – 11:45 · no AI" : CATCHUP[day.d] ? CATCHUP[day.d].tag : day.cp && !day.cp.min && ["sheet", "l2", "upsolve"].includes(day.cp.k) ? "5:20 – 7:20 · 2 LeetCode (60 min), then the sheet · no AI" : "5:20 – 6:20 · no AI" })),
+    CATCHUP[day.d] ? h("p", { class: "note" }, "Catch-up first: " + CATCHUP[day.d].p + ". ", h("a", { href: "https://leetcode.com/problemset/?search=" + CATCHUP[day.d].lc[0], target: "_blank", rel: "noopener", text: "LC " + CATCHUP[day.d].lc[0] + " ↗" }), " · write its notes on ", h("a", { href: "#d-" + CATCHUP[day.d].from, text: shortDate(CATCHUP[day.d].from) + " →" })) : null,
+    h("p", { class: "lede", text: day.p }), lcLinks(day),
+    h("div", { class: "row" }, h("span", { class: "small", text: "Solved alone?" }), seg(day, "ps_alone", ["Yes", "Partly", "No"])),
+    textField(day, "ps_notes", "Approach, complexity, what you learned", "e.g. Hash map of value → index, one pass, O(n) time / O(n) space. Got stuck on…"),
+    numField(day, "ps_min", "Minutes spent")));
+
+  /* codeforces / road to ACPC */
+  if (day.cp && day.cp.k !== "off") main.append(cpCard(day));
+
+  /* main focus */
+  main.append(h("section", { class: "card" },
+    h("h2", {}, "Main focus", h("span", { class: "tag", text: w === 6 && /SYSTEM DESIGN/.test(day.f) ? "write-up" : "work blocks" })),
+    h("p", { class: "lede", text: day.f.replace(/ · /g, " · ") }),
+    textField(day, "focus_notes", /SYSTEM DESIGN/.test(day.f) ? "Your design: requirements, estimates, high-level design, deep dive, trade-offs" : "What you actually did (and what got in the way)", "")));
+
+  /* tech reading */
+  if (day.t != null) {
+    const s = DATA.tech[day.t], [href, lt] = TECH_LINKS[s.b] || [];
+    main.append(h("section", { class: "card" },
+      h("h2", {}, "Tech reading", h("span", { class: "tag", text: "T" + String(day.t + 1).padStart(2, "0") + " · " + s.pg })),
+      h("p", { class: "lede" }, h("strong", { text: DATA.booksTech[s.b] })),
+      h("p", { class: "lede", text: s.p }),
+      href ? h("div", { class: "links" }, h("a", { href, target: "_blank", rel: "noopener", text: lt + " ↗" }),
+        s.b === "PGI" || s.b === "DDIA" ? h("a", { href: "https://use-the-index-luke.com/", target: "_blank", rel: "noopener", text: "Use The Index, Luke ↗" }) : null) : null,
+      s.lab ? h("div", { class: "lab" }, h("strong", { text: "Lab: " }), s.lab) : null,
+      h("div", { class: "qlist" }, s.q.map((q, i) => qField(day, "tq" + (i + 1), i + 1, q))),
+      s.lab ? textField(day, "lab_notes", "Lab results (queries, EXPLAIN output, what changed)", "") : null));
+  } else {
+    const nx = DATA.days.find((d) => d.d > day.d && d.t != null);
+    const why = day.tx ? day.tx : /CRUNCH|RESET/.test(day.m) ? "No tech reading during crunch week: projects come first." : /FINALS/.test(day.m) ? "No tech reading on exam days." : day.m === "GRAD PROJECT" ? "Tech reading is finished. Review your notes from earlier sessions." : "No tech reading today (Fridays and Saturdays are off).";
+    main.append(h("section", { class: "card" }, h("h2", {}, "Tech reading", h("span", { class: "tag", text: "rest day" })),
+      h("p", { class: "lede", text: why }),
+      nx ? h("p", { class: "small" }, "Next session: ", h("a", { href: "#d-" + nx.d, text: `T${String(nx.t + 1).padStart(2, "0")} · ${DATA.tech[nx.t].p} · ${shortDate(nx.d)} →` })) : null,
+      h("p", { class: "small" }, "All chapters: ", h("a", { href: "#week", onclick: () => { weekMode = "books"; }, text: "Week → Books" }))));
+  }
+
+  /* night reading */
+  if (day.n != null) {
+    const s = DATA.nt[day.n];
+    main.append(h("section", { class: "card" },
+      h("h2", {}, "Night reading", h("span", { class: "tag", text: "N" + String(day.n + 1).padStart(3, "0") + " · " + s.pg })),
+      CATCHUP[day.d] && byDate[CATCHUP[day.d].from] && byDate[CATCHUP[day.d].from].n != null
+        ? h("p", { class: "note" }, "Catch-up first: yesterday's reading and its 3 questions are on ", h("a", { href: "#d-" + CATCHUP[day.d].from, text: shortDate(CATCHUP[day.d].from) + " →" })) : null,
+      h("p", { class: "lede", dir: "auto" }, h("strong", { text: DATA.booksNt[s.b] })),
+      h("p", { class: "lede", dir: "auto", text: s.p }),
+      s.pages ? h("p", { class: "note", dir: "rtl", lang: "ar", text: `افتح ملف ال PDF من صفحة ${s.pages[0]} لحد صفحة ${s.pages[1]}.` }) : null,
+      s.bq ? h("div", { class: "lab", dir: "rtl", lang: "ar" }, h("strong", { text: "تمارين الكتاب في الجزء ده (جاوب عليها من الكتاب، واكتب اجاباتك في الملاحظات)" }),
+        h("ul", { style: "margin:6px 0 0;padding-inline-start:20px;display:grid;gap:4px" }, s.bq.map((x) => h("li", { text: x })))) : null,
+      h("div", { class: "qlist" }, s.q.map((q, i) => qField(day, "nq" + (i + 1), i + 1, q))),
+      noteLog(day, "nr_log", "All your notes on this book", () => bookNotes(s.b, day.d))));
+  } else if (day.nx) {
+    main.append(h("section", { class: "card" }, h("h2", {}, "Night reading"), h("p", { class: "lede", text: day.nx })));
+  }
+
+  /* linkedin */
+  main.append(linkedinCard(day));
+
+  /* journal */
+  main.append(h("section", { class: "card" },
+    h("h2", {}, "Journal", h("span", { class: "tag", text: "before sleep" })),
+    textField(day, "j_did", "What I did today", ""),
+    textField(day, "j_felt", "What I felt (name the emotions)", ""),
+    textField(day, "j_prio", "Tomorrow's one priority", ""),
+    textField(day, "j_brag", "Brag line: one thing I can now do or know", ""),
+    w === 5 ? textField(day, "j_week", "Weekly review: what I kept, what broke and why, next week's priority", "") : null));
+
+  /* review */
+  const rv = reviews[day.d];
+  const copyBtn = h("button", { class: "btn primary", onclick: async () => {
+    const msg = `Review my plan notes for ${shortDate(day.d)} (${day.d}) in the Daily Plan app.`;
+    try { await navigator.clipboard.writeText(msg); copyBtn.textContent = "Copied. Paste it in the chat"; }
+    catch (e) { copyBtn.textContent = msg; }
+    setTimeout(() => { copyBtn.textContent = "Copy review request"; }, 2600);
+  } }, "Copy review request");
+  main.append(h("section", { class: "card review" },
+    h("h2", {}, "Claude's review", rv && rv.verdict ? h("span", { class: "tag", text: rv.verdict }) : null),
+    rv ? h("div", { class: "body", text: rv.text }) : h("p", { class: "empty", text: "No review yet. When you finish the day, ask for one in the Claude chat; it appears here." }),
+    dbOk ? h("div", { class: "row" }, copyBtn) : h("p", { class: "note", text: "Notes are only saved in this browser right now, so Claude can't read them. Open the app while signed in to claude.ai to sync." })));
+
+  updateProgress(day);
+  markNow();
+}
+
+function renderWeek() {
+  const main = $("#main"); main.replaceChildren();
+  const base = new Date(cur + "T12:00:00"); base.setDate(base.getDate() - base.getDay());
+  const list = h("div", { class: "week" });
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(base); d.setDate(base.getDate() + i);
+    const iso = new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+    const day = byDate[iso];
+    if (!day) continue;
+    list.append(h("button", { class: "wday" + (iso === todayISO() ? " today" : ""), onclick: () => go("d-" + iso) },
+      h("span", { class: "d", text: shortDate(iso) }),
+      h("span", { class: "t", text: (reviews[iso] ? "✓ reviewed · " : "") + day.p }),
+      h("span", { class: "pct", text: pct(day) + "%" })));
+  }
+  const isoOf = (d) => new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+  const wEnd = new Date(base); wEnd.setDate(base.getDate() + 6);
+  const segw = h("div", { class: "seg", role: "group", "aria-label": "Week view" });
+  for (const [k, t] of [["days", "Days"], ["books", "Books"]]) segw.append(h("button", { "aria-pressed": String(weekMode === k), onclick: () => { weekMode = k; renderWeek(); } }, t));
+  main.append(h("section", { class: "dayhead" }, h("div", { class: "meta" }, h("span", { class: "pill", text: byDate[cur].m })),
+    h("h1", { text: "Week of " + fmt(isoOf(base), { day: "numeric", month: "long" }) }), h("div", { class: "row" }, segw)));
+  if (weekMode === "books") {
+    main.append(h("p", { class: "small", text: "Every book with its chapters and topics. This week's sessions are highlighted and their books are open. A session counts as done when you've answered at least 4 of 5 (tech) or 2 of 3 (night) questions. Tap a session to open its day." }),
+      booksPanel(isoOf(base), isoOf(wEnd)));
+  } else {
+    main.append(list, h("p", { class: "small", text: "Use ‹ and › to move by week. Tap a day to open it." }));
+  }
+}
+let weekMode = "days";
+
+function renderReviews() {
+  const main = $("#main"); main.replaceChildren();
+  main.append(h("section", { class: "dayhead" }, h("h1", { text: "Claude's reviews" })));
+  const ds = Object.keys(reviews).sort().reverse();
+  if (!ds.length) main.append(h("p", { class: "empty", text: "No reviews yet. Fill in a day, tap “Copy review request”, and paste it in the Claude chat." }));
+  for (const d of ds) main.append(h("section", { class: "card review" },
+    h("h2", {}, h("a", { href: "#d-" + d, text: longDate(d) }), reviews[d].verdict ? h("span", { class: "tag", text: reviews[d].verdict }) : null),
+    h("div", { class: "body", text: reviews[d].text })));
+}
+
+/* ---------- Codeforces / Road to ACPC ---------- */
+const ext = (href, text) => h("a", { href, target: "_blank", rel: "noopener", text });
+// Junior Sheet problems: ticks are saved on the day you tick them; a problem counts as solved on any day.
+const solvedKey = (id) => "js:" + id;
+function solvedOn(id) { for (const d in store) if (store[d].c && store[d].c[solvedKey(id)]) return d; return null; }
+function sheetProgress(lvl) {
+  const all = (DATA.cp.sheet || []).filter((p) => p.lvl === lvl);
+  return [all.filter((p) => solvedOn(p.id)).length, all.length];
+}
+function sheetItems(day) {
+  const S = DATA.cp.sheet || [];
+  if (day.d !== todayISO()) return { list: S.filter((p) => p.d === day.d), late: 0 };
+  // Today: everything scheduled up to today that isn't solved yet (oldest first), plus what you ticked today.
+  const open = S.filter((p) => p.d && p.d <= day.d && !solvedOn(p.id));
+  const doneToday = S.filter((p) => store[day.d] && store[day.d].c && store[day.d].c[solvedKey(p.id)]);
+  return { list: [...doneToday, ...open.slice(0, Math.max(day.cp.n || 0, 1) + 4)], late: open.filter((p) => p.d < day.d).length };
+}
+function sheetRow(day, p, redraw) {
+  const where = solvedOn(p.id);
+  const b = h("button", { class: "chk", role: "checkbox", "aria-checked": String(!!where), onclick: (e) => {
+    if (e.target.closest("a")) return;
+    if (where) { for (const d in store) if (store[d].c && store[d].c[solvedKey(p.id)]) { store[d].c[solvedKey(p.id)] = false; markDirty(d); } }
+    else { rec(day.d).c[solvedKey(p.id)] = true; markDirty(day.d); }
+    redraw();
+  } });
+  const box = h("span", { class: "box" }); box.innerHTML = CHECK;
+  b.append(...[box, h("span", { style: "min-width:0;display:grid;gap:2px" },
+    h("span", {}, h("span", { class: "badge", text: p.lvl }), " ", ext(p.u, p.n + " ↗")),
+    p.note ? h("span", { class: "small", text: p.note }) : null,
+    where && where !== day.d ? h("span", { class: "small", text: "solved " + shortDate(where) }) : null,
+    p.d && p.d < day.d && !where ? h("span", { class: "small", style: "color:var(--warn)", text: "from " + shortDate(p.d) }) : null),
+    p.v ? ext(p.v, "▶ video") : null].filter(Boolean));
+  return b;
+}
+function cpCard(day) {
+  const c = day.cp, k = c.k;
+  const wrap = h("section", { class: "card", id: "cpcard" });
+  const draw = () => {
+    const tag = { sheet: c.min ? "exam day · 1 problem" : c.light ? "morning only · event day" : c.eve ? "60 min morning + topic & 60 min evening" : "after LeetCode", l2: "90 min + 2 h evening", l2c: "2 h morning + contest 3:15",
+      vc: "2 h morning + contest 3:15", team: "12:30 – 5:30", upsolve: "90 min after LeetCode" }[k] || "";
+    const kids = [h("h2", {}, "Codeforces · Road to ACPC", h("span", { class: "tag", text: tag }))];
+    const sheetBlock = (intro) => {
+      const { list, late } = sheetItems(day);
+      const lvl = list[0] ? list[0].lvl : "A", [got, tot] = sheetProgress(lvl);
+      return [h("p", { class: "lede" }, h("strong", { text: `Junior Training Sheet · level ${lvl}` }), ` · ${got}/${tot} solved`),
+        h("div", { class: "progress", "aria-hidden": "true" }, h("i", { style: `transform:scaleX(${tot ? got / tot : 0})` })),
+        h("p", { class: "small", text: intro }),
+        late ? h("p", { class: "note", text: `${late} problems from earlier days are still open. They come first.` }) : null,
+        list.length ? h("div", { class: "people" }, list.map((p) => sheetRow(day, p, draw))) : h("p", { class: "empty", text: "Nothing scheduled here." })];
+    };
+    const rules = "Think at most 20–30 minutes on each, then watch the video or read the editorial and code it again yourself. No AI. Tick a problem only after it's accepted.";
+    if (k === "sheet") {
+      if (c.topic) kids.push(h("div", { class: "lab" },
+        h("p", { class: "lede", style: "margin:0" }, h("strong", { text: "Topic: " + c.topic.name }), c.topic.part ? ` · day ${c.topic.part}` : ""),
+        h("p", { class: "small", style: "margin:4px 0 8px", text: `Evening block: 30 min video, then 1 Codeforces problem on it (rated ${c.topic.lo}–${c.topic.hi}, pick one you haven't solved), then the sheet.` }),
+        h("div", { class: "links" }, c.topic.vid.map(([t, u]) => ext(u, "▶ " + t + " ↗")), ext(c.topic.cf, `Codeforces ${c.topic.lo}–${c.topic.hi} on this topic ↗`))));
+      kids.push(...sheetBlock(c.min ? "Exam day: 1 problem, 20 minutes, only if you have energy. Exams come first."
+        : c.light ? `Event day: ${c.n} problems in the morning block only. ${rules}`
+        : c.eve ? `Today: ${c.n} problems, about half after LeetCode in the morning and the rest after the topic in the evening. ${rules}` : `Today: ${c.n} problems. ${rules}`));
+    } else if (k === "l2") {
+      kids.push(h("p", { class: "lede" }, h("strong", { text: "Level 2 · " + c.topic }), ` · day ${c.part}`),
+        h("p", { class: "small", text: `In the acmASCIS Level 2 group on vjudge: ${c.sets}. Do the Practice set first, then the Sheet. Saturday is the topic's contest.` }),
+        h("div", { class: "links" }, ext("https://vjudge.net/group/lvl2training2025mirror", "Level 2 group on vjudge ↗"),
+          ext("https://www.youtube.com/results?search_query=" + encodeURIComponent("Mostafa Saad Ibrahim " + c.topic), "▶ Mostafa Saad · " + c.topic + " ↗")));
+      if (c.n) kids.push(...sheetBlock(`Evening block (7–9 pm): ${c.n} sheet problems. ${rules}`));
+    } else if (k === "l2c") {
+      if (c.n) kids.push(...sheetBlock(`Morning block (2 h): ${c.n} sheet problems. The contest is this afternoon. ${rules}`));
+      kids.push(h("p", { class: "lede", text: `Level 2 contest · ${c.topic}. Run it as a virtual contest on vjudge, stop at 2 hours, then upsolve one problem tomorrow.` }),
+        h("div", { class: "links" }, ext("https://vjudge.net/group/lvl2training2025mirror", "Level 2 contests on vjudge ↗")), numField(day, "cp_rating", "Your Codeforces rating now"));
+    } else if (k === "vc") {
+      if (c.n) kids.push(...sheetBlock(`Morning block (2 h): ${c.n} sheet problems. The contest is this afternoon. ${rules}`));
+      kids.push(h("p", { class: "lede", text: "Virtual contest: a past Div. 3 (or Div. 2) round you haven't seen. Start it as a virtual participation, 2 hours, then upsolve one problem tomorrow." }),
+        h("div", { class: "links" }, ext("https://codeforces.com/contests", "Codeforces contests ↗")), numField(day, "cp_rating", "Your Codeforces rating now"));
+    } else if (k === "team") {
+      kids.push(h("p", { class: "lede", text: "Team contest: a past ECPC or ACPC set from Codeforces Gym. 5 hours, 3 people, one computer, like the real thing. Then upsolve together." }),
+        h("div", { class: "links" }, ext("https://codeforces.com/gyms", "Codeforces Gym ↗")));
+    } else if (k === "upsolve") {
+      kids.push(h("p", { class: "lede", text: "No new problems today: upsolve the last contest, or re-solve 2 sheet problems you needed help with." }));
+    }
+    kids.push(textField(day, "cp_notes", k === "team" || k === "vc" || k === "l2c" ? "Problems solved, rank, what to upsolve" : "1–2 lines per problem: the idea, and where you got stuck", "e.g. Team (231A): count the 1s per line · Way Too Long Words: careful with length exactly 10"),
+      h("a", { href: "#resources", text: "The whole road to ACPC →" }));
+    wrap.replaceChildren(...kids.flat().filter(Boolean));
+  };
+  draw();
+  return wrap;
+}
+function acpcSection() {
+  const C = DATA.cp; if (!C) return null;
+  const today = todayISO();
+  const lv = [...new Set((C.sheet || []).map((p) => p.lvl))];
+  return h("section", { class: "card res" },
+    h("h2", {}, "Road to ACPC", h("span", { class: "tag", text: "ECPC qualifications · Aug 2027" })),
+    h("p", { class: "lede", text: C.goal + ". ACPC is a team contest, and Egypt's teams qualify through ECPC." }),
+    h("p", { class: "note", text: "Check eligibility first: you graduate in June 2027, and ICPC decides eligibility at the first qualifying contest (or 1 October). Ask the acmASCIS coach, or email eligibility@icpc.global, before investing months." }),
+    h("h3", { text: "Junior Training Sheet progress" }),
+    barList(lv.map((l) => { const [g, t] = sheetProgress(l); return { label: "Level " + l, value: g, note: `of ${t}` }; })),
+    h("h3", { text: "Milestones and events" }),
+    h("div", { class: "people" }, C.events.map((e) => h("div", { class: "person" },
+      h("span", { class: "nm" }, h("a", { href: "#d-" + e.d, text: shortDate(e.d) })), h("span", { class: "acts" }, e.d < today ? h("span", { class: "badge", text: "past" }) : null),
+      h("span", { class: "sub", text: e.t })))),
+    h("h3", { text: "Order" }),
+    h("div", { class: "people" }, C.phases.map((p) => h("div", { class: "person" + (p.from <= today && today <= p.to ? " due" : "") },
+      h("span", { class: "nm", text: p.topic }), h("span", { class: "acts" }),
+      h("span", { class: "sub", text: `${shortDate(p.from)} → ${shortDate(p.to)}` })))),
+    h("p", { class: "small", text: "Problem solving is 4 hours a day: 30 minutes of LeetCode and 90 minutes of the sheet in the morning, then 2 more hours of the sheet from 7 to 9 pm (8 level-A or 5 level-B problems a day). From March, Sun/Tue/Thu mornings follow the acmASCIS Level 2 topic and their evenings continue the sheet. Saturday: 2 hours of the sheet in the morning and a 2-hour contest in the afternoon. Friday off. Exam days: 1 problem. From 25 June: team contests on Sat, Mon and Wed." }),
+    h("h3", { text: "Links" }), h("ul", {}, C.links.map(([t, u]) => h("li", {}, ext(u, t)))));
+}
+
+function renderResources() {
+  const main = $("#main"); main.replaceChildren();
+  const L = (href, t) => h("li", {}, h("a", { href, target: "_blank", rel: "noopener", text: t }));
+  main.append(h("section", { class: "dayhead" }, h("h1", { text: "Resources" })), acpcSection(),
+    h("section", { class: "card res" },
+      h("h3", { text: "Problem solving" }), h("ul", {}, L("https://neetcode.io/practice", "NeetCode 150 (with free versions of premium problems)"), L("https://leetcode.com/problemset/", "LeetCode problem set")),
+      h("h3", { text: "Technical books" }), h("ul", {},
+        Object.entries(DATA.booksTech).map(([k, v]) => h("li", {}, v, TECH_LINKS[k] ? [" · ", h("a", { href: TECH_LINKS[k][0], target: "_blank", rel: "noopener", text: TECH_LINKS[k][1] })] : null))),
+      h("h3", { text: "PostgreSQL practice" }), h("ul", {}, L("https://use-the-index-luke.com/", "Use The Index, Luke (indexing)"), L("https://pgexercises.com/", "PG Exercises (SQL by hand)"), L("https://www.postgresql.org/docs/current/mvcc.html", "Postgres docs: Concurrency Control")),
+      h("h3", { text: "SolarSense data sources" }), h("ul", {}, L("https://power.larc.nasa.gov/", "NASA POWER"), L("https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en", "PVGIS"), L("https://open-meteo.com/", "Open-Meteo"), L("https://globalsolaratlas.info/", "Global Solar Atlas")),
+      h("h3", { text: "Faith" }), h("ul", {}, L("https://quran.com/", "Quran.com (daily page linked in habits)")),
+      h("h3", { text: "Night reading" }), h("ul", {}, Object.values(DATA.booksNt).map((v) => h("li", { text: v })))));
+}
+
+/* ---------- network (LinkedIn contacts) ---------- */
+const contacts = {}; // id -> {id, name, url, company, connectedAt, messages:[{d, text}], replied, updatedAt}
+const LSC = "yosef-contacts-v1";
+function lsLoadC() { try { Object.assign(contacts, JSON.parse(localStorage.getItem(LSC) || "{}")); } catch (e) {} }
+function lsSaveC() { try { localStorage.setItem(LSC, JSON.stringify(contacts)); } catch (e) {} }
+const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00"); d.setDate(d.getDate() + n); return new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
+function normUrl(u) {
+  u = (u || "").trim(); if (!u) return "";
+  if (!/^https?:\/\//i.test(u)) u = "https://" + u;
+  try { const x = new URL(u); if (!/(^|\.)linkedin\.com$/i.test(x.hostname)) return ""; return ("https://www.linkedin.com" + x.pathname).replace(/\/+$/, "").toLowerCase(); }
+  catch (e) { return ""; }
+}
+function contactId(url) {
+  const m = url.match(/\/in\/([^/]+)/);
+  let s = (m ? m[1] : url.replace(/^https:\/\/www\.linkedin\.com\//, "")).replace(/[^A-Za-z0-9_\-~]/g, "-").replace(/-+/g, "-").slice(0, 150);
+  return "in-" + (s || Date.now().toString(36));
+}
+const byUrl = (url) => Object.values(contacts).find((c) => c.url === url);
+function nextStep(c) {
+  if (c.replied) return null;
+  const n = (c.messages || []).length, first = n ? c.messages[0].d : null;
+  if (n === 0) return { d: c.connectedAt, label: "Send message 1" };
+  if (n === 1) return { d: addDays(first, 5), label: "Follow-up 1" };
+  if (n === 2) return { d: addDays(first, 14), label: "Follow-up 2 (last)" };
+  return null;
+}
+const followUps = (c) => Math.max(0, (c.messages || []).length - 1);
+let cWriting = Promise.resolve();
+function saveContact(c) {
+  c.updatedAt = new Date().toISOString(); contacts[c.id] = c; lsSaveC();
+  if (!dbOk) return Promise.resolve();
+  cWriting = cWriting.then(() => db.doc("contacts/" + c.id).set(c)).catch((e) => setStatus(e && e.code === "quota_exceeded" ? "Storage full" : "Not saved"));
+  return cWriting;
+}
+function removeContact(id) {
+  delete contacts[id]; lsSaveC();
+  if (dbOk) cWriting = cWriting.then(() => db.doc("contacts/" + id).delete()).catch(() => setStatus("Not saved"));
+}
+function personLink(c) {
+  return /^https:\/\//.test(c.url) ? h("a", { href: c.url, target: "_blank", rel: "noopener", text: c.name || c.url }) : h("span", { text: c.name || c.url });
+}
+function connectForm(day, after) {
+  const msg = h("p", { class: "msg", "aria-live": "polite" });
+  const name = h("input", { type: "text", id: "c-name", placeholder: "Name", autocomplete: "off" });
+  const url = h("input", { type: "text", inputmode: "url", autocapitalize: "off", spellcheck: "false", id: "c-url", placeholder: "linkedin.com/in/…", autocomplete: "off" });
+  const comp = h("input", { type: "text", id: "c-company", placeholder: "Company (optional)", autocomplete: "off" });
+  const f = h("form", { class: "form", novalidate: true, onsubmit: (e) => {
+    e.preventDefault();
+    const u = normUrl(url.value);
+    if (!name.value.trim()) { msg.className = "msg err"; msg.textContent = "Add their name."; return; }
+    if (!u) { msg.className = "msg err"; msg.textContent = "Paste their LinkedIn profile link (linkedin.com/in/…)."; return; }
+    const ex = byUrl(u);
+    if (ex) { msg.className = "msg err"; msg.textContent = `${ex.name} is already in your list.`; return; }
+    saveContact({ id: contactId(u), name: name.value.trim(), url: u, company: comp.value.trim(), connectedAt: day.d, messages: [], replied: false });
+    after(`Added ${name.value.trim()}.`);
+  } },
+    h("h3", { text: "Add a connection" }),
+    h("div", { class: "two" }, name, comp), url,
+    h("div", { class: "row" }, h("button", { class: "btn primary", type: "submit" }, "Add connection")), msg);
+  return f;
+}
+function messageForm(day, after, preset) {
+  const msg = h("p", { class: "msg", "aria-live": "polite" });
+  const dl = h("datalist", { id: "c-known" }, Object.values(contacts).map((c) => h("option", { value: c.url, label: c.name })));
+  const url = h("input", { type: "text", inputmode: "url", autocapitalize: "off", spellcheck: "false", id: "m-url", list: "c-known", placeholder: "Their LinkedIn link", autocomplete: "off" });
+  const name = h("input", { type: "text", id: "m-name", placeholder: "Name (filled in if known)", autocomplete: "off" });
+  const text = h("textarea", { id: "m-text", placeholder: "The message you sent" });
+  const sync = () => { const c = byUrl(normUrl(url.value)); if (c) { name.value = c.name; msg.className = "msg"; msg.textContent = `${c.name}: this will be ${c.messages.length ? "follow-up " + c.messages.length : "message 1"}.`; } };
+  url.addEventListener("input", sync); url.addEventListener("change", sync);
+  if (preset) { url.value = preset; setTimeout(sync); }
+  return h("form", { class: "form", id: "msgform", novalidate: true, onsubmit: (e) => {
+    e.preventDefault();
+    const u = normUrl(url.value);
+    if (!u) { msg.className = "msg err"; msg.textContent = "Paste their LinkedIn profile link (linkedin.com/in/…)."; return; }
+    if (!text.value.trim()) { msg.className = "msg err"; msg.textContent = "Paste the message you sent."; return; }
+    let c = byUrl(u);
+    if (!c) {
+      if (!name.value.trim()) { msg.className = "msg err"; msg.textContent = "New person: add their name too."; return; }
+      c = { id: contactId(u), name: name.value.trim(), url: u, company: "", connectedAt: day.d, messages: [], replied: false };
+    }
+    c = { ...c, messages: [...(c.messages || []), { d: day.d, text: text.value.trim() }] };
+    saveContact(c);
+    after(c.messages.length === 1 ? `Logged message 1 to ${c.name}.` : `Logged follow-up ${c.messages.length - 1} to ${c.name}.`);
+  } },
+    h("h3", { text: "Log a message" }), dl, url, name, text,
+    h("div", { class: "row" }, h("button", { class: "btn primary", type: "submit" }, "Log message")), msg);
+}
+function dayCounts(iso) {
+  let added = 0, first = 0, fu = 0;
+  for (const c of Object.values(contacts)) {
+    if (c.connectedAt === iso) added++;
+    (c.messages || []).forEach((m, i) => { if (m.d === iso) i ? fu++ : first++; });
+  }
+  return { added, first, fu };
+}
+/* ---------- outreach plan (from LinkedIn_Engagement_Plan.csv, via outreach.json) ---------- */
+let OUT = null, GUIDE = null, ANALYSIS = null, outByUrl = {};
+const langPick = {}; // profile url -> "en" | "ar" chosen on this device
+// outreach.txt is base64 of gzip-compressed JSON (the repeated message text shrinks about 15x).
+async function fetchPeople() {
+  const b64 = (await (await fetch("outreach.txt")).text()).trim();
+  const buf = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+  const stream = new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return JSON.parse(await new Response(stream).text());
+}
+async function loadOutreach() {
+  try {
+    const [o, g, a] = await Promise.all([fetchPeople(), fetch("guide.json").then((r) => r.json()).catch(() => null),
+      fetch("analysis.json").then((r) => r.json()).catch(() => null)]);
+    OUT = o; GUIDE = g; ANALYSIS = a;
+    for (const p of OUT) { p.key = normUrl(p.url); p.hl = p.hl || [p.ti, p.co].filter(Boolean).join(" at "); outByUrl[p.key] = p; }
+  } catch (e) { OUT = []; }
+  const active = document.activeElement;
+  if (active && /TEXTAREA|INPUT/.test(active.tagName)) return;
+  if (view === "day" || view === "network") route();
+}
+// Where this person is in the cadence, from the messages you logged.
+function planStage(p) {
+  const c = byUrl(p.key);
+  const n = c ? (c.messages || []).length : 0;
+  if (c && c.replied) return { k: "replied", label: "Replied", c };
+  if (!n) return { k: "m1", label: "Message 1", d: p.d, c };
+  const nx = nextStep(c);
+  if (!nx) return { k: "done", label: "Done: engage with posts", c };
+  return { k: n === 1 ? "f1" : "f2", label: nx.label, d: nx.d, c };
+}
+const TEXT_KEYS = { m1: ["m1e", "m1a"], f1: ["f1e", "f1a"], f2: ["f2e", "f2a"] };
+function logPlanMessage(p, iso, text) {
+  let c = byUrl(p.key);
+  if (!c) c = { id: contactId(p.key), name: p.n, url: p.key, company: p.co, connectedAt: iso, messages: [], replied: false };
+  c = { ...c, company: c.company || p.co, messages: [...(c.messages || []), { d: iso, text }] };
+  return saveContact(c);
+}
+function splitSteps(gp) { return gp.split(/\s{2,}(?=\d\))/).map((s) => s.replace(/^\d\)\s*/, "")); }
+function planPerson(p, iso, rerender) {
+  const st = planStage(p), keys = TEXT_KEYS[st.k];
+  const lang = langPick[p.key] || p.lang;
+  const isDue = st.d && st.d <= iso && keys;
+  const box = keys ? h("p", { class: "msgbox" }) : null;
+  const paint = () => {
+    if (!box) return;
+    const l = langPick[p.key] || p.lang;
+    box.textContent = p[keys[l === "ar" ? 1 : 0]];
+    box.setAttribute("lang", l); box.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
+    segL.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === l)));
+  };
+  const segL = h("div", { class: "seg", role: "group", "aria-label": "Message language" });
+  for (const [v, t] of [["en", "English"], ["ar", "عربي"]]) segL.append(h("button", { "data-v": v, onclick: () => { langPick[p.key] = v; paint(); } }, t));
+  const copy = h("button", { class: "btn sm", onclick: async () => {
+    try { await navigator.clipboard.writeText(box.textContent); copy.textContent = "Copied"; }
+    catch (e) { const r = document.createRange(); r.selectNodeContents(box); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copy.textContent = "Selected: press Ctrl+C"; }
+    setTimeout(() => { copy.textContent = "Copy"; }, 2200);
+  } }, "Copy");
+  const sent = h("button", { class: "btn sm primary", onclick: async () => {
+    sent.disabled = true; await logPlanMessage(p, iso, box.textContent);
+    rerender(`Logged ${st.label.toLowerCase()} to ${p.n}.`);
+  } }, "Mark sent");
+  const replied = st.c && (st.c.messages || []).length ? h("button", { class: "btn sm", "aria-pressed": String(!!st.c.replied), onclick: () => { saveContact({ ...st.c, replied: !st.c.replied }); rerender(st.c.replied ? "" : `${p.n} marked as replied. Next: thank them and use their answer.`); } }, st.c.replied ? "Replied ✓" : "They replied") : null;
+  const tierBadge = h("span", { class: "badge t" + p.tier, text: "Tier " + p.tier });
+  const histBadge = p.hs ? h("span", { class: "badge" + (p.hs === "Reply owed" ? " due" : p.hs === "Talked before" ? " ok" : ""),
+    text: p.hs + (p.lt ? " · " + shortDate(p.lt) : "") }) : null;
+  const stBadge = h("span", { class: "badge" + (st.k === "replied" || st.k === "done" ? " ok" : isDue ? " due" : ""), text: st.label + (st.d && keys ? " · " + shortDate(st.d) : "") });
+  const el = h("div", { class: "op" + (isDue ? " due" : "") + (!keys ? " sent" : "") },
+    h("div", { class: "op-top" }, h("span", { class: "nm" }, h("a", { href: p.url, target: "_blank", rel: "noopener", text: p.n })), histBadge, tierBadge, stBadge),
+    h("span", { class: "sub", text: [p.ti, p.co, p.cat].filter(Boolean).join(" · ") + (p.why ? " · " + p.why : "") }),
+    box,
+    keys ? h("div", { class: "op-acts" }, segL, copy,
+      h("a", { class: "btn sm", href: p.mu || p.url, target: "_blank", rel: "noopener" }, p.mu ? "Open chat ↗" : "Open profile ↗"), sent, replied) : h("div", { class: "op-acts" }, replied),
+    h("details", { class: "more" }, h("summary", {}, "Plan & topics"),
+      h("dl", { class: "kv" },
+        h("dt", { text: "Goal" }), h("dd", { text: p.goal }),
+        h("dt", { text: "Technical topics" }), h("dd", { text: p.tt }),
+        h("dt", { text: "Non-technical" }), h("dd", { text: p.nt.split(" · ").join(" · ") }),
+        h("dt", { text: "Game plan" }), h("dd", {}, h("ol", {}, splitSteps(p.gp).map((s) => h("li", { text: s })))),
+        h("dt", { text: "Their headline" }), h("dd", { text: p.hl }),
+        h("dt", { text: "Language" }), h("dd", { text: p.lang === "ar" ? "Egyptian Arabic suggested (English if their posts are in English)" : "English suggested" }))));
+  paint();
+  return el;
+}
+// Today: anything scheduled up to today and not messaged yet, 5 at a time. Other days: that day's 5.
+function planQueue(iso) {
+  if (!OUT) return { list: [], overdue: 0 };
+  const open = OUT.filter((p) => planStage(p).k === "m1");
+  if (iso === todayISO()) {
+    const due = open.filter((p) => p.d && p.d <= iso); // tier-C pool has no date and never enters the queue
+    return { list: due.slice(0, 5), overdue: due.filter((p) => p.d < iso).length, next: due.length ? null : open.find((p) => p.d && p.d > iso) };
+  }
+  return { list: OUT.filter((p) => p.d === iso), overdue: 0 };
+}
+
+let liNote = "", liNoteT = 0;
+function linkedinCard(day) {
+  const w = dow(day.d), k = dayCounts(day.d);
+  const due = Object.values(contacts).map((c) => ({ c, n: nextStep(c) })).filter((x) => x.n && x.n.d <= day.d && (x.c.messages || []).length)
+    .sort((a, b) => a.n.d.localeCompare(b.n.d));
+  const rerender = (note) => { liNote = note; clearTimeout(liNoteT); liNoteT = setTimeout(() => { liNote = ""; const s = $("#li-note"); if (s) s.textContent = ""; }, 6000); renderDay(); };
+  const q = planQueue(day.d);
+  const planDue = due.filter(({ c }) => outByUrl[c.url]);
+  const otherDue = due.filter(({ c }) => !outByUrl[c.url]);
+  const planBlock = OUT == null ? h("p", { class: "small", text: "Loading your outreach plan…" }) : h("div", { class: "people" },
+    h("h3", { class: "brand", style: "font-size:15px;margin:0", text: "Message 1 · " + (q.list.length ? q.list.length + (q.list.length === 1 ? " person" : " people") : "nobody new") }),
+    q.overdue ? h("p", { class: "note", text: `${q.overdue} from earlier days are still waiting. They're first in today's 5.` }) : null,
+    q.list.length ? q.list.map((p) => planPerson(p, day.d, rerender))
+      : h("p", { class: "empty", text: w === 5 || w === 6 ? "No new messages on Fridays and Saturdays." : q.next ? `All caught up. Next 5 start ${shortDate(q.next.d)}.` : "Nobody scheduled for this day." }),
+    planDue.length ? [h("h3", { class: "brand", style: "font-size:15px;margin:6px 0 0", text: "Follow-ups due · " + planDue.length }),
+      planDue.map(({ c }) => planPerson(outByUrl[c.url], day.d, rerender))] : null);
+  const card = h("section", { class: "card", id: "linkedin" },
+    h("h2", {}, "LinkedIn outreach", h("span", { class: "tag", text: w === 5 ? "rest" : w === 6 ? "follow-ups" : "5 people" })),
+    h("p", { id: "li-note", class: "small", "aria-live": "polite", text: liNote }),
+    planBlock,
+    h("div", { class: "stats" },
+      h("div", { class: "stat" }, h("b", { text: k.added }), h("span", { text: "connections added" })),
+      h("div", { class: "stat" }, h("b", { text: k.first }), h("span", { text: "first messages" })),
+      h("div", { class: "stat" }, h("b", { text: k.fu }), h("span", { text: "follow-ups" })),
+      h("div", { class: "stat" }, h("b", { text: due.length }), h("span", { text: "follow-ups due" }))),
+    otherDue.length ? h("div", { class: "people" }, otherDue.slice(0, 6).map(({ c, n }) => h("div", { class: "person due" },
+      h("span", { class: "nm" }, personLink(c)),
+      h("span", { class: "acts" }, h("span", { class: "badge due", text: n.label }),
+        h("button", { class: "btn sm", onclick: () => { const f = $("#msgform"); f.replaceWith(messageForm(day, rerender, c.url)); $("#m-text").focus(); } }, "Log it"))))) : null,
+    h("details", { class: "more" }, h("summary", {}, "Add someone or log a message by hand"),
+      h("div", { class: "people", style: "margin-top:8px" }, connectForm(day, rerender), messageForm(day, rerender))),
+    textField(day, "li_notes", "Conversations worth remembering", "Who replied, what they said, next step"),
+    h("div", { class: "row" }, h("a", { href: "#network", onclick: () => { netMode = "plan"; }, text: "Full outreach plan →" }),
+      h("a", { href: "#network", onclick: () => { netMode = "guide"; }, text: "Engagement guide →" })));
+  return card;
+}
+// Same 20 columns as LinkedIn_Tracker.csv from the plan folder; fields the app doesn't track stay blank.
+const TRACKER_HEAD = ["Name", "Company", "Role", "Category (Alumni/Engineer/Recruiter/Senior/Community)", "Profile URL", "Specific detail used", "Request date", "Note sent? (Y/N)", "Accepted date", "Msg1 date", "Follow-up1 date", "Follow-up2 date", "Replied? (Y/N)", "Call date", "Last update msg date", "Referral asked (job ID)", "Referral result", "Next action", "Next action date", "Notes"];
+function trackerRow(c) {
+  const m = c.messages || [], n = nextStep(c), at = (i) => (m[i] ? m[i].d : "");
+  const next = n ? n.label : c.replied ? "Keep in touch (update every ~6 weeks)" : m.length ? "Stop: engage with posts" : "";
+  return [c.name, c.company, "", "", c.url, "", c.connectedAt, "", "", at(0), at(1), at(2), c.replied ? "Y" : "N", "", m.length > 3 ? m[m.length - 1].d : "", "", "", next, n ? n.d : "", m.length ? m[m.length - 1].text : ""];
+}
+function csvCell(v) { const s = String(v ?? ""); return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+function toCsv(rows) { return "﻿" + rows.map((r) => r.map(csvCell).join(",")).join("\r\n") + "\r\n"; }
+async function offerCsv(filename, rows, msgEl) {
+  const data = toCsv(rows);
+  let dl = null; try { dl = window.claude && window.claude.use ? await window.claude.use("downloads") : null; } catch (e) {}
+  if (dl) {
+    try { await dl.save({ filename, data }); msgEl.textContent = "Saved " + filename + "."; return; }
+    catch (e) { if (e && e.code === "cancelled") { msgEl.textContent = "Download cancelled."; return; } }
+  }
+  const ta = h("textarea", { readonly: true, "aria-label": "CSV text" }); ta.value = data.slice(1);
+  msgEl.replaceChildren("Downloads aren't available here. Copy this into a .csv file:", ta);
+  ta.select();
+}
+let netQuery = "", netMode = "analysis", planTier = "all", planStatus = "todo", planShown = 30;
+function netHeader(main) {
+  const segN = h("div", { class: "seg", role: "group", "aria-label": "Network view" });
+  for (const [k, t] of [["analysis", "Analysis"], ["plan", "Outreach plan"], ["guide", "Guide"], ["contacts", "Contacts"]])
+    segN.append(h("button", { "aria-pressed": String(netMode === k), onclick: () => { netMode = k; renderNetwork(); } }, t));
+  main.append(h("section", { class: "dayhead" }, h("h1", { text: "Network" }), h("div", { class: "row" }, segN)));
+}
+function renderPlan() {
+  const main = $("#main"); main.replaceChildren(); netHeader(main);
+  if (!OUT) { main.append(h("p", { class: "empty", text: "Loading your outreach plan…" })); return; }
+  const today = todayISO();
+  const rerender = (note) => { renderPlan(); const s = $("#plan-note"); if (s) s.textContent = note || ""; };
+  const withSt = OUT.map((p) => ({ p, st: planStage(p) }));
+  const count = (f) => withSt.filter(f).length;
+  const tiers = { A: 0, B: 0, C: 0 }; for (const { p } of withSt) tiers[p.tier]++;
+  main.append(h("div", { class: "stats" },
+    h("div", { class: "stat" }, h("b", { text: OUT.length }), h("span", { text: `people · A ${tiers.A} · B ${tiers.B} · C ${tiers.C}` })),
+    h("div", { class: "stat" }, h("b", { text: count(({ st }) => st.k !== "m1") }), h("span", { text: "messaged" })),
+    h("div", { class: "stat" }, h("b", { text: count(({ st }) => st.k === "replied") }), h("span", { text: "replied" })),
+    h("div", { class: "stat" }, h("b", { text: count(({ st }) => st.d && st.d <= today && st.k !== "done" && st.k !== "replied") }), h("span", { text: "due now" }))));
+  const segT = h("div", { class: "seg", role: "group", "aria-label": "Tier" });
+  for (const [k, t] of [["all", "All tiers"], ["A", "A"], ["B", "B"], ["C", "C"]]) segT.append(h("button", { "aria-pressed": String(planTier === k), onclick: () => { planTier = k; planShown = 30; renderPlan(); } }, t));
+  const segS = h("div", { class: "seg", role: "group", "aria-label": "Status" });
+  for (const [k, t] of [["todo", "To message"], ["owed", "Reply owed"], ["going", "In progress"], ["replied", "Replied"], ["all", "All"]]) segS.append(h("button", { "aria-pressed": String(planStatus === k), onclick: () => { planStatus = k; planShown = 30; renderPlan(); } }, t));
+  const search = h("input", { type: "search", id: "plan-search", placeholder: "Search name, company, topic", value: netQuery,
+    oninput: (e) => { netQuery = e.target.value.toLowerCase(); planShown = 30; const pos = e.target.selectionStart; renderPlan(); const s = $("#plan-search"); s.focus(); s.setSelectionRange(pos, pos); } });
+  main.append(h("section", { class: "card" }, h("div", { class: "filters" }, segT, segS), search,
+    h("p", { class: "small", text: "Sorted by the day each person is planned. Marking a message as sent here or on the Day page logs it to Contacts, and follow-ups come due after 5 and 14 days." }),
+    h("p", { class: "small", id: "plan-note", "aria-live": "polite" })));
+  const okS = { todo: (k) => k === "m1", owed: (k, p) => k === "m1" && p.hs === "Reply owed", going: (k) => k === "f1" || k === "f2" || k === "done", replied: (k) => k === "replied", all: () => true }[planStatus];
+  const items = withSt.filter(({ p, st }) => (planTier === "all" || p.tier === planTier) && okS(st.k, p) &&
+    (!netQuery || [p.n, p.co, p.ti, p.cat, p.tt, p.hl].join(" ").toLowerCase().includes(netQuery)));
+  const list = h("div", { class: "people" });
+  let lastD = null;
+  for (const { p } of items.slice(0, planShown)) {
+    const dk = p.d || "pool";
+    if (dk !== lastD && (planStatus === "todo" || planStatus === "owed")) {
+      lastD = dk;
+      list.append(h("h3", { class: "brand", style: "font-size:14px;margin:8px 0 0",
+        text: p.d ? shortDate(p.d) + (p.d < today ? " · overdue" : p.d === today ? " · today" : "") : "Pool (tier C): no date. Pick 1 or 2 a day if they work somewhere you'd like to join" }));
+    }
+    list.append(planPerson(p, today, rerender));
+  }
+  main.append(h("section", { class: "card" }, h("h2", {}, "People", h("span", { class: "tag", text: items.length + "" })),
+    items.length ? list : h("p", { class: "empty", text: netQuery ? "No matches." : "Nobody in this view." }),
+    items.length > planShown ? h("button", { class: "btn", onclick: () => { planShown += 40; renderPlan(); } }, `Show ${Math.min(40, items.length - planShown)} more`) : null));
+}
+// One-hue bar list (a single series): label, bar scaled to the largest value, value printed as text.
+function barList(rows) {
+  const max = Math.max(1, ...rows.map((r) => r.value));
+  return h("div", { class: "bars" }, rows.map((r) => h("div", { class: "bar-row", title: `${r.label}: ${r.value}${r.note ? " · " + r.note : ""}` },
+    h("span", { class: "bl" }, r.label, r.badge ? [" ", h("span", { class: "badge ok", text: r.badge })] : null),
+    h("span", { class: "bt", "aria-hidden": "true" }, h("i", { style: `width:${((r.value / max) * 100).toFixed(1)}%` })),
+    h("span", { class: "bv" }, h("b", { text: r.value.toLocaleString("en") }), r.note ? " · " + r.note : ""))));
+}
+const monthName = (ym) => new Date(ym + "-15T12:00:00").toLocaleDateString("en-GB", { month: "short" });
+function renderAnalysis() {
+  const main = $("#main"); main.replaceChildren(); netHeader(main);
+  const A = ANALYSIS;
+  if (!A) { main.append(h("p", { class: "empty", text: OUT ? "The analysis didn't load. Reload the page to try again." : "Loading your network analysis…" })); return; }
+  const T = A.totals, C = A.conversations, I = A.invitations;
+  const atTargets = A.targets.reduce((s, t) => s + t.total, 0);
+  const owedOpen = OUT ? C.owedList.filter((o) => { const p = outByUrl[normUrl(o.url)]; return !p || planStage(p).k === "m1"; }).length : C.owed;
+  const stat = (v, t) => h("div", { class: "stat" }, h("b", { text: Number(v).toLocaleString("en") }), h("span", { text: t }));
+  main.append(h("p", { class: "small", text: `From your LinkedIn data export, analysed ${shortDate(A.generated)}.` }),
+    h("div", { class: "stats" }, stat(T.connections, "connections"), stat(atTargets, "at your 7 targets"),
+      stat(T.scheduled, "scheduled (tiers A + B)"), stat(owedOpen, "replies you owe"), stat(I.incoming, "requests waiting for you")));
+
+  main.append(h("section", { class: "card" }, h("h2", {}, "What this means"), h("ul", { class: "insights" }, A.insights.map((s) => h("li", { text: s })))));
+
+  main.append(h("section", { class: "card" }, h("h2", {}, "Your target companies", h("span", { class: "tag", text: atTargets + " people" })),
+    barList(A.targets.map((t) => ({ label: t.name, value: t.total, note: `${t.inPlan} in plan${t.students ? ` · ${t.students} students` : ""}${t.talked ? ` · ${t.talked} talked` : ""}` }))),
+    h("p", { class: "small", text: "Everyone working at a target is tier A and gets messaged first. Students at targets are interns; ask them about the internship-to-hire path later." })));
+
+  const months = A.schedule.perMonth;
+  main.append(h("section", { class: "card" }, h("h2", {}, "The plan", h("span", { class: "tag", text: "5 a day · Sun–Thu" })),
+    h("dl", { class: "kv" },
+      h("dt", { text: "Tier A" }), h("dd", { text: `${A.tiers.A || 0} people · done by ${A.schedule.tierAEnd ? shortDate(A.schedule.tierAEnd) : "-"}` }),
+      h("dt", { text: "Tier B" }), h("dd", { text: `${A.tiers.B || 0} people · done by ${A.schedule.tierBEnd ? shortDate(A.schedule.tierBEnd) : "-"}` }),
+      h("dt", { text: "Tier C pool" }), h("dd", { text: `${A.tiers.C || 0} people · no dates; pick from the Outreach plan when you have time` }),
+      h("dt", { text: "Paused" }), h("dd", { text: "2–21 Jan and 25 May–24 Jun (exams): only reply to replies" }),
+      h("dt", { text: "Each person" }), h("dd", { text: "Message 1 → follow-up 1 after 5 days → follow-up 2 after 14 days → stop and engage with their posts" })),
+    h("h3", { class: "brand", style: "font-size:14px;margin:4px 0 0", text: "First messages per month" }),
+    barList(months.map(([m, n]) => ({ label: new Date(m + "-15T12:00:00").toLocaleDateString("en-GB", { month: "long", year: "numeric" }), value: n }))),
+    h("div", { class: "row" }, h("button", { class: "btn primary", onclick: () => { netMode = "plan"; planStatus = "todo"; renderNetwork(); } }, "Open the outreach plan"),
+      h("button", { class: "btn", onclick: () => { netMode = "guide"; renderNetwork(); } }, "Read the engagement guide"))));
+
+  if (C.owedList.length) main.append(h("section", { class: "card" }, h("h2", {}, "Replies you owe", h("span", { class: "tag", text: C.owed + "" })),
+    h("p", { class: "small", text: "They wrote to you last. Answer these before any new message: they already know you, so a reply is the easiest win." }),
+    h("div", { class: "people" }, C.owedList.map((o) => {
+      const p = outByUrl[normUrl(o.url)], done = p && planStage(p).k !== "m1";
+      return h("div", { class: "person" + (done ? "" : " due") },
+        h("span", { class: "nm" }, h("a", { href: o.url, target: "_blank", rel: "noopener", text: o.n })),
+        h("span", { class: "acts" }, h("span", { class: "badge" + (done ? " ok" : " due"), text: done ? "Answered" : "Last message " + shortDate(o.lt) }),
+          h("a", { class: "btn sm", href: o.mu || o.url, target: "_blank", rel: "noopener" }, "Open chat ↗")),
+        h("span", { class: "sub", text: [o.co, o.plan ? "your ready reply is in the Outreach plan" : "not in the plan (student or no job info)"].filter(Boolean).join(" · ") }));
+    }))));
+
+  main.append(h("section", { class: "card" }, h("h2", {}, "Who's in the plan", h("span", { class: "tag", text: T.inPlan.toLocaleString("en") + " people" })),
+    barList(A.categories.map(([k, n]) => ({ label: k, value: n }))),
+    h("h3", { class: "brand", style: "font-size:14px;margin:6px 0 0", text: "By department" }),
+    barList(A.departments.map(([k, n]) => ({ label: k, value: n }))),
+    h("p", { class: "small", text: `Left out: ${T.students} students, ${T.notTech} not in tech, ${T.noInfo} with no job or headline, ${T.hidden} hidden or deleted accounts.` })));
+
+  main.append(h("section", { class: "card" }, h("h2", {}, "Biggest companies in your network"),
+    barList(A.topCompanies.map((c) => ({ label: c.name, value: c.count, badge: c.target ? "target" : "" }))),
+    h("p", { class: "small", text: "Training programmes (DEPI, ITI, NTI) and your university show up here because many people list them as their current place. Their alumni are good peers for job leads." })));
+
+  const gm = A.growthMonths, gmax = Math.max(1, ...gm.map(([, n]) => n));
+  main.append(h("section", { class: "card" }, h("h2", {}, "Connections added", h("span", { class: "tag", text: "last 12 months" })),
+    h("div", { class: "vbars", role: "img", "aria-label": "Connections added per month: " + gm.map(([m, n]) => `${monthName(m)} ${n}`).join(", ") },
+      gm.map(([m, n]) => h("div", { class: "vb", title: `${monthName(m)}: ${n}` }, h("span", { text: n }), h("i", { style: `height:${Math.max(2, (n / gmax) * 110)}px` })))),
+    h("div", { class: "vlabels", "aria-hidden": "true" }, gm.map(([m]) => h("span", { text: monthName(m) }))),
+    h("p", { class: "small", text: "By year: " + A.growthYears.map(([y, n]) => `${y}: ${n.toLocaleString("en")}`).join(" · ") })));
+
+  main.append(h("section", { class: "card" }, h("h2", {}, "Pending requests", h("span", { class: "tag", text: `${I.incoming} in · ${I.outgoing} sent` })),
+    h("p", { class: "small", text: `${I.outgoingOld} of the requests you sent are older than 3 weeks. LinkedIn caps pending requests, so withdraw the old ones first (My Network > Manage > Sent), then send new ones only with a note.` }),
+    I.incomingList.length ? h("details", { class: "more" }, h("summary", {}, `People waiting for you to accept (${I.incomingList.length})`),
+      h("div", { class: "people", style: "margin-top:8px" }, I.incomingList.map((x) => h("div", { class: "person" },
+        h("span", { class: "nm" }, h("a", { href: x.url, target: "_blank", rel: "noopener", text: x.n })),
+        h("span", { class: "acts" }, h("span", { class: "badge", text: "sent " + shortDate(x.d) })))))) : null));
+}
+function renderGuide() {
+  const main = $("#main"); main.replaceChildren(); netHeader(main);
+  if (!GUIDE) { main.append(h("p", { class: "empty", text: OUT ? "The guide didn't load. Reload the page to try again." : "Loading the guide…" })); return; }
+  const g = h("section", { class: "card guide" });
+  g.innerHTML = GUIDE.html;
+  g.querySelectorAll("table").forEach((t) => { const w = h("div", { class: "tscroll" }); t.replaceWith(w); w.append(t); });
+  // Arabic example messages: Arabic font, right-to-left, on their own line
+  g.querySelectorAll("em").forEach((el) => { if (/[؀-ۿ]/.test(el.textContent)) { el.setAttribute("lang", "ar"); el.setAttribute("dir", "rtl"); el.style.display = "block"; } });
+  main.append(g);
+}
+function renderNetwork() {
+  if (netMode === "analysis") return renderAnalysis();
+  if (netMode === "plan") return renderPlan();
+  if (netMode === "guide") return renderGuide();
+  const main = $("#main"); main.replaceChildren(); netHeader(main);
+  const all = Object.values(contacts).sort((a, b) => (b.connectedAt || "").localeCompare(a.connectedAt || ""));
+  const match = (c) => !netQuery || (c.name + " " + c.company + " " + c.url).toLowerCase().includes(netQuery);
+  const conn = all.filter((c) => !(c.messages || []).length);
+  const msgd = all.filter((c) => (c.messages || []).length);
+  const today = todayISO();
+  const dueN = msgd.filter((c) => { const n = nextStep(c); return n && n.d <= today; }).length;
+  const dlMsg = h("p", { class: "small", "aria-live": "polite" });
+  const search = h("input", { type: "search", id: "net-search", placeholder: "Search by name, company or link", value: netQuery,
+    oninput: (e) => { netQuery = e.target.value.toLowerCase(); const pos = e.target.selectionStart; renderNetwork(); const s = $("#net-search"); s.focus(); s.setSelectionRange(pos, pos); } });
+  const del = (c) => { const b = h("button", { class: "btn sm", onclick: () => {
+    if (b.dataset.armed) { removeContact(c.id); renderNetwork(); return; }
+    b.dataset.armed = "1"; b.textContent = "Confirm delete"; setTimeout(() => { if (b.isConnected) { delete b.dataset.armed; b.textContent = "Delete"; } }, 3000); } }, "Delete"); return b; };
+  const replyBtn = (c) => h("button", { class: "btn sm", "aria-pressed": String(!!c.replied), onclick: () => { saveContact({ ...c, replied: !c.replied }); renderNetwork(); } }, c.replied ? "Replied ✓" : "Mark replied");
+  main.append(
+    h("p", { class: "small", text: "Everyone you've messaged or added. Follow-ups are counted from the messages you log: message 1, then follow-up 1 after 5 days, follow-up 2 at day 14, then stop and engage with their posts." }),
+    h("div", { class: "stats" },
+      h("div", { class: "stat" }, h("b", { text: all.length }), h("span", { text: "people" })),
+      h("div", { class: "stat" }, h("b", { text: msgd.length }), h("span", { text: "messaged" })),
+      h("div", { class: "stat" }, h("b", { text: msgd.reduce((s, c) => s + followUps(c), 0) }), h("span", { text: "follow-ups sent" })),
+      h("div", { class: "stat" }, h("b", { text: all.filter((c) => c.replied).length }), h("span", { text: "replied" })),
+      h("div", { class: "stat" }, h("b", { text: dueN }), h("span", { text: "follow-ups due" }))),
+    h("section", { class: "card" }, h("h2", {}, "Export to CSV"),
+      h("div", { class: "row" },
+        h("button", { class: "btn primary", onclick: () => offerCsv("LinkedIn_Tracker.csv", [TRACKER_HEAD, ...all.map(trackerRow)], dlMsg) }, "Tracker CSV"),
+        h("button", { class: "btn", onclick: () => offerCsv("linkedin-connections.csv", [["Name", "LinkedIn URL", "Company", "Connected on"], ...all.map((c) => [c.name, c.url, c.company, c.connectedAt])], dlMsg) }, "Connections CSV"),
+        h("button", { class: "btn", onclick: () => offerCsv("linkedin-messages.csv", [["Name", "LinkedIn URL", "Company", "First message", "Messages sent", "Follow-ups", "Last message date", "Last message", "Replied", "Next step", "Next step date"],
+          ...msgd.map((c) => { const m = c.messages, n = nextStep(c); return [c.name, c.url, c.company, m[0].d, m.length, followUps(c), m[m.length - 1].d, m[m.length - 1].text, c.replied ? "Yes" : "No", n ? n.label : (c.replied ? "Keep in touch" : "Stop: engage with posts"), n ? n.d : ""]; })], dlMsg) }, "Messages CSV")),
+      h("p", { class: "small", text: "Tracker CSV: the same columns as LinkedIn_Tracker.csv in your plan folder (Request date, Msg1, Follow-up 1 and 2, Replied, Next action and date are filled in; fill Role, Category, calls and referrals in the sheet). Connections CSV: name and link only (no messages). Messages CSV: everyone you messaged, with follow-up counts and the last message." }), dlMsg),
+    search);
+  const listCard = (title, items, row) => h("section", { class: "card" }, h("h2", {}, title, h("span", { class: "tag", text: items.length + "" })),
+    items.length ? h("div", { class: "people" }, items.map(row)) : h("p", { class: "empty", text: netQuery ? "No matches." : "Nobody here yet." }));
+  main.append(listCard("Connected · not messaged yet", conn.filter(match), (c) => h("div", { class: "person" },
+    h("span", { class: "nm" }, personLink(c)), h("span", { class: "acts" }, h("span", { class: "badge", text: "Send message 1" }), del(c)),
+    h("span", { class: "sub", text: [c.company, "connected " + shortDate(c.connectedAt)].filter(Boolean).join(" · ") }))));
+  main.append(listCard("Messaged", msgd.filter(match), (c) => {
+    const n = nextStep(c), m = c.messages[c.messages.length - 1], isDue = n && n.d <= today;
+    return h("div", { class: "person" + (isDue ? " due" : "") },
+      h("span", { class: "nm" }, personLink(c)),
+      h("span", { class: "acts" }, h("span", { class: "badge" + (c.replied ? " ok" : isDue ? " due" : ""), text: c.replied ? "Replied" : n ? `${n.label} · ${shortDate(n.d)}` : "Done: engage with posts" }), replyBtn(c), del(c)),
+      h("span", { class: "sub", text: `${c.messages.length} message${c.messages.length > 1 ? "s" : ""} · ${followUps(c)} follow-up${followUps(c) === 1 ? "" : "s"} · last ${shortDate(m.d)}: “${m.text.slice(0, 120)}${m.text.length > 120 ? "…" : ""}”` }));
+  }));
+}
+
+/* ---------- books (inside Week) ---------- */
+function bookSessions(kind) {
+  const list = kind === "tech" ? DATA.tech : DATA.nt, key = kind === "tech" ? "t" : "n";
+  const when = {}; for (const d of DATA.days) if (d[key] != null) when[d[key]] = d.d;
+  return list.map((s, i) => ({ ...s, i, date: when[i] }));
+}
+function sessionDone(kind, s) {
+  if (!s.date) return false;
+  const v = rec(s.date).v, n = kind === "tech" ? 5 : 3, need = kind === "tech" ? 4 : 2;
+  let c = 0; for (let i = 1; i <= n; i++) if ((v[(kind === "tech" ? "tq" : "nq") + i] || "").trim()) c++;
+  return c >= need;
+}
+function booksPanel(weekStart, weekEnd) {
+  const wrap = h("div", { class: "week" });
+  for (const [kind, title, names] of [["tech", "Technical books", DATA.booksTech], ["nt", "Night reading", DATA.booksNt]]) {
+    wrap.append(h("h2", { class: "brand", style: "margin:10px 0 2px", text: title }));
+    const ss = bookSessions(kind), order = [...new Set(ss.map((s) => s.b))];
+    for (const b of order) {
+      const items = ss.filter((s) => s.b === b), done = items.filter((s) => sessionDone(kind, s)).length;
+      const inWeek = items.some((s) => s.date >= weekStart && s.date <= weekEnd);
+      const first = items[0].date, last = items[items.length - 1].date;
+      const det = h("details", { class: "book", open: inWeek },
+        h("summary", {}, h("span", { class: "ttl", text: names[b] }),
+          h("span", { class: "badge" + (done === items.length ? " ok" : ""), text: `${done}/${items.length} done` }),
+          h("span", { class: "small", text: first ? `${shortDate(first)} → ${shortDate(last)}` : "" })));
+      for (const s of items) {
+        const isDone = sessionDone(kind, s), thisWeek = s.date >= weekStart && s.date <= weekEnd;
+        const past = s.date && s.date < todayISO();
+        det.append(h("button", { class: "sess" + (thisWeek ? " thisweek" : ""), onclick: () => s.date && go("d-" + s.date) },
+          h("span", { class: "id", text: (kind === "tech" ? "T" + String(s.i + 1).padStart(2, "0") : "N" + String(s.i + 1).padStart(3, "0")) }),
+          h("span", { class: "tp" }, s.p, h("small", { text: `${s.pg} · ${s.date ? shortDate(s.date) : "catch-up"} · ${s.q.length} questions` })),
+          h("span", { class: "badge" + (isDone ? " ok" : past ? " due" : ""), text: isDone ? "Done" : thisWeek ? "This week" : past ? "Not answered" : "Upcoming" })));
+      }
+      wrap.append(det);
+    }
+  }
+  return wrap;
+}
+
+/* ---------- workout ---------- */
+function workoutType(iso) {
+  const w = dow(iso); if (![0, 2, 4].includes(w)) return null;
+  const wk = Math.floor((new Date(iso + "T12:00:00") - new Date("2026-11-29T12:00:00")) / 6048e5);
+  return (wk + [0, 2, 4].indexOf(w)) % 2 ? "B" : "A";
+}
+// Side-view stick figure joints: H head, N neck/shoulders, E/W elbow/wrist, P pelvis, K knee, F foot. 1 = near side, 2 = far side.
+const ST = { H: [102, 12], N: [100, 25], P: [100, 65], K1: [100, 95], F1: [100, 125], K2: [100, 95], F2: [100, 125], E1: [104, 45], W1: [106, 63], E2: [100, 45], W2: [100, 64] };
+const EX = {
+  couch: { name: "Couch stretch", dose: "2 × 60 s (one per side)", sets: 2, props: { wall: 28 }, T: 4000,
+    A: { H: [86, 38], N: [86, 50], P: [82, 90], K1: [115, 97], F1: [115, 125], K2: [58, 122], F2: [32, 96], E1: [96, 68], W1: [110, 88], E2: [94, 68], W2: [108, 88] },
+    B: { H: [91, 40], N: [90, 52], P: [89, 92], K1: [115, 97], F1: [115, 125], K2: [58, 122], F2: [32, 96], E1: [100, 70], W1: [112, 88], E2: [98, 70], W2: [110, 88] },
+    cues: ["Back knee on a cushion, back foot up against the wall or couch", "Squeeze the glute of the back leg and push the hips forward", "Stay tall: ribs down, no arch in the lower back"], miss: "Leaning forward or arching the back kills the stretch." },
+  bridge: { name: "Glute bridge", dose: "2 × 15 · pause 2 s at the top", sets: 2, props: {}, T: 3000,
+    A: { H: [36, 116], N: [48, 118], P: [86, 118], K1: [110, 96], F1: [118, 125], K2: [110, 96], F2: [118, 125], E1: [64, 123], W1: [80, 123], E2: [64, 123], W2: [80, 123] },
+    B: { H: [36, 116], N: [48, 118], P: [88, 97], K1: [114, 94], F1: [118, 125], K2: [114, 94], F2: [118, 125], E1: [64, 123], W1: [80, 123], E2: [64, 123], W2: [80, 123] },
+    cues: ["Feet hip-width, heels close to your hips", "Drive through the heels and squeeze the glutes", "Stop when hips, knees and shoulders form a line"], miss: "Arching the lower back at the top instead of using the glutes." },
+  deadbug: { name: "Dead bug", dose: "2 × 10 per side · slow", sets: 2, props: {}, T: 3600,
+    A: { H: [36, 114], N: [48, 116], P: [88, 118], K1: [88, 90], F1: [114, 90], K2: [88, 90], F2: [114, 90], E1: [48, 98], W1: [48, 80], E2: [48, 98], W2: [48, 80] },
+    B: { H: [36, 114], N: [48, 116], P: [88, 118], K1: [88, 90], F1: [114, 90], K2: [116, 108], F2: [146, 114], E1: [32, 104], W1: [16, 110], E2: [48, 98], W2: [48, 80] },
+    cues: ["Press your lower back into the floor the whole time", "Lower the opposite arm and leg together, slowly", "Breathe out as you extend"], miss: "The lower back lifting off the floor. Make the movement smaller." },
+  chintuck: { name: "Chin tucks", dose: "2 × 15 · hold 2 s", sets: 2, props: {}, T: 2600,
+    A: { ...ST, H: [108, 13], N: [101, 25] }, B: { ...ST, H: [99, 11], N: [99, 25] },
+    cues: ["Slide your head straight back, like making a double chin", "Keep your eyes level: don't look down", "Feel the stretch at the base of your skull"], miss: "Tilting the head down instead of pulling it straight back." },
+  wallangel: { name: "Wall angels", dose: "2 × 10", sets: 2, props: { backwall: true }, T: 3600, front: true,
+    A: { H: [100, 14], N: [100, 28], P: [100, 70], K1: [92, 98], F1: [90, 125], K2: [108, 98], F2: [110, 125], E1: [78, 36], W1: [76, 16], E2: [122, 36], W2: [124, 16] },
+    B: { H: [100, 14], N: [100, 28], P: [100, 70], K1: [92, 98], F1: [90, 125], K2: [108, 98], F2: [110, 125], E1: [84, 6], W1: [76, -14], E2: [116, 6], W2: [124, -14] },
+    cues: ["Head, upper back and butt touch the wall", "Slide your arms up slowly, keeping wrists and elbows on the wall", "Only go as high as you can keep contact"], miss: "Arching the lower back off the wall to get the arms higher." },
+
+  goblet: { name: "Goblet squat", dose: "3 × 8–12 · rest 90 s", sets: 3, props: { db1: true }, T: 3400,
+    A: { ...ST, E1: [113, 40], W1: [111, 30], E2: [111, 41], W2: [109, 31] },
+    B: { H: [113, 47], N: [108, 58], P: [94, 95], K1: [124, 102], F1: [100, 125], K2: [124, 102], F2: [100, 125], E1: [121, 72], W1: [119, 62], E2: [119, 73], W2: [117, 63] },
+    cues: ["Hold one dumbbell vertically at your chest", "Sit down between your heels, knees follow your toes", "Chest up; push the floor away to stand"], miss: "Heels lifting or knees caving in." },
+  pushup: { name: "Push-ups", dose: "3 × max (stop 1–2 reps before failure) · rest 90 s", sets: 3, props: {}, T: 2800,
+    A: { H: [143, 84], N: [130, 90], P: [90, 104], K1: [65, 113], F1: [40, 122], K2: [65, 113], F2: [40, 122], E1: [131, 107], W1: [131, 125], E2: [129, 107], W2: [129, 125] },
+    B: { H: [145, 104], N: [132, 108], P: [92, 113], K1: [66, 118], F1: [40, 122], K2: [66, 118], F2: [40, 122], E1: [115, 117], W1: [131, 125], E2: [113, 117], W2: [129, 125] },
+    cues: ["Hands just outside shoulders, body in one straight line", "Elbows about 45° from your body, not flared", "Chest almost touches the floor, then push up"], miss: "Hips sagging. Squeeze glutes and abs; do them on a bench if needed." },
+  row: { name: "One-arm dumbbell row", dose: "3 × 10 each arm · rest 60 s", sets: 3, props: { bench: [120, 88, 50, 37], db1: true }, T: 3000,
+    A: { H: [128, 58], N: [115, 63], P: [72, 70], K1: [66, 98], F1: [60, 125], K2: [82, 98], F2: [84, 125], E1: [114, 81], W1: [114, 99], E2: [122, 75], W2: [126, 88] },
+    B: { H: [128, 58], N: [115, 63], P: [72, 70], K1: [66, 98], F1: [60, 125], K2: [82, 98], F2: [84, 125], E1: [101, 57], W1: [107, 75], E2: [122, 75], W2: [126, 88] },
+    cues: ["Flat back, free hand on a bench or chair", "Pull the elbow back toward your hip", "Squeeze the shoulder blade at the top, lower slowly"], miss: "Twisting the torso to swing the weight up." },
+  hipthrust: { name: "Hip thrust", dose: "3 × 12 · rest 90 s", sets: 3, props: { bench: [26, 86, 36, 39], db1: true }, T: 3000,
+    A: { H: [50, 76], N: [62, 82], P: [86, 112], K1: [118, 94], F1: [124, 125], K2: [118, 94], F2: [124, 125], E1: [74, 92], W1: [86, 110], E2: [72, 92], W2: [84, 110] },
+    B: { H: [50, 76], N: [62, 82], P: [94, 84], K1: [124, 86], F1: [124, 125], K2: [124, 86], F2: [124, 125], E1: [76, 78], W1: [92, 82], E2: [74, 78], W2: [90, 82] },
+    cues: ["Upper back on a bench or sofa edge, weight on your hips", "Drive through the heels until hips are level with knees", "Chin tucked, ribs down; squeeze 1 s at the top"], miss: "Arching the lower back instead of extending the hips." },
+  plank: { name: "Plank", dose: "3 × 30–45 s · rest 60 s", sets: 3, props: {}, T: 3000,
+    A: { H: [142, 95], N: [130, 99], P: [92, 107], K1: [66, 115], F1: [40, 122], K2: [66, 115], F2: [40, 122], E1: [130, 123], W1: [150, 123], E2: [128, 123], W2: [148, 123] },
+    B: { H: [142, 95], N: [130, 99], P: [92, 105], K1: [66, 114], F1: [40, 122], K2: [66, 114], F2: [40, 122], E1: [130, 123], W1: [150, 123], E2: [128, 123], W2: [148, 123] },
+    cues: ["Elbows under shoulders, body in one line", "Squeeze glutes and brace your abs", "Breathe slowly; hold, don't move"], miss: "Hips too high or sagging." },
+
+  rdl: { name: "Romanian deadlift", dose: "3 × 10 · rest 90 s", sets: 3, props: { db2: true }, T: 3400,
+    A: { ...ST, E1: [102, 45], W1: [102, 65], E2: [100, 45], W2: [100, 65] },
+    B: { H: [133, 50], N: [121, 54], P: [82, 70], K1: [104, 96], F1: [100, 125], K2: [104, 96], F2: [100, 125], E1: [120, 74], W1: [118, 94], E2: [118, 74], W2: [116, 94] },
+    cues: ["Soft knees; push your hips back", "Weights slide down close to your legs", "Stop when you feel the hamstrings stretch, then drive hips forward"], miss: "Rounding the back or turning it into a squat." },
+  split: { name: "Bulgarian split squat", dose: "3 × 8 each leg · rest 90 s", sets: 3, props: { bench: [12, 95, 38, 30], db2: true }, T: 3200,
+    A: { H: [99, 16], N: [97, 28], P: [95, 68], K1: [108, 96], F1: [110, 125], K2: [80, 96], F2: [48, 95], E1: [97, 47], W1: [98, 64], E2: [95, 47], W2: [96, 64] },
+    B: { H: [94, 40], N: [92, 52], P: [88, 92], K1: [115, 100], F1: [110, 125], K2: [78, 121], F2: [48, 95], E1: [92, 72], W1: [93, 89], E2: [90, 72], W2: [91, 89] },
+    cues: ["Rear foot on a bench or chair, front foot far enough forward", "Drop the back knee straight down toward the floor", "Front heel stays down; push through it to stand"], miss: "Front foot too close, so the knee shoots forward and the heel lifts." },
+  ohp: { name: "Overhead press", dose: "3 × 8 · rest 90 s (or pike push-ups)", sets: 3, props: { db2: true }, T: 3000,
+    A: { ...ST, E1: [114, 38], W1: [112, 20], E2: [112, 39], W2: [110, 21] },
+    B: { ...ST, E1: [106, 6], W1: [104, -14], E2: [104, 7], W2: [102, -13] },
+    cues: ["Weights at shoulder height, elbows slightly in front", "Brace abs and squeeze glutes so you don't lean back", "Press straight up until arms are locked"], miss: "Leaning back to push the weight up." },
+  invrow: { name: "Inverted row", dose: "3 × 6–10 · rest 90 s (or pull-up negatives)", sets: 3, props: { bar: [100, 145, 70] }, T: 3000,
+    A: { H: [137, 108], N: [125, 108], P: [85, 115], K1: [62, 119], F1: [40, 123], K2: [62, 119], F2: [40, 123], E1: [125, 90], W1: [125, 72], E2: [123, 90], W2: [123, 72] },
+    B: { H: [134, 80], N: [122, 84], P: [82, 104], K1: [61, 113], F1: [40, 123], K2: [61, 113], F2: [40, 123], E1: [105, 86], W1: [122, 72], E2: [103, 86], W2: [120, 72] },
+    cues: ["Under a sturdy table or a low bar, body straight", "Pull your chest to the bar, elbows toward your hips", "Lower slowly in 2–3 seconds"], miss: "Hips dropping. Bend your knees to make it easier." },
+  sideplank: { name: "Side plank", dose: "3 × 30 s each side · rest 60 s", sets: 3, props: {}, T: 3000,
+    A: { H: [141, 74], N: [130, 84], P: [90, 106], K1: [65, 114], F1: [40, 122], K2: [65, 112], F2: [40, 119], E1: [130, 122], W1: [150, 122], E2: [112, 95], W2: [96, 102] },
+    B: { H: [141, 74], N: [130, 84], P: [90, 100], K1: [65, 111], F1: [40, 122], K2: [65, 109], F2: [40, 119], E1: [130, 122], W1: [150, 122], E2: [112, 92], W2: [96, 98] },
+    cues: ["Elbow under shoulder, feet stacked", "Lift hips until the body is a straight line", "Don't let the top shoulder roll forward"], miss: "Hips sagging toward the floor." },
+};
+const ROUTINE = { posture: ["couch", "bridge", "deadbug", "chintuck", "wallangel"], A: ["goblet", "pushup", "row", "hipthrust", "plank"], B: ["rdl", "split", "ohp", "invrow", "sideplank"] };
+const SEGS = [["N", "E2"], ["E2", "W2"], ["P", "K2"], ["K2", "F2"], ["N", "P"], ["N", "H"], ["P", "K1"], ["K1", "F1"], ["N", "E1"], ["E1", "W1"]];
+const SVGNS = "http://www.w3.org/2000/svg";
+const sv = (tag, attrs) => { const el = document.createElementNS(SVGNS, tag); for (const k in attrs) el.setAttribute(k, attrs[k]); return el; };
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+let demos = [], rafId = 0;
+function figure(ex) {
+  const svg = sv("svg", { viewBox: "0 -30 200 165", class: "fig", role: "img", "aria-label": ex.name + " demonstration" });
+  const pr = ex.props;
+  if (pr.backwall) svg.append(sv("rect", { x: 50, y: -30, width: 100, height: 155, class: "prop", rx: 4 }));
+  if (pr.wall != null) svg.append(sv("rect", { x: 0, y: -30, width: pr.wall, height: 155, class: "prop" }));
+  if (pr.bench) { const [x, y, w, hh] = pr.bench; svg.append(sv("rect", { x, y, width: w, height: hh, rx: 3, class: "prop" })); }
+  if (pr.bar) svg.append(sv("line", { x1: pr.bar[0], x2: pr.bar[1], y1: pr.bar[2], y2: pr.bar[2], class: "bar" }));
+  svg.append(sv("line", { x1: 0, x2: 200, y1: 126, y2: 126, class: "floor" }));
+  const lines = SEGS.map(([a, b]) => { const l = sv("line", { class: !ex.front && /2$/.test(a + b) && !(a === "N" && b === "P") ? "far" : "" }); svg.append(l); return [a, b, l]; });
+  const head = sv("circle", { r: 8, class: "head" }); svg.append(head);
+  const dbs = [];
+  if (pr.db1) dbs.push(["W1", sv("circle", { r: 6, class: "db" })]);
+  if (pr.db2) dbs.push(["W2", sv("circle", { r: 6, class: "db" })], ["W1", sv("circle", { r: 6, class: "db" })]);
+  dbs.forEach(([, c]) => svg.append(c));
+  const draw = (p) => {
+    const at = (k) => [ex.A[k][0] + (ex.B[k][0] - ex.A[k][0]) * p, ex.A[k][1] + (ex.B[k][1] - ex.A[k][1]) * p];
+    for (const [a, b, l] of lines) { const [x1, y1] = at(a), [x2, y2] = at(b); l.setAttribute("x1", x1); l.setAttribute("y1", y1); l.setAttribute("x2", x2); l.setAttribute("y2", y2); }
+    const [hx, hy] = at("H"); head.setAttribute("cx", hx); head.setAttribute("cy", hy);
+    for (const [k, c] of dbs) { const [x, y] = at(k); c.setAttribute("cx", x); c.setAttribute("cy", y); }
+  };
+  return { svg, draw };
+}
+function loop(now) {
+  if (view !== "workout" || !demos.length) { rafId = 0; return; }
+  for (const d of demos) if (!d.still) d.draw((1 - Math.cos((2 * Math.PI * now) / d.T)) / 2);
+  rafId = requestAnimationFrame(loop);
+}
+function exerciseCard(day, id) {
+  const ex = EX[id], fig = figure(ex);
+  const demo = h("div", { class: "demo" }, fig.svg);
+  const d = { draw: fig.draw, T: ex.T, still: reduceMotion.matches };
+  if (d.still) {
+    let p = 1; fig.draw(p);
+    demo.append(h("button", { class: "btn flip", onclick: () => { p = 1 - p; fig.draw(p); } }, "Other position"));
+  } else fig.draw(0);
+  demos.push(d);
+  const sets = h("div", { class: "sets", role: "group", "aria-label": "Sets done" });
+  for (let i = 1; i <= ex.sets; i++) {
+    const key = `wo_${id}_${i}`;
+    const b = h("button", { class: "setchip", "aria-pressed": String(!!rec(day.d).c[key]), onclick: () => {
+      const r = rec(day.d); r.c[key] = !r.c[key]; b.setAttribute("aria-pressed", String(r.c[key])); markDirty(day.d); } }, "Set " + i);
+    sets.append(b);
+  }
+  return h("section", { class: "card ex" }, demo,
+    h("div", { style: "min-width:0" }, h("h3", { text: ex.name }), h("p", { class: "dose", text: ex.dose }),
+      h("ul", {}, ex.cues.map((c) => h("li", { text: c }))), h("p", { class: "miss", text: "Avoid: " + ex.miss }), sets));
+}
+let woPick = null;
+function renderWorkout() {
+  const main = $("#main"); main.replaceChildren(); demos = [];
+  const day = byDate[cur], today = WORKOUT_OVERRIDE[cur] || workoutType(cur), pick = woPick || today || "A";
+  const segw = h("div", { class: "seg", role: "group", "aria-label": "Workout" });
+  for (const t of ["A", "B"]) segw.append(h("button", { "aria-pressed": String(pick === t), onclick: () => { woPick = t; renderWorkout(); } }, "Workout " + t));
+  main.append(h("section", { class: "dayhead wo-head" },
+    h("div", { class: "meta" }, h("span", { class: "pill", text: today ? "Strength " + today + " today" : "No strength today: posture + walk" }), h("span", { text: shortDate(cur) })),
+    h("h1", { text: "Workout" }),
+    h("p", { class: "small", text: "Posture routine first every day (it's also your warm-up). Strength on Sun, Tue and Thu, alternating A and B. When every set reaches the top of its rep range, add weight next time." })));
+  main.append(h("h2", { class: "brand", style: "margin:6px 0 0", text: "Posture routine · 10 min · every day" }));
+  for (const id of ROUTINE.posture) main.append(exerciseCard(day, id));
+  main.append(h("div", { class: "row", style: "margin-top:10px" }, h("h2", { class: "brand", style: "margin:0", text: "Strength " + pick + " · ~40 min" }), segw));
+  for (const id of ROUTINE[pick]) main.append(exerciseCard(day, id));
+  main.append(h("section", { class: "card" }, h("h2", {}, "Workout log"),
+    textField(day, "wo_notes", "Weights and reps you used", "e.g. Goblet squat 12 kg: 12, 11, 10 · Push-ups: 15, 12, 10")));
+  if (!rafId && demos.some((x) => !x.still)) rafId = requestAnimationFrame(loop);
+}
+
+/* ---------- streaks: active every day on GitHub, Codeforces and LeetCode, 7 Dec 2026 → 6 Dec 2027 ---------- */
+const STREAK_START = "2026-12-07", STREAK_END = "2027-12-06";
+const STREAK_SITES = [
+  { key: "act_gh", name: "GitHub", habit: "GitHub: push code", def: "YousefElbooz", rule: "Push at least one commit. Easiest: a repo for your solutions, one commit per solved problem.", url: (u) => "https://github.com/" + (u || "") },
+  { key: "act_cf", name: "Codeforces", habit: "Codeforces: 1 accepted", rule: "At least one accepted submission. Ticking a Codeforces problem in the sheet counts automatically.", url: (u) => u ? "https://codeforces.com/profile/" + u : "https://codeforces.com/" },
+  { key: "act_lc", name: "LeetCode", habit: "LeetCode: 1 accepted", rule: "At least one accepted submission (your 2 daily problems). The LeetCode daily challenge also keeps its own streak badge.", url: (u) => u ? "https://leetcode.com/u/" + u + "/" : "https://leetcode.com/" },
+];
+const isoAdd = (iso, n) => addDays(iso, n);
+// A day counts for Codeforces if you ticked it, or ticked a Codeforces sheet problem that day.
+function activeOn(site, iso) {
+  const c = (store[iso] && store[iso].c) || {};
+  if (c[site.key]) return true;
+  if (site.key === "act_cf" && DATA && DATA.cp && DATA.cp.sheet) {
+    for (const k in c) if (k.startsWith("js:") && c[k]) { const p = DATA.cp.sheet.find((x) => "js:" + x.id === k); if (p && /codeforces\.com/.test(p.u)) return true; }
+  }
+  return false;
+}
+function streakStats(site) {
+  const today = todayISO();
+  let cur = 0, best = 0, run = 0, total = 0;
+  for (let d = STREAK_START; d <= today && d <= STREAK_END; d = isoAdd(d, 1)) {
+    if (activeOn(site, d)) { run++; total++; best = Math.max(best, run); } else run = 0;
+  }
+  // the current streak may still be alive today if yesterday was active and today isn't done yet
+  let d = activeOn(site, today) ? today : isoAdd(today, -1);
+  while (d >= STREAK_START && activeOn(site, d)) { cur++; d = isoAdd(d, -1); }
+  return { cur, best, total };
+}
+function heatmap(site) {
+  const today = todayISO(), wrap = h("div", { class: "heat", role: "img" });
+  const start = new Date(STREAK_START + "T12:00:00"); const lead = start.getDay(); // empty cells so rows are Sun..Sat
+  for (let i = 0; i < lead; i++) wrap.append(h("i", { style: "visibility:hidden" }));
+  let on = 0;
+  for (let d = STREAK_START; d <= STREAK_END; d = isoAdd(d, 1)) {
+    const a = activeOn(site, d); if (a) on++;
+    wrap.append(h("i", { class: (a ? "on" : "") + (d > today ? " future" : "") + (d === today ? " today" : ""), title: `${shortDate(d)} · ${a ? "active" : d > today ? "upcoming" : "missed"}` }));
+  }
+  wrap.setAttribute("aria-label", `${site.name}: active on ${on} days since ${shortDate(STREAK_START)}`);
+  return wrap;
+}
+function renderStreaks() {
+  const main = $("#main"); main.replaceChildren();
+  const today = todayISO(), r = rec(today), handles = rec("settings").v;
+  const started = today >= STREAK_START;
+  const all3 = (() => { let n = 0, d = activeOn(STREAK_SITES[0], today) && activeOn(STREAK_SITES[1], today) && activeOn(STREAK_SITES[2], today) ? today : isoAdd(today, -1);
+    while (d >= STREAK_START && STREAK_SITES.every((s) => activeOn(s, d))) { n++; d = isoAdd(d, -1); } return n; })();
+  main.append(h("section", { class: "dayhead" },
+    h("div", { class: "meta" }, h("span", { class: "pill", text: started ? `Day ${Math.round((new Date(today) - new Date(STREAK_START)) / 864e5) + 1} of 365` : "Starts Mon 7 Dec" })),
+    h("h1", { text: "Streaks" }),
+    h("p", { class: "small", text: "Active every day for a year on GitHub, Codeforces and LeetCode, from 7 Dec 2026 to 6 Dec 2027. Tick each one when it's done (they're also in today's habits)." })));
+  main.append(h("div", { class: "stats" },
+    h("div", { class: "stat" }, h("b", { text: all3 }), h("span", { text: "days in a row, all 3" })),
+    STREAK_SITES.map((s) => { const st = streakStats(s); return h("div", { class: "stat" }, h("b", { text: st.cur }), h("span", { text: `${s.name} streak · best ${st.best}` })); })));
+  for (const s of STREAK_SITES) {
+    const st = streakStats(s), done = activeOn(s, today);
+    const btn = h("button", { class: "bigchk", "aria-pressed": String(done), disabled: !started || null, onclick: () => {
+      r.c[s.key] = !r.c[s.key]; markDirty(today); renderStreaks(); } }, done ? "Done today ✓" : "Mark today done");
+    const user = handles[s.key] || s.def || "";
+    const handle = h("input", { type: "text", id: "handle-" + s.key, placeholder: s.name + " username", value: user, autocomplete: "off", spellcheck: "false",
+      onchange: (e) => { rec("settings").v[s.key] = e.target.value.trim(); markDirty("settings"); renderStreaks(); } });
+    main.append(h("section", { class: "card site" },
+      h("div", { class: "site-head" }, h("h3", { text: s.name }), h("span", { class: "badge" + (st.cur ? " ok" : ""), text: `${st.cur} in a row · ${st.total} days` }), btn),
+      h("p", { class: "small", text: s.rule }),
+      heatmap(s),
+      h("div", { class: "row" }, h("div", { style: "flex:1 1 200px" }, handle), ext(s.url(user), "Open " + s.name + " ↗"))));
+  }
+  main.append(h("p", { class: "small", text: "Usernames are saved in the app. Sign in to each site yourself; the app never asks for your passwords." }));
+}
+
+/* ---------- routing ---------- */
+function clampDate(iso) { const f = DATA.days[0].d, l = DATA.days[DATA.days.length - 1].d; return iso < f ? f : iso > l ? l : iso; }
+function go(hash) { if (location.hash !== "#" + hash) location.hash = hash; else route(); }
+function route() {
+  const hsh = location.hash.slice(1);
+  if (/^d-\d{4}-\d{2}-\d{2}$/.test(hsh)) { cur = clampDate(hsh.slice(2)); view = "day"; }
+  else if (["week", "reviews", "resources", "workout", "network", "streaks"].includes(hsh)) view = hsh;
+  else view = "day";
+  document.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-current", t.dataset.view === view ? "page" : "false"));
+  $("#daynav").hidden = !(view === "day" || view === "week" || view === "workout");
+  if (view !== "workout") woPick = null;
+  ({ day: renderDay, week: renderWeek, reviews: renderReviews, resources: renderResources, workout: renderWorkout, network: renderNetwork, streaks: renderStreaks })[view]();
+}
+function step(n) {
+  const d = new Date(cur + "T12:00:00"); d.setDate(d.getDate() + (view === "week" ? 7 * n : n));
+  cur = clampDate(new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10));
+  if (view === "day") go("d-" + cur); else route();
+}
+$("#prev").onclick = () => step(-1);
+$("#next").onclick = () => step(1);
+$("#today").onclick = () => { cur = clampDate(todayISO()); view === "week" ? route() : go("d-" + cur); };
+document.querySelectorAll(".tab").forEach((t) => (t.onclick = () => go(t.dataset.view === "day" ? "d-" + cur : t.dataset.view)));
+addEventListener("hashchange", route);
+
+/* ---------- boot ---------- */
+async function boot() {
+  lsLoad(); lsLoadC();
+  try { DATA = await (await fetch("data.json")).json(); }
+  catch (e) { $("#main").replaceChildren(h("p", { class: "note", text: "The plan data didn't load. Reload the page to try again." })); return; }
+  for (const d of DATA.days) { byDate[d.d] = d; if (CUSTOM_FOCUS[d.d]) d.f = CUSTOM_FOCUS[d.d]; }
+  cur = clampDate(todayISO());
+  loaded = true; route();
+  setStatus("");
+  loadOutreach();
+  connect();
+  installButton();
+}
+async function connect() {
+  try { db = window.claude && window.claude.use ? await window.claude.use("db") : null; } catch (e) { db = null; }
+  if (!db) { setStatus("Offline mode"); if (view === "day") renderDay(); return; }
+  dbOk = true;
+  const t = setTimeout(() => setStatus("Can't reach sync yet"), 10000);
+  db.collection("plan").onSnapshot((snap) => {
+    if (!snap.metadata.fromCache) { clearTimeout(t); if ($("#status").textContent === "Can't reach sync yet") setStatus(""); }
+    let changedCur = false;
+    for (const doc of snap.docs) {
+      const id = doc.id, body = doc.data() || {};
+      if (dirty.has(id) || (writing && id === cur)) continue;
+      // Snapshots are frozen: copy before the page edits them.
+      store[id] = { c: { ...(body.c || {}) }, v: { ...(body.v || {}) } };
+      if (id === cur) changedCur = true;
+    }
+    lsSave();
+    const active = document.activeElement;
+    if (changedCur && view === "day" && !(active && /TEXTAREA|INPUT/.test(active.tagName))) renderDay();
+    if (view === "week") renderWeek();
+  }, () => { clearTimeout(t); setStatus("Sync stopped"); });
+  db.collection("reviews").onSnapshot((snap) => {
+    for (const doc of snap.docs) { const b = doc.data() || {}; reviews[doc.id] = { text: String(b.text || ""), verdict: String(b.verdict || "") }; }
+    const active = document.activeElement;
+    if (view === "reviews" || view === "week") route();
+    else if (view === "day" && !(active && /TEXTAREA|INPUT/.test(active.tagName))) renderDay();
+  }, () => {});
+  db.collection("contacts").onSnapshot((snap) => {
+    let changed = false;
+    for (const doc of snap.docs) { const b = doc.data(); if (b && b.url) { const local = contacts[doc.id]; if (!local || (b.updatedAt || "") >= (local.updatedAt || "")) { contacts[doc.id] = { ...JSON.parse(JSON.stringify(b)), id: doc.id }; changed = true; } } }
+    if (!snap.metadata.fromCache && !snap.metadata.hasPendingWrites) {
+      const ids = new Set(snap.docs.map((d) => d.id));
+      for (const id of Object.keys(contacts)) if (!ids.has(id)) { const c = contacts[id]; if (Date.now() - Date.parse(c.updatedAt || 0) > 60000) { delete contacts[id]; changed = true; } }
+    }
+    if (!changed) return;
+    lsSaveC();
+    const active = document.activeElement;
+    if (active && /TEXTAREA|INPUT/.test(active.tagName)) return;
+    if (view === "network" || view === "day") route();
+  }, () => {});
+  if (view === "day") renderDay();
+}
+async function installButton() {
+  try {
+    const desktop = window.claude && window.claude.use ? await window.claude.use("desktop") : null;
+    if (!desktop || !desktop.install) return;
+    const st = await desktop.install.state();
+    if (st !== "available") return;
+    const b = $("#install"); b.hidden = false;
+    b.onclick = async () => {
+      try { const res = await desktop.install.request(); if (res === "installed") { b.textContent = "Installing…"; } }
+      catch (e) { b.hidden = true; }
+    };
+  } catch (e) {}
+}
+boot();
+})();
+</script>
+
+</body></html>
